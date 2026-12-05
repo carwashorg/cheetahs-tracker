@@ -1,0 +1,299 @@
+"""Season-to-date player stats, with a chain of sources.
+
+Order (SPEC 3a):
+  1. School athletics site (Sidearm "nextgen" page data, or stats tables)
+  2. Conference website team stats page (Sidearm conference sites)
+  3. NCAA stats: stats.ncaa.org refuses automated requests (HTTP 403), so it is
+     not used; the build log says so.
+"""
+
+from __future__ import annotations
+
+import re
+from urllib.parse import urljoin
+
+from bs4 import BeautifulSoup
+
+from . import fetch, nuxt
+from .rosters import normalize_name
+from .util import ip_to_outs, name_forms, num, outs_to_ip, player_names, split_pair
+
+HIT_FIELDS = ["G", "GS", "AB", "R", "H", "2B", "3B", "HR", "RBI", "BB", "HBP", "SO", "SB",
+              "SF", "SH", "BA", "OBP", "SLG", "PA"]
+PITCH_FIELDS = ["APP", "GS", "IP", "W", "L", "SV", "H", "ER", "BB", "SO", "ERA", "WHIP"]
+
+
+# --- shaping --------------------------------------------------------------
+
+def finish_hitting(h: dict) -> dict | None:
+    for k in ("AB", "H", "BB", "HBP", "SF", "SH", "2B", "3B", "HR"):
+        h[k] = h.get(k) or 0
+    if not h.get("AB") and not h.get("BB") and not h.get("HBP"):
+        return None
+    pa = h["AB"] + h["BB"] + h["HBP"] + h["SF"] + h["SH"]
+    h["PA"] = h.get("PA") or pa
+    if h.get("BA") is None:
+        h["BA"] = h["H"] / h["AB"] if h["AB"] else 0.0
+    if h.get("OBP") is None:
+        den = h["AB"] + h["BB"] + h["HBP"] + h["SF"]
+        h["OBP"] = (h["H"] + h["BB"] + h["HBP"]) / den if den else 0.0
+    if h.get("SLG") is None:
+        tb = h["H"] + h["2B"] + 2 * h["3B"] + 3 * h["HR"]
+        h["SLG"] = tb / h["AB"] if h["AB"] else 0.0
+    return {k: h.get(k) for k in HIT_FIELDS}
+
+
+def finish_pitching(p: dict) -> dict | None:
+    outs = ip_to_outs(p.get("IP"))
+    if not outs and not p.get("APP"):
+        return None
+    p["outs"] = outs
+    p["IP"] = outs_to_ip(outs)
+    innings = outs / 3
+    for k in ("H", "ER", "BB", "SO", "W", "L", "SV"):
+        p[k] = p.get(k) or 0
+    if p.get("ERA") is None:
+        p["ERA"] = p["ER"] * 7 / innings if innings else None  # softball: 7 innings
+    if p.get("WHIP") is None:
+        p["WHIP"] = (p["H"] + p["BB"]) / innings if innings else None
+    out = {k: p.get(k) for k in PITCH_FIELDS}
+    out["outs"] = outs
+    return out
+
+
+# --- 1a. Sidearm nextgen page data ---------------------------------------
+
+def _nextgen_lists(data) -> tuple[list, list] | None:
+    for d in nuxt.walk(data):
+        overall = d.get("overallIndividualStats")
+        if isinstance(overall, dict):
+            for key, block in overall.items():
+                if "conference" in key.lower() or not isinstance(block, dict):
+                    continue
+                hit, pitch = block.get("individualHittingStats"), block.get("individualPitchingStats")
+                if isinstance(hit, list) or isinstance(pitch, list):
+                    return hit or [], pitch or []
+    return None
+
+
+def _nextgen_entry_name(e: dict) -> str:
+    return str(e.get("playerName") or e.get("nameFromStats") or "")
+
+
+def parse_nextgen(html: str) -> list[dict] | None:
+    data = nuxt.page_data(html)
+    if data is None:
+        return None
+    lists = _nextgen_lists(data)
+    if lists is None:
+        return None
+    hit_list, pitch_list = lists
+    players: dict[str, dict] = {}
+
+    def entry(e):
+        name = _nextgen_entry_name(e)
+        if (not re.search(r"[A-Za-z]", name) or e.get("isAFooterStat")
+                or name.lower() in ("totals", "opponents", "team")):
+            return None
+        key = e.get("playerUrl") or name
+        return players.setdefault(key, {"name": name, "url": e.get("playerUrl"),
+                                         "hitting": None, "pitching": None})
+
+    for e in hit_list:
+        if not isinstance(e, dict) or (rec := entry(e)) is None:
+            continue
+        sb, _ = split_pair(e.get("stolenBases"))
+        rec["hitting"] = finish_hitting({
+            "G": num(e.get("gamesPlayed")), "GS": num(e.get("gamesStarted")),
+            "AB": num(e.get("atBats"), 0), "R": num(e.get("runs"), 0), "H": num(e.get("hits"), 0),
+            "2B": num(e.get("doubles"), 0), "3B": num(e.get("triples"), 0),
+            "HR": num(e.get("homeRuns"), 0), "RBI": num(e.get("runsBattedIn"), 0),
+            "BB": num(e.get("walks"), 0), "HBP": num(e.get("hitByPitch"), 0),
+            "SO": num(e.get("strikeouts"), 0), "SB": sb or 0,
+            "SF": num(e.get("sacrificeFlies"), 0), "SH": num(e.get("sacrificeHits"), 0),
+            "BA": num(e.get("battingAverage")), "OBP": num(e.get("onBasePercentage")),
+            "SLG": num(e.get("sluggingPercentage")), "PA": num(e.get("totalPlateAppearances")),
+        })
+    for e in pitch_list:
+        if not isinstance(e, dict) or (rec := entry(e)) is None:
+            continue
+        rec["pitching"] = finish_pitching({
+            "APP": num(e.get("appearances")), "GS": num(e.get("gamesStarted")),
+            "IP": e.get("inningsPitched"), "W": num(e.get("wins"), 0), "L": num(e.get("losses"), 0),
+            "SV": num(e.get("saves"), 0), "H": num(e.get("hitsAllowed"), 0),
+            "ER": num(e.get("earnedRunsAllowed"), 0), "BB": num(e.get("walksAllowed"), 0),
+            "SO": num(e.get("strikeouts"), 0), "ERA": num(e.get("earnedRunAverage")),
+            "WHIP": num(e.get("whip")),
+        })
+    return list(players.values())
+
+
+# --- 1b / 2. stats tables (Sidearm classic, conference sites) -------------
+
+_HIT_COLS = {"gp-gs": "G-GS", "gp": "G", "g": "G", "avg": "BA", "ab": "AB", "r": "R", "h": "H",
+             "2b": "2B", "3b": "3B", "hr": "HR", "rbi": "RBI", "bb": "BB", "hbp": "HBP",
+             "so": "SO", "k": "SO", "sb-att": "SB-ATT", "sb": "SB", "ob%": "OBP", "obp": "OBP",
+             "slg%": "SLG", "slg": "SLG", "sf": "SF", "sh": "SH"}
+_PITCH_COLS = {"era": "ERA", "whip": "WHIP", "w-l": "W-L", "app-gs": "APP-GS", "gp-gs": "APP-GS",
+               "app": "APP", "sv": "SV", "ip": "IP", "h": "H", "er": "ER", "bb": "BB", "so": "SO",
+               "k": "SO"}
+
+
+def _clean_player_cell(cell) -> tuple[str, str | None]:
+    a = cell.find("a", href=True)
+    link = a["href"] if a else None
+    text = (a.get_text(" ", strip=True) if a else "") or cell.get_text(" ", strip=True)
+    # Sidearm classic repeats the name: 'Smith, Delaney 10 Smith, Delaney'
+    m = re.match(r"^(.+?)\s+\d{1,2}\s+\1$", text)
+    if m:
+        text = m.group(1)
+    text = re.sub(r"\s+\d{1,2}$", "", text)
+    return text.strip(), link
+
+
+def _table_kind(headers: list[str], caption: str) -> str | None:
+    hs = set(headers)
+    cap = caption.lower()
+    if "conference" in cap or "conf" in cap.split():
+        return None
+    if "player" not in hs:
+        return None
+    if "era" in hs and "ip" in hs:
+        return "pitching"
+    if "avg" in hs and "ab" in hs:
+        return "hitting"
+    return None
+
+
+def parse_tables(html: str, base_url: str) -> list[dict] | None:
+    soup = BeautifulSoup(html, "html.parser")
+    players: dict[str, dict] = {}
+    found = set()
+    for t in soup.find_all("table"):
+        first = t.find("tr")
+        if not first:
+            continue
+        headers = [c.get_text(" ", strip=True).lower() for c in first.find_all(["th", "td"])]
+        caption = t.caption.get_text(" ", strip=True) if t.caption else ""
+        kind = _table_kind(headers, caption)
+        if not kind or kind in found:
+            continue  # first overall table of each kind wins
+        found.add(kind)
+        cols = _HIT_COLS if kind == "hitting" else _PITCH_COLS
+        pidx = headers.index("player")
+        for row in t.find_all("tr")[1:]:
+            cells = row.find_all(["th", "td"])
+            if len(cells) != len(headers):
+                continue
+            name, link = _clean_player_cell(cells[pidx])
+            if not name or normalize_name(name) in ("totals", "total", "opponents", "team"):
+                continue
+            raw = {cols[h]: cells[i].get_text(" ", strip=True) for i, h in enumerate(headers) if h in cols}
+            url = urljoin(base_url, link) if link else None
+            rec = players.setdefault(normalize_name(name), {"name": name, "url": url,
+                                                             "hitting": None, "pitching": None})
+            if kind == "hitting":
+                g, gs = split_pair(raw.get("G-GS")) if "G-GS" in raw else (num(raw.get("G")), None)
+                sb = split_pair(raw["SB-ATT"])[0] if "SB-ATT" in raw else num(raw.get("SB"), 0)
+                rec["hitting"] = finish_hitting({
+                    "G": g, "GS": gs, **{k: num(raw.get(k), 0) for k in
+                                         ("AB", "R", "H", "2B", "3B", "HR", "RBI", "BB", "HBP", "SO", "SF", "SH")},
+                    "SB": sb or 0, "BA": num(raw.get("BA")), "OBP": num(raw.get("OBP")),
+                    "SLG": num(raw.get("SLG")),
+                })
+            else:
+                w, l = split_pair(raw.get("W-L"))
+                app, gs = split_pair(raw.get("APP-GS")) if "APP-GS" in raw else (num(raw.get("APP")), None)
+                so = split_pair(raw.get("SO"))[0] if raw.get("SO") else 0
+                rec["pitching"] = finish_pitching({
+                    "APP": app, "GS": gs, "IP": raw.get("IP"), "W": w or 0, "L": l or 0,
+                    "SV": num(raw.get("SV"), 0), "H": num(raw.get("H"), 0), "ER": num(raw.get("ER"), 0),
+                    "BB": num(raw.get("BB"), 0), "SO": so or 0, "ERA": num(raw.get("ERA")),
+                    "WHIP": num(raw.get("WHIP")),
+                })
+    return list(players.values()) if players else None
+
+
+# --- sources --------------------------------------------------------------
+
+def school_site(school: dict, season: int) -> tuple[list[dict] | None, str]:
+    url = school["stats_url"].format(season=season, season_minus_1=season - 1)
+    page = fetch.get(url)
+    players = parse_nextgen(page.text) or parse_tables(page.text, page.url)
+    if not players:
+        raise fetch.FetchError(f"no player stats recognized on {url}")
+    return players, url
+
+
+def conference_site(school_name: str, school: dict, season: int) -> tuple[list[dict] | None, str]:
+    base = school.get("conference_site")
+    if not base or not school.get("conference_sidearm"):
+        raise fetch.FetchError("no Sidearm conference stats site configured")
+    index_url = f"{base}/stats.aspx?path=softball&year={season}"
+    page = fetch.get(index_url)
+    soup = BeautifulSoup(page.text, "html.parser")
+    want = {normalize_name(school_name), normalize_name(school.get("rpi_name", school_name))}
+    team_url = None
+    for a in soup.find_all("a", href=True):
+        if "teamstats.aspx" in a["href"] and normalize_name(a.get_text(" ", strip=True)) in want:
+            team_url = urljoin(page.url, a["href"])
+            break
+    if not team_url:
+        raise fetch.FetchError(f"{school_name} not listed on {index_url}")
+    team_page = fetch.get(team_url)
+    players = parse_tables(team_page.text, team_page.url)
+    if not players:
+        raise fetch.FetchError(f"no player stats recognized on {team_url}")
+    return players, team_url
+
+
+def team_stats(school_name: str, school: dict, season: int, log: list[str],
+               crosscheck: bool = False) -> dict:
+    """Returns {"players": [...], "source": label, "url": url} or {"error": ...}."""
+    chain = [("School athletics site", lambda: school_site(school, season)),
+             ("Conference website", lambda: conference_site(school_name, school, season))]
+    result: dict = {"error": "all sources failed"}
+    for label, fn in chain:
+        try:
+            players, url = fn()
+        except fetch.FetchError as exc:
+            log.append(f"stats {school_name} {season}: {label} failed: {exc}")
+            continue
+        if "players" not in result:
+            result = {"players": players, "source": label, "url": url}
+            log.append(f"stats {school_name} {season}: using {label} ({url})")
+            if not crosscheck:
+                break
+        else:
+            result.setdefault("crosscheck", {"source": label, "players": players})
+            break
+    return result
+
+
+def find_player(player: dict, team_players: list[dict]) -> dict | None:
+    names = player_names(player)
+    roster_url = player.get("roster_url") or ""
+    rid = re.search(r"/(\d+)/?$", roster_url)
+    for p in team_players:
+        if rid and p.get("url") and p["url"].rstrip("/").endswith("/" + rid.group(1)):
+            return p
+    for p in team_players:
+        if name_forms(p["name"]) & names:
+            return p
+    return None
+
+
+def compare(primary: dict, other: dict) -> list[str]:
+    diffs = []
+    for kind, keys in (("hitting", ("BA", "HR", "AB")), ("pitching", ("ERA", "IP", "SO"))):
+        a, b = primary.get(kind), other.get(kind)
+        if not a or not b:
+            continue
+        for k in keys:
+            va, vb = a.get(k), b.get(k)
+            if isinstance(va, float) and isinstance(vb, float):
+                if abs(va - vb) > 0.0015:
+                    diffs.append(f"{k} {va:.3f} vs {vb:.3f}")
+            elif str(va) != str(vb):
+                diffs.append(f"{k} {va} vs {vb}")
+    return diffs

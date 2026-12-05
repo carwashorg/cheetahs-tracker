@@ -1,0 +1,43 @@
+{% extends "base.html" %}
+{% from "macros.html" import player_card, game_line %}
+{% block title %}{{ card.name }} · {{ settings.site_title }}{% endblock %}
+{% block main %}
+<p class="crumb"><a href="../index.html#players">← All players</a></p>
+<div class="detail">
+  <div class="detail__card">{{ player_card(card, root) }}</div>
+  <div class="detail__body">
+  {% if card.rec and card.role %}
+    <h1 class="section-h">{{ card.name }} <span>{{ card.stats_season }} season</span></h1>
+    {% set h = card.rec.hitting %}{% set p = card.rec.pitching %}
+    {% if h and h.PA %}
+    <div class="tablewrap"><table class="stats">
+      <caption>Hitting</caption>
+      <thead><tr>{% for k in ['G','AB','H','2B','3B','HR','RBI','BB','SO','SB','BA','OBP','SLG'] %}<th scope="col">{{ k }}</th>{% endfor %}</tr></thead>
+      <tbody><tr>{% for k in ['G','AB','H','2B','3B','HR','RBI','BB','SO','SB'] %}<td>{{ h[k]|int }}</td>{% endfor %}<td>{{ h.BA|avg }}</td><td>{{ h.OBP|avg }}</td><td>{{ h.SLG|avg }}</td></tr></tbody>
+    </table></div>
+    {% endif %}
+    {% if p and p.outs %}
+    <div class="tablewrap"><table class="stats">
+      <caption>Pitching</caption>
+      <thead><tr>{% for k in ['APP','GS','IP','W','L','SV','H','ER','BB','SO','ERA','WHIP'] %}<th scope="col">{{ k }}</th>{% endfor %}</tr></thead>
+      <tbody><tr><td>{{ p.APP|int }}</td><td>{{ p.GS|int }}</td><td>{{ p.IP }}</td>{% for k in ['W','L','SV','H','ER','BB','SO'] %}<td>{{ p[k]|int }}</td>{% endfor %}<td>{{ p.ERA|era }}</td><td>{{ p.WHIP|era }}</td></tr></tbody>
+    </table></div>
+    {% endif %}
+    {% if card.week %}<p class="note">This week:
+      {% if card.week.hitting %}{{ card.week.hitting.H }}-for-{{ card.week.hitting.AB }}, {{ card.week.hitting.HR }} HR, {{ card.week.hitting.RBI }} RBI. {% endif %}
+      {% if card.week.pitching %}{{ '%.1f' % card.week.pitching.IP }} IP, {{ card.week.pitching.ER }} ER, {{ card.week.pitching.SO }} K.{% endif %}</p>{% endif %}
+    <p class="source">Source: <a href="{{ card.rec.url }}">{{ card.rec.source }}</a></p>
+  {% else %}
+    <h1 class="section-h">{{ card.name }} <span>Freshman</span></h1>
+    <p>{{ card.name.split()[0] }} is a first-year at {{ card.school }}{% if card.position %}, listed as {{ card.position }}{% endif %}{% if card.jersey %}, wearing #{{ card.jersey }}{% endif %}. Her college stats appear here after her first game.</p>
+  {% endif %}
+  {% if card.news %}
+    <h2 class="section-h">In the news</h2>
+    <ol class="feed feed--plain">{% for n in card.news %}<li class="feed__item"><h3><a href="{{ n.url }}">{{ n.title }}</a></h3><p class="feed__meta">{{ n.source }}{% if n.date %} · {{ n.date|newsdate }}{% endif %}</p></li>{% endfor %}</ol>
+  {% endif %}
+  <h2 class="section-h">{{ team.name }} schedule</h2>
+  {% if team.games %}<ol class="games games--full">{% for g in team.games %}{{ game_line(g) }}{% endfor %}</ol>{% else %}<p class="empty">The {{ season }} schedule isn't posted yet.</p>{% endif %}
+  <p><a href="../teams/{{ team.slug }}.html">Team page</a> · <a href="../calendar.html#{{ team.slug }}">📅 Add to calendar</a> · <a href="{{ card.roster_url }}">Official roster bio</a></p>
+  </div>
+</div>
+{% endblock %}

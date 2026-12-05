@@ -1,0 +1,130 @@
+{% extends "base.html" %}
+{% from "macros.html" import player_card, game_line, logo %}
+{% block main %}
+<section class="hero">
+  {% if state == 'preseason' %}
+    <p class="hero__state">{% if opener %}The {{ season }} season starts {{ opener.strftime('%A, %B %-d') }}.{% else %}The {{ season }} season starts in February.{% endif %}</p>
+  {% elif state == 'complete' %}
+    <p class="hero__state">Season complete. Final {{ season }} stats.</p>
+  {% else %}
+    <p class="hero__state">{{ season }} season · week of {{ week_label }}</p>
+  {% endif %}
+</section>
+
+<section class="week" aria-labelledby="week-h">
+  <h2 id="week-h" class="section-h">This week <span>{{ week_label }}</span></h2>
+  {% if this_week %}
+  <ol class="strip">{% for g in this_week %}{{ game_line(g, true) }}{% endfor %}</ol>
+  {% else %}
+  <p class="empty">No games this week.{% if state == 'preseason' and opener %} Opening day is {{ opener.strftime('%B %-d') }}.{% endif %}</p>
+  {% endif %}
+</section>
+
+<section class="boards" aria-labelledby="boards-h">
+  <h2 id="boards-h" class="section-h">Leaderboards <span>{{ stats_season }}{% if stats_season != season %} final{% endif %}</span></h2>
+  <div class="boards__grid">
+  {% for b in boards %}
+    <div class="board">
+      <h3>{{ b.title }}</h3>
+      {% if b.rows %}
+      <ol>
+        {% for it in b.rows %}
+        <li class="board__row{% if not it.qualified %} board__row--nq{% endif %} place-{{ loop.index }}">
+          <span class="board__place">{{ loop.index }}</span>
+          <span class="board__avatar" style="--c1: {{ it.card.colors[0] }}">{{ it.card.initials }}{% if it.card.headshot_url %}<img src="{{ it.card.headshot_url }}" alt="" loading="lazy" onerror="this.remove()">{% endif %}</span>
+          <span class="board__who"><a href="players/{{ it.card.slug }}.html">{{ it.card.name }}</a><small>{{ it.card.school }}</small></span>
+          <span class="board__val" data-count="{{ it.value }}" data-kind="{{ 'avg' if b.title == 'Batting average' else ('int' if b.title == 'Home runs' else 'era') }}">{{ it.display }}</span>
+          {% if not it.qualified %}<span class="nq">not yet qualified</span>{% endif %}
+        </li>
+        {% endfor %}
+      </ol>
+      {% else %}<p class="empty">No one on this board yet.</p>{% endif %}
+    </div>
+  {% endfor %}
+  </div>
+  {% if boards_count < 6 %}<p class="note">More players join the boards as the season starts.</p>{% endif %}
+  <p class="note">Qualifying: batting average needs 2 plate appearances per team game; ERA and WHIP need 1 inning pitched per team game.</p>
+</section>
+
+<section id="players" aria-labelledby="players-h">
+  <h2 id="players-h" class="section-h">Players</h2>
+  <div class="pgrid">{% for c in cards %}{{ player_card(c, root) }}{% endfor %}</div>
+</section>
+
+<section id="teams" aria-labelledby="teams-h">
+  <h2 id="teams-h" class="section-h">Teams</h2>
+  <div class="tgrid">
+  {% for t in team_cards %}
+    <article class="tcard" style="--c1: {{ t.colors[0] }}; --c2: {{ t.colors[1] }}">
+      <header class="tcard__head">
+        {{ logo(t.school, t.colors, 44) }}
+        <div><h3><a href="teams/{{ t.slug }}.html">{{ t.name }}</a></h3>
+        <p class="tcard__players">{% for p in t.players %}<a href="players/{{ p.slug }}.html">{{ p.name }}</a>{% if not loop.last %}, {% endif %}{% endfor %}</p></div>
+        {% if t.rpi and t.rpi.rank %}<span class="rpi-chip">RPI #{{ t.rpi.rank }}</span>{% endif %}
+      </header>
+      <dl class="rec">
+        <div><dt>Overall</dt><dd>{{ t.record.overall }}</dd></div>
+        <div><dt>Conf</dt><dd>{{ t.record.conference or '—' }}</dd></div>
+        <div><dt>Home</dt><dd>{{ t.record.home }}</dd></div>
+        <div><dt>Away</dt><dd>{{ t.record.away }}</dd></div>
+        <div><dt>Neutral</dt><dd>{{ t.record.neutral }}</dd></div>
+        <div><dt>Last 10</dt><dd>{{ t.record.last10 }}</dd></div>
+        <div><dt>Streak</dt><dd>{{ t.record.streak or '—' }}</dd></div>
+      </dl>
+      <h4>This week</h4>
+      {% if t.this_week %}<ol class="games">{% for g in t.this_week %}{{ game_line(g) }}{% endfor %}</ol>{% else %}<p class="empty">No games this week.</p>{% endif %}
+      <h4>Last week</h4>
+      {% if t.last_week %}<ol class="games">{% for g in t.last_week %}{{ game_line(g) }}{% endfor %}</ol>{% else %}<p class="empty">No games last week.</p>{% endif %}
+      <p class="tcard__links"><a href="teams/{{ t.slug }}.html">Full schedule</a> · <a href="calendar.html#{{ t.slug }}">📅 Add to calendar</a></p>
+      {% if t.source %}<p class="source">Source: <a href="{{ t.source_url }}">{{ t.source }}</a>{% if t.stale %} (last good copy){% endif %}</p>{% endif %}
+    </article>
+  {% endfor %}
+  </div>
+</section>
+
+<div class="split">
+<section id="news" class="news" aria-labelledby="news-h">
+  <h2 id="news-h" class="section-h">News</h2>
+  <div class="filters" role="group" aria-label="Filter news by player" hidden>
+    <button type="button" class="chip is-on" data-filter="all">Everyone</button>
+    {% for c in cards %}<button type="button" class="chip" data-filter="{{ c.slug }}">{{ c.name.split()[0] }}</button>{% endfor %}
+  </div>
+  {% if news %}
+  <ol class="feed" tabindex="0" aria-label="News items">
+    {% for n in news %}
+    <li class="feed__item" data-players="{{ n.players|join(' ') }}"{% if n.honor %} data-tt="in the news: {{ n.title }}"{% endif %}>
+      <p class="feed__tags">{% for s in n.players %}{% set pc = players_by_slug.get(s) %}{% if pc %}<span class="tag" style="--c1: {{ pc.colors[0] }}">{{ pc.name }}</span>{% endif %}{% endfor %}</p>
+      <h3><a href="{{ n.url }}">{{ n.title }}</a></h3>
+      <p class="feed__meta">{{ n.source }}{% if n.date %} · {{ n.date|newsdate }}{% endif %}</p>
+      <p class="feed__sum">{{ n.summary }}</p>
+    </li>
+    {% endfor %}
+  </ol>
+  {% else %}<p class="empty">No news yet.</p>{% endif %}
+</section>
+
+<section id="rpi" class="rpi" aria-labelledby="rpi-h">
+  <h2 id="rpi-h" class="section-h">Rankings</h2>
+  {% if rpi.released %}
+    <table class="rpi__table">
+      <caption>RPI for tracked teams · <a href="{{ rpi.url }}">{{ rpi.source }}</a></caption>
+      <thead><tr><th scope="col">RPI</th><th scope="col">Team</th><th scope="col">Record</th><th scope="col">SOS</th></tr></thead>
+      <tbody>{% for t in rpi.teams %}<tr><td>{{ t.rank or '—' }}</td><td>{{ t.team }}</td><td>{{ t.record or '—' }}</td><td>{{ t.sos or '—' }}</td></tr>{% endfor %}</tbody>
+    </table>
+    <details><summary>National RPI top 25</summary>
+      <ol class="top25">{% for t in rpi.top25 %}<li><span>{{ t.rank }}</span> {{ t.team }} <small>{{ t.record }}</small></li>{% endfor %}</ol>
+    </details>
+  {% else %}
+    <p class="rpi__note">RPI not yet released{% if rpi.poll %}, showing national poll{% endif %}.</p>
+    {% if rpi.poll %}
+    <table class="rpi__table">
+      <caption><a href="{{ rpi.poll.url }}">{{ rpi.poll.name }}</a>{% if state == 'preseason' %} (latest published){% endif %}</caption>
+      <thead><tr><th scope="col">Rank</th><th scope="col">Team</th><th scope="col">Record</th></tr></thead>
+      <tbody>{% for t in rpi.poll.teams %}<tr{% if t.team in players_by_slug.values()|map(attribute='school')|list %} class="is-tracked"{% endif %}><td>{{ t.rank }}</td><td>{{ t.team }}</td><td>{{ t.record }}</td></tr>{% endfor %}</tbody>
+    </table>
+    {% endif %}
+    <p class="note">Teams outside the top 25: see each team card for record and conference standing.</p>
+  {% endif %}
+</section>
+</div>
+{% endblock %}

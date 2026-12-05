@@ -1,2 +1,0 @@
-URL https://ramblinwreck.com/sports/w-softbl/feed/
-ERROR https://ramblinwreck.com/sports/w-softbl/feed/ returned HTTP 404

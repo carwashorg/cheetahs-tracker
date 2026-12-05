@@ -4,55 +4,199 @@
     "nickname": "Gamecocks",
     "conference": "SEC",
     "athletics_site": "https://gamecocksonline.com",
-    "roster_url": "https://gamecocksonline.com/sports/softball/roster/"
+    "roster_url": "https://gamecocksonline.com/sports/softball/roster/",
+    "platform": "wmt",
+    "tz": "America/New_York",
+    "colors": [
+      "#73000A",
+      "#000000"
+    ],
+    "ncaa_logo": "south-carolina",
+    "schedule_url": "https://gamecocksonline.com/sports/softball/schedule/season/{season}/",
+    "stats_url": "https://gamecocksonline.com/sports/softball/cumestats/season/{season}/",
+    "news_pages": [
+      "https://gamecocksonline.com/sports/softball/news/"
+    ],
+    "conference_site": "https://www.secsports.com",
+    "conference_sidearm": false,
+    "rpi_name": "South Carolina",
+    "home_city": "Columbia"
   },
   "Georgia Tech": {
     "slug": "georgia-tech",
     "nickname": "Yellow Jackets",
     "conference": "ACC",
     "athletics_site": "https://ramblinwreck.com",
-    "roster_url": "https://ramblinwreck.com/sports/w-softbl/roster/"
+    "roster_url": "https://ramblinwreck.com/sports/w-softbl/roster/",
+    "platform": "wmt",
+    "tz": "America/New_York",
+    "colors": [
+      "#B3A369",
+      "#003057"
+    ],
+    "ncaa_logo": "georgia-tech",
+    "schedule_url": "https://ramblinwreck.com/sports/w-softbl/schedule/season/{season_minus_1}/",
+    "stats_url": "https://ramblinwreck.com/sports/w-softbl/stats/season/{season_minus_1}/",
+    "news_pages": [
+      "https://ramblinwreck.com/sports/w-softbl/news/"
+    ],
+    "conference_site": "https://theacc.com",
+    "conference_sidearm": true,
+    "rpi_name": "Georgia Tech",
+    "home_city": "Atlanta"
   },
   "Northwestern": {
     "slug": "northwestern",
     "nickname": "Wildcats",
     "conference": "Big Ten",
     "athletics_site": "https://nusports.com",
-    "roster_url": "https://nusports.com/sports/softball/roster"
+    "roster_url": "https://nusports.com/sports/softball/roster",
+    "platform": "wmt",
+    "tz": "America/Chicago",
+    "colors": [
+      "#4E2A84",
+      "#B6ACD1"
+    ],
+    "ncaa_logo": "northwestern",
+    "schedule_url": "https://nusports.com/sports/softball/schedule/season/{season}",
+    "stats_url": "https://nusports.com/sports/softball/stats/season/{season}",
+    "news_pages": [
+      "https://nusports.com/sports/softball/news"
+    ],
+    "rss": [
+      "https://nusports.com/rss?path=softball"
+    ],
+    "conference_site": "https://bigten.org",
+    "conference_sidearm": true,
+    "rpi_name": "Northwestern",
+    "home_city": "Evanston"
   },
   "Creighton": {
     "slug": "creighton",
     "nickname": "Bluejays",
     "conference": "Big East",
     "athletics_site": "https://gocreighton.com",
-    "roster_url": "https://gocreighton.com/sports/softball/roster"
+    "roster_url": "https://gocreighton.com/sports/softball/roster",
+    "platform": "sidearm-nextgen",
+    "tz": "America/Chicago",
+    "colors": [
+      "#005CA9",
+      "#0A2240"
+    ],
+    "ncaa_logo": "creighton",
+    "schedule_url": "https://gocreighton.com/sports/softball/schedule/{season}",
+    "stats_url": "https://gocreighton.com/sports/softball/stats/{season}",
+    "news_pages": [
+      "https://gocreighton.com/sports/softball/news"
+    ],
+    "rss": [
+      "https://gocreighton.com/rss?path=softball"
+    ],
+    "conference_site": "https://www.bigeast.com",
+    "conference_sidearm": true,
+    "rpi_name": "Creighton",
+    "home_city": "Omaha"
   },
   "Cal Poly": {
     "slug": "cal-poly",
     "nickname": "Mustangs",
     "conference": "Big West",
     "athletics_site": "https://gopoly.com",
-    "roster_url": "https://gopoly.com/sports/softball/roster"
+    "roster_url": "https://gopoly.com/sports/softball/roster",
+    "platform": "sidearm-nextgen",
+    "tz": "America/Los_Angeles",
+    "colors": [
+      "#154734",
+      "#BD8B13"
+    ],
+    "ncaa_logo": "cal-poly",
+    "schedule_url": "https://gopoly.com/sports/softball/schedule/{season}",
+    "stats_url": "https://gopoly.com/sports/softball/stats/{season}",
+    "news_pages": [
+      "https://gopoly.com/sports/softball/news"
+    ],
+    "rss": [
+      "https://gopoly.com/rss?path=softball"
+    ],
+    "conference_site": "https://bigwest.org",
+    "conference_sidearm": true,
+    "rpi_name": "Cal Poly",
+    "home_city": "San Luis Obispo"
   },
   "Toledo": {
     "slug": "toledo",
     "nickname": "Rockets",
     "conference": "MAC",
     "athletics_site": "https://utrockets.com",
-    "roster_url": "https://utrockets.com/sports/softball/roster"
+    "roster_url": "https://utrockets.com/sports/softball/roster",
+    "platform": "sidearm-nextgen",
+    "tz": "America/New_York",
+    "colors": [
+      "#003E7E",
+      "#FFD200"
+    ],
+    "ncaa_logo": "toledo",
+    "schedule_url": "https://utrockets.com/sports/softball/schedule/{season}",
+    "stats_url": "https://utrockets.com/sports/softball/stats/{season}",
+    "news_pages": [],
+    "rss": [
+      "https://utrockets.com/rss?path=softball"
+    ],
+    "conference_site": "https://getsomemaction.com",
+    "conference_sidearm": true,
+    "rpi_name": "Toledo",
+    "home_city": "Toledo"
   },
   "Penn": {
     "slug": "penn",
     "nickname": "Quakers",
     "conference": "Ivy League",
     "athletics_site": "https://pennathletics.com",
-    "roster_url": "https://pennathletics.com/sports/softball/roster"
+    "roster_url": "https://pennathletics.com/sports/softball/roster",
+    "platform": "sidearm-classic",
+    "tz": "America/New_York",
+    "colors": [
+      "#990000",
+      "#011F5B"
+    ],
+    "ncaa_logo": "penn",
+    "schedule_url": "https://pennathletics.com/sports/softball/schedule/{season}?print=true",
+    "stats_url": "https://pennathletics.com/sports/softball/stats/{season}",
+    "news_pages": [
+      "https://pennathletics.com/sports/softball/news"
+    ],
+    "rss": [
+      "https://pennathletics.com/rss?path=softball"
+    ],
+    "conference_site": "https://ivyleague.com",
+    "conference_sidearm": true,
+    "rpi_name": "Penn",
+    "home_city": "Philadelphia"
   },
   "Akron": {
     "slug": "akron",
     "nickname": "Zips",
     "conference": "MAC",
     "athletics_site": "https://gozips.com",
-    "roster_url": "https://gozips.com/sports/softball/roster"
+    "roster_url": "https://gozips.com/sports/softball/roster",
+    "platform": "sidearm-nextgen",
+    "tz": "America/New_York",
+    "colors": [
+      "#041E42",
+      "#A89968"
+    ],
+    "ncaa_logo": "akron",
+    "schedule_url": "https://gozips.com/sports/softball/schedule/{season}",
+    "stats_url": "https://gozips.com/sports/softball/stats/{season}",
+    "news_pages": [
+      "https://gozips.com/sports/softball/news"
+    ],
+    "rss": [
+      "https://gozips.com/rss?path=softball"
+    ],
+    "conference_site": "https://getsomemaction.com",
+    "conference_sidearm": true,
+    "rpi_name": "Akron",
+    "home_city": "Akron"
   }
 }

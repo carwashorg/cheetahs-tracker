@@ -1,0 +1,34 @@
+{% extends "base.html" %}
+{% block title %}Add games to your calendar · {{ settings.site_title }}{% endblock %}
+{% block main %}
+<section class="cal">
+  <h1 class="section-h">Add games to your calendar</h1>
+  <p>Subscribe once and games show up in your calendar on their own. Times, rainouts and final scores update automatically.</p>
+  {% set base = site_url.replace('https://', '') %}
+  <div class="calgrid">
+    <article class="calcard calcard--all" id="all">
+      <h2>Every tracked team</h2>
+      <p><a class="button" href="webcal://{{ base }}calendar/all.ics">📅 Subscribe on iPhone or Mac</a></p>
+      <p><a class="button button--ghost" href="https://calendar.google.com/calendar/r?cid={{ ('webcal://' ~ base ~ 'calendar/all.ics')|urlencode }}">Add to Google Calendar</a></p>
+      <p class="url">Calendar address: <code>{{ site_url }}calendar/all.ics</code></p>
+    </article>
+    {% for t in team_cards %}
+    <article class="calcard" id="{{ t.slug }}" style="--c1: {{ t.colors[0] }}">
+      <h2>{{ t.name }}</h2>
+      <p class="muted">{% for p in t.players %}{{ p.name }}{% if not loop.last %}, {% endif %}{% endfor %}</p>
+      <p><a class="button" href="webcal://{{ base }}calendar/{{ t.slug }}.ics">📅 iPhone or Mac</a></p>
+      <p><a class="button button--ghost" href="https://calendar.google.com/calendar/r?cid={{ ('webcal://' ~ base ~ 'calendar/' ~ t.slug ~ '.ics')|urlencode }}">Google Calendar</a></p>
+      <p class="url"><code>{{ site_url }}calendar/{{ t.slug }}.ics</code></p>
+    </article>
+    {% endfor %}
+  </div>
+  <h2 class="section-h">How it works</h2>
+  <ul class="howto">
+    <li><strong>iPhone, iPad or Mac:</strong> tap a "📅" button, then tap Subscribe. Apple usually checks for updates every hour to once a day.</li>
+    <li><strong>Google Calendar:</strong> click "Google Calendar" while signed in on a computer, then Add. On a phone, open Google Calendar on the web first. Google checks for updates on its own schedule, often every 12 to 24 hours or longer.</li>
+    <li><strong>Outlook:</strong> copy the calendar address. In Outlook on the web, go to Calendar, then Add calendar, then Subscribe from web, paste the address and save. In Outlook for Windows: Add Calendar, then From Internet.</li>
+    <li>Times are set with the correct time zone, so they show in your own local time. Games without a set time show as all-day events.</li>
+    <li>Postponed games are marked "POSTPONED". Canceled games are removed.</li>
+  </ul>
+</section>
+{% endblock %}

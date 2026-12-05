@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>{% block title %}{{ settings.site_title }}{% endblock %}</title>
+<meta name="description" content="Following former Chicago Cheetahs through their college softball careers.">
+<meta name="theme-color" content="#111318">
+<link rel="icon" href="{{ root }}static/cheetahs-logo.png">
+<link rel="apple-touch-icon" href="{{ root }}static/cheetahs-logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{{ root }}static/site.css">
+</head>
+<body class="page-{{ page }}">
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <div class="wrap masthead__inner">
+    <a class="brand" href="{{ root }}index.html" aria-label="Cheetahs Alumni Tracker home">
+      <img class="brand__logo" src="{{ root }}static/cheetahs-logo.png" alt="Chicago Cheetahs Connolly 18U logo" width="88" height="88">
+      <span class="brand__text">
+        <span class="brand__title">Cheetahs Alumni Tracker</span>
+        <span class="brand__sub">Former Chicago Cheetahs in college softball</span>
+      </span>
+    </a>
+    <nav class="topnav" aria-label="Sections">
+      <a href="{{ root }}index.html#players">Players</a>
+      <a href="{{ root }}index.html#teams">Teams</a>
+      <a href="{{ root }}index.html#news">News</a>
+      <a href="{{ root }}calendar.html">Calendar</a>
+    </nav>
+    <p class="updated">Last updated <time>{{ updated }}</time></p>
+  </div>
+  <svg class="seams" viewBox="0 0 1200 40" preserveAspectRatio="none" aria-hidden="true"><path d="M0 20 Q 150 -5 300 20 T 600 20 T 900 20 T 1200 20" fill="none" stroke="#e33b2e" stroke-width="2" stroke-dasharray="6 7"/></svg>
+</header>
+{% if test_mode %}<div class="testbanner">Test build: showing {{ season }} season as of {{ as_of.strftime('%b %-d, %Y') }}.</div>{% endif %}
+<main id="main" class="wrap">
+{% block main %}{% endblock %}
+</main>
+<footer class="footer wrap">
+  <p>A family fan site. Stats, schedules and photos come from each school's official athletics website, conference sites and NCAA.com. Every number links back to where it came from.</p>
+  <p><a href="{{ root }}calendar.html">Add games to your calendar</a> · <a href="https://github.com/carwashorg/cheetahs-tracker">How this site works</a></p>
+  <button class="tt-secret" type="button" aria-label="A bit of Cheetahs history" data-tt-secret><img src="{{ root }}static/tiny-tyson.png" alt="" width="18" height="28"></button>
+</footer>
+<template id="tt-template"><span class="tt" role="img" aria-label="Tiny Tyson approves"><img src="{{ root }}static/tiny-tyson.png" alt="Tiny Tyson" width="54" height="85"><span class="tt__bubble"></span></span></template>
+<script src="{{ root }}static/site.js" defer></script>
+</body>
+</html>

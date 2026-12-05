@@ -92,7 +92,7 @@ def _cache_path(url: str) -> Path:
     return CACHE_DIR / (hashlib.sha256(url.encode()).hexdigest() + ".json")
 
 
-def get(url: str, *, use_cache: bool = True) -> Page:
+def get(url: str, *, use_cache: bool = True, ttl: int | None = None) -> Page:
     """Fetch a page politely. Raises FetchError with a readable reason."""
     domain = _domain(url)
     if domain in BLOCKED_DOMAINS or domain.removeprefix("www.") in BLOCKED_DOMAINS:
@@ -101,7 +101,7 @@ def get(url: str, *, use_cache: bool = True) -> Page:
     cache_file = _cache_path(url)
     if use_cache and cache_file.exists():
         cached = json.loads(cache_file.read_text())
-        if time.time() - cached["fetched_at"] < CACHE_TTL_SECONDS:
+        if time.time() - cached["fetched_at"] < (ttl if ttl is not None else CACHE_TTL_SECONDS):
             return Page(cached["url"], cached["status"], cached["text"], True)
 
     if not _robots_allows(url):

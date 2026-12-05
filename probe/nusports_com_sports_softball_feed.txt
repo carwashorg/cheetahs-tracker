@@ -1,2 +1,0 @@
-URL https://nusports.com/sports/softball/feed
-ERROR https://nusports.com/sports/softball/feed returned HTTP 404
