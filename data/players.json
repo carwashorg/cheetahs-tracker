@@ -85,7 +85,12 @@
       "Akron softball",
       "Zips"
     ],
-    "active": true
+    "active": true,
+    "overrides": {
+      "class_year": "Sophomore",
+      "until_roster_season": "2027",
+      "note": "Akron's site still shows its 2026 roster. Once it shows 2027, the roster wins."
+    }
   },
   {
     "name": "Ana Cisek",

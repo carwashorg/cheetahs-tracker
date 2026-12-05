@@ -8,13 +8,37 @@ from tracker import fetch
 OUT = Path("probe"); OUT.mkdir(exist_ok=True)
 KEY = re.compile(r"\.ics|webcal|calendar|stats|schedule|rss|boxscore|box-score|rpi|ranking|api", re.I)
 
+def nuxt_inventory(text, pattern):
+    from tracker import nuxt
+    data = nuxt.page_data(text)
+    if data is None:
+        return ["NUXT none"]
+    rx = re.compile(pattern, re.I)
+    out, seen = [], set()
+    for d in nuxt.walk(data):
+        if any(rx.search(str(k)) for k in d):
+            ks = tuple(sorted(map(str, d)))
+            if ks in seen:
+                continue
+            seen.add(ks)
+            out.append("NUXTKEYS " + ", ".join(ks)[:800])
+            out.append("NUXTSAMPLE " + json.dumps(d, default=str)[:2500])
+            if len(seen) >= 8:
+                break
+    return out or ["NUXT no match"]
+
 def describe(url):
+    pattern = None
+    if "#nuxt=" in url:
+        url, pattern = url.split("#nuxt=", 1)
     lines = [f"URL {url}"]
     try:
         p = fetch.get(url)
     except fetch.FetchError as e:
         return lines + [f"ERROR {e}"]
     lines.append(f"FINAL {p.url} len={len(p.text)}")
+    if pattern:
+        lines += nuxt_inventory(p.text, pattern)
     if p.text.lstrip().startswith("<?xml") or "<rss" in p.text[:500]:
         return lines + ["XML", p.text[:6000]]
     if p.text.lstrip().startswith("BEGIN:VCALENDAR"):
@@ -46,6 +70,7 @@ def describe(url):
 
 urls = [u.strip() for u in Path(sys.argv[1]).read_text().splitlines() if u.strip() and not u.startswith("#")]
 for u in urls:
-    name = re.sub(r"[^a-z0-9]+", "_", u.lower().split("//", 1)[-1])[:90]
+    name = re.sub(r"#.*", "", u)
+    name = re.sub(r"[^a-z0-9]+", "_", name.lower().split("//", 1)[-1])[:90]
     (OUT / f"{name}.txt").write_text("\n".join(describe(u)) + "\n")
     print("done", u)
