@@ -1,19 +1,35 @@
 # Cheetahs Alumni Tracker
 
-A fan website that follows former Chicago Cheetahs travel-softball players through their college (NCAA) softball careers: stats, leaderboards, news, team schedules, RPI rankings and calendar feeds.
+A fan website that follows former Chicago Cheetahs travel-softball players through their college (NCAA) softball careers. It has player cards, leaderboards, news, team schedules and records, rankings, and calendar feeds you can subscribe to.
 
-The full plan is in [SPEC.md](SPEC.md).
+- **The website:** https://carwashorg.github.io/cheetahs-tracker/
+- **Add games to your calendar:** https://carwashorg.github.io/cheetahs-tracker/calendar.html
+- **The full plan:** [SPEC.md](SPEC.md)
 
-## Where things stand
+The site updates itself. You don't need to do anything during the season.
 
-The site is being built in steps (SPEC.md section 8).
+## When it updates
 
-- **Step 1, done:** the player list and the roster check. The site checks every player against her school's official roster.
-- **Steps 2 to 7, not started:** stats, schedules, news, leaderboards, design, the weekly refresh and the website itself.
+| What | When | What it does |
+|---|---|---|
+| Weekly refresh | Monday evenings, Feb 1 to Jun 15 | Everything: rosters, stats, schedules, news, rankings |
+| Weekly refresh | Monday evenings, Jan 1 to Jan 31 | Schedules only, so calendars fill in before opening day |
+| Daily refresh | Every morning about 6 am Central, Jan 1 to Jun 15 | Schedules, scores and calendars only |
+| Rest of the year | — | Nothing changes. The site keeps the final season's data. |
 
-## The player list
+Each refresh saves the new data in this repository and republishes the website.
 
-All players are listed in [`data/players.json`](data/players.json). Each player is one block like this:
+### Refresh right now ("Run now")
+
+1. Open the **Actions** tab at the top of this page on GitHub.
+2. Click **Weekly refresh** on the left.
+3. Click **Run workflow**, keep "full", then click the green **Run workflow** button.
+
+It takes about 10 to 15 minutes. A manual run works any time of year.
+
+## Add a player
+
+All players are listed in [`data/players.json`](data/players.json). Each player is one block:
 
 ```json
 {
@@ -27,41 +43,72 @@ All players are listed in [`data/players.json`](data/players.json). Each player 
 }
 ```
 
-What each line means:
-
-- **name**: the player's name.
-- **school**: her college. It must match a school name in [`data/schools.json`](data/schools.json) exactly, such as "Cal Poly" or "Penn".
-- **roster_url**: leave it as `""`. The roster check fills it in. You only need it for a school that isn't in `schools.json` yet. In that case, paste the link to that school's softball roster page here.
-- **aliases**: other spellings the school might use, such as `["Chiqui Vazquez"]` or `["Sammy Lehnherr"]`. Leave it as `[]` if there are none.
-- **news_keywords**: words that help the news search find the right person, usually the team and its nickname.
-- **active**: `true` shows her on the site. `false` hides her but keeps her history.
-
-### How to add a player
-
 1. Open [`data/players.json`](data/players.json) on GitHub and click the pencil icon (Edit).
-2. Copy one whole player block, from `{` to `}`, and paste it after the last one. Put a comma between blocks, and no comma after the last block.
-3. Change the name, school and keywords.
+2. Copy one whole block, from `{` to `}`, and paste it after the last one. Put a comma between blocks, and no comma after the last block.
+3. Change the name, school and keywords. The school must match a name in [`data/schools.json`](data/schools.json) exactly (for example "Cal Poly" or "Penn").
 4. Click **Commit changes**.
+5. Do "Run now" above. Her card appears when it finishes.
 
-The roster check runs on its own after you save. A couple of minutes later, open [`reports/roster-check.md`](reports/roster-check.md) to see if she was found.
+What the other lines mean:
 
-If the edit breaks the file (usually a missing or extra comma), the check fails and GitHub emails you. Open the file and compare it with the blocks around it.
+- **aliases**: other spellings the school uses, such as `["Chiqui Vazquez"]`. Use `[]` if there are none.
+- **active**: `true` shows her. `false` hides her but keeps her history.
+- **overrides**: optional. It fixes a roster detail the school's website has wrong. Sammy Lehnherr has one: Akron's site still shows its 2026 roster, so her class is set to Sophomore. It stops applying once Akron posts its 2027 roster.
 
-## The roster check
+**A player at a new school:** the school also needs a block in `data/schools.json` with its website links. That takes some technical setup. Ask whoever maintains the code, or open an issue on GitHub.
 
-The roster check reads each school's official softball roster page. It finds each player and saves her position, class year, jersey number, hometown and photo link.
+### Checking that a player was found
 
-- **Results for people:** [`reports/roster-check.md`](reports/roster-check.md). Each player is marked ✅ on roster, ⚠️ possible match (similar name), ❌ not on roster, or ⛔ page couldn't be read.
-- **Results for the website:** `data/players.resolved.json`. The computer writes this file. Don't edit it by hand. Your changes would be overwritten.
-- If a player isn't on her listed school's roster, she is flagged. The site never guesses a different school. If she transferred, change her `school` yourself.
-
-**To run the check now:** on GitHub, go to the **Actions** tab, choose **Roster check** on the left, click **Run workflow**, then click the green **Run workflow** button.
+After a refresh, open [`reports/roster-check.md`](reports/roster-check.md). Each player is marked ✅ on roster, ⚠️ possible match (similar name), ❌ not on roster, or ⛔ page couldn't be read. If a player isn't on her listed school's roster (for example after a transfer), she's flagged. The site never guesses a different school. Change her `school` yourself.
 
 ## When something breaks
 
-- GitHub emails the repo owner when a run fails. Click the link in the email, or open the **Actions** tab and click the red ❌ run. The step with the ❌ shows what went wrong.
-- If a school's website can't be reached, the check keeps the last good information for that player and notes it in the report.
-- The tracker is a polite visitor to school websites. It names itself, waits 2 seconds between pages, and follows each site's robots rules. It never gets around logins or "are you a robot" checks.
+- **You'll get an email from GitHub** if a refresh fails. Click the link in the email, or open the **Actions** tab and click the run with the red ❌.
+- **The site keeps the last good data** when a source can't be read. Cards then show an "as of" date.
+- **What happened on the last refresh:** [`reports/build-log.md`](reports/build-log.md). It lists every website that was read and which backup source was used.
+- **A common cause:** a school redesigns its website. The log names the school and the page. That needs a code fix.
+
+## Where the data comes from
+
+| Data | First choice | Backup |
+|---|---|---|
+| Stats | The school's athletics website | The conference website's stats tables |
+| Schedules and scores | The school's schedule page | The same school's text-only or grid schedule |
+| News | School and conference news feeds and news pages | — |
+| Rankings | NCAA.com official RPI | WarrenNolan.com RPI; before the NCAA releases RPI (mid-March), the national top-25 poll from NCAA.com |
+| Photos | The school's official roster page | Initials |
+| Team X (Twitter) link | The X link the school posts on its own softball pages | None, or add one by hand (below) |
+
+The tracker is a polite visitor. It names itself, waits 2 seconds between pages on the same site, follows each site's robots rules, and never gets around logins, paywalls or "are you a robot" checks. If every source is blocked, the site keeps the last good data and shows its "as of" date.
+
+Known limits:
+
+- **Google News isn't used.** Google's robots rules ask automated readers to stay out of its news search. News comes from school and conference sites instead.
+- **NCAA's stats site** (stats.ncaa.org) blocks automated readers, so it can't be a backup.
+- **X (Twitter) is a link, not a feed.** X charges for its API and blocks automated readers, so the site doesn't show posts from X. Each team card has a "Follow on X" link to the team's official softball account, but only when the school links that account on its own softball pages. That way the site never guesses a handle. To add or fix one, put `"x_handle": "PennSoftball"` (for example) under the school in [`data/schools.json`](data/schools.json). That always wins.
+- **Home or neutral?** A "vs." game in the school's home city is a home game. If a team plays home games somewhere else, list the place under `home_venues` for that school in `data/schools.json`. Northwestern has "Rosemont" because its 2026 home series were played at The Ballpark at Rosemont. Penn has "Penn Park".
+- **Conference records** show for teams whose schedule page marks conference games. That covers most schools. Georgia Tech's and Northwestern's pages don't mark them, so their conference record shows "—".
+- **Next season's schedule** shows as soon as a school posts it. If a school's page for the new season still shows last year's games, the site ignores that page rather than relabel old games.
+- **News summaries are written by the site** from facts (who, which school, which source). Article text is never copied. Only articles that name the player and mention softball, her school, team or conference are kept.
+
+## The fun parts
+
+- **🔥 Hot week** shows on a player card when her last week was strong. For a hitter that's .400 or better with at least 6 at-bats and an extra-base hit. For a pitcher it's 7+ innings with an ERA of 2.00 or lower.
+- **🐆 Cheetahs reunion** marks any game between two tracked teams.
+- **Tiny Tyson**, a piece of Cheetahs history, pops up on one standout card or news story each time the page loads. He picks at random from everything that qualifies:
+  - **Season:** a qualified hitter batting .400+ or with a 1.200+ OPS; 15+ home runs; a qualified pitcher with an ERA of 1.50 or lower or a WHIP of 0.90 or lower.
+  - **Week:** 2+ home runs, or .500+ with at least 8 at-bats; a pitcher with 10+ innings and no more than 1 earned run.
+  - **News:** a headline naming an honor (Player, Pitcher or Freshman of the Week or Year; All-American; All-Conference; no-hitter; perfect game; walk-off; grand slam; record).
+  - Hover over or tap him to see why he showed up. There's also a tiny Tiny Tyson hiding in the page footer.
+- **Leaderboard qualifying:** batting average needs 2 plate appearances per team game. ERA and WHIP need 1 inning pitched per team game. Players below that show in a lighter "not yet qualified" style.
+
+## Which season is shown
+
+[`data/settings.json`](data/settings.json) has `"season": "auto"`. From August on, the site shows the upcoming season. Returning players show last season's final stats, labeled as such, until they play in the new season. Freshmen get a "College debut coming" card until their first game. To pin a season, change `"auto"` to a year like `2027`.
+
+## Publishing (one-time setup)
+
+The website is published by GitHub Pages from the workflows in this repository. In **Settings → Pages**, "Source" must be set to **GitHub Actions**. That's set once and never changes.
 
 ## No passwords or keys
 
@@ -69,6 +116,10 @@ This project uses only public web pages. It needs no passwords or keys, and none
 
 ## For whoever maintains the code
 
-- Python 3.12. Install with `pip install -r requirements.txt`. Run the check with `python scripts/discover_rosters.py`.
-- `tracker/fetch.py` handles all web requests: user-agent, 2-second per-site delay, robots.txt and a disk cache in `.cache/`. To test the fallback chain, set `TRACKER_BLOCK_DOMAINS=gocreighton.com` to block a site on purpose.
-- `tracker/rosters.py` reads roster and bio pages.
+- Python 3.12. `pip install -r requirements.txt`.
+- `python scripts/build.py` runs a full refresh. Add `--schedule` for schedules only, or `--render` to rebuild the site from saved data with no web requests. The site is written to `site/`.
+- Test settings (environment variables): `SEASON=2026`, `AS_OF=2026-04-20` (pretend date for "this week"), `TRACKER_BLOCK_DOMAINS=gopoly.com` (block a site to test the backups), `SKIP_ROSTER_CHECK=1`.
+- `scripts/check_window.py full|schedule` is the season-date check. Use `PRETEND_DATE=2026-08-01` to test it. The Weekly refresh workflow's "pretend date" box does the same.
+- Code layout: `tracker/fetch.py` (polite cached fetching), `tracker/rosters.py`, `tracker/stats.py`, `tracker/schedule.py`, `tracker/news.py`, `tracker/rpi.py` (one module per data type, each with its source chain), `tracker/render.py` plus `site_src/` (templates, CSS, JS) for the website and calendar feeds.
+- Data files: `data/stats/<season>.json`, `data/schedules/<season>.json`, `data/news.json`, `data/rpi.json`, `data/history/<season>/<date>.json` (weekly snapshots used for "this week" lines), `data/calendar-sequence.json` (keeps calendar updates from creating duplicates).
+- Workflows: `refresh-weekly.yml`, `refresh-daily.yml`, `publish.yml` (republish when `main` changes), `roster-check.yml`, `test-build.yml` (runs on work branches only).

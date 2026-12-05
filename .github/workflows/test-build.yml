@@ -1,0 +1,87 @@
+# Used while building: on pushes to work branches, run a full refresh against the
+# 2026 season so the results can be checked before anything is published.
+name: Test build (2026 season)
+
+on:
+  push:
+    branches: ["claude/**"]
+    paths: ["tracker/**", "scripts/build.py", "data/schools.json", "data/players.json", ".github/workflows/test-build.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: test-build-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - uses: actions/cache@v4
+        with:
+          path: .cache/http
+          key: http-test-${{ github.run_id }}
+          restore-keys: http-test-
+      - name: Full refresh, 2026 season
+        continue-on-error: true   # results go to reports/; a failure here must not email anyone
+        env:
+          SEASON: "2026"
+          AS_OF: "2026-04-20"
+          SKIP_ROSTER_CHECK: "1"
+        run: |
+          python scripts/build.py --crosscheck > reports/test-build-output.txt 2>&1 || echo "build exited with an error" >> reports/test-build-output.txt
+          cp reports/build-log.md reports/test-build-log.md 2>/dev/null || true
+          cat reports/build-log.md >> "$GITHUB_STEP_SUMMARY"
+      - name: Schedule-only refresh, 2027 season (published schedules so far)
+        continue-on-error: true
+        env:
+          SEASON: "2027"
+          SKIP_ROSTER_CHECK: "1"
+        run: |
+          python scripts/build.py --schedule > reports/test-2027-schedule.txt 2>&1 || echo "build exited with an error" >> reports/test-2027-schedule.txt
+          python - >> reports/test-2027-schedule.txt <<'PY2'
+          import json
+          d = json.load(open("data/schedules/2027.json"))
+          teams = d.get("teams", d)
+          for t, v in sorted(teams.items()):
+              g = v.get("games", []) if isinstance(v, dict) else []
+              print(f"{t}: {len(g)} games, {sum(1 for x in g if x.get('conference'))} conference")
+          PY2
+      - name: Fallback test (primary stats site for Cal Poly blocked on purpose)
+        continue-on-error: true
+        env:
+          SEASON: "2026"
+          AS_OF: "2026-04-20"
+          TRACKER_BLOCK_DOMAINS: "gopoly.com"
+        run: |
+          python - <<'PY'
+          import sys; sys.path.insert(0, ".")
+          from tracker import stats
+          from tracker.util import load_json
+          schools = load_json("data/schools.json")
+          log = []
+          res = stats.team_stats("Cal Poly", schools["Cal Poly"], 2026, log)
+          players = load_json("data/players.resolved.json")["players"]
+          karina = next(p for p in players if p["name"] == "Karina Choi")
+          found = stats.find_player(karina, res.get("players", []))
+          lines = ["# Fallback test", "", "Cal Poly's own site was blocked on purpose.", ""] + [f"- {l}" for l in log]
+          lines += ["", f"Karina Choi found: {bool(found)}; source: {res.get('source')}; BA {found['hitting']['BA'] if found and found.get('hitting') else None}"]
+          open("reports/fallback-test.md", "w").write("\n".join(lines) + "\n")
+          print("\n".join(lines))
+          PY
+      - name: Save results to the branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          for p in data/stats data/schedules data/news.json data/rpi.json data/legends.resolved.json data/social.json reports/test-build-output.txt reports/fallback-test.md reports/test-2027-schedule.txt; do git add -f "$p" 2>/dev/null || true; done
+          git commit -qm "Test build results (2026 season)" || exit 0
+          for i in 1 2 3; do git pull -q --rebase --autostash -X theirs && git push && break; sleep 5; done

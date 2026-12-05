@@ -1,0 +1,34 @@
+{% extends "base.html" %}
+{% from "macros.html" import game_line, logo %}
+{% block title %}{{ team.name }} schedule · {{ settings.site_title }}{% endblock %}
+{% block main %}
+<p class="crumb"><a href="../index.html#teams">← All teams</a></p>
+<section class="tcard tcard--page" style="--c1: {{ team.colors[0] }}; --c2: {{ team.colors[1] }}">
+  <header class="tcard__head">
+    {{ logo(team.school, team.colors, 56) }}
+    <div><h1>{{ team.name }} {{ season }} schedule</h1>
+    <p class="tcard__players">Cheetahs: {% for p in team.players %}<a href="../players/{{ p.slug }}.html">{{ p.name }}</a>{% if not loop.last %}, {% endif %}{% endfor %}</p></div>
+  </header>
+  <dl class="rec">
+    <div><dt>Overall</dt><dd>{{ team.record.overall }}</dd></div>
+    <div><dt>Conf</dt><dd>{{ team.record.conference or '—' }}</dd></div>
+    <div><dt>Home</dt><dd>{{ team.record.home }}</dd></div>
+    <div><dt>Away</dt><dd>{{ team.record.away }}</dd></div>
+    <div><dt>Neutral</dt><dd>{{ team.record.neutral }}</dd></div>
+    <div><dt>Last 10</dt><dd>{{ team.record.last10 }}</dd></div>
+    <div><dt>Streak</dt><dd>{{ team.record.streak or '—' }}</dd></div>
+  </dl>
+  <p><a class="button" href="../calendar.html#{{ team.slug }}">📅 Add {{ team.name }} games to your calendar</a>{% if team.x %} <a class="button button--ghost" href="https://x.com/{{ team.x }}" rel="noopener" target="_blank">Team news on X: @{{ team.x }}</a>{% endif %}</p>
+  <div class="filters" role="group" aria-label="Show games" hidden>
+    <button type="button" class="chip is-on" data-sched="all">All games</button>
+    <button type="button" class="chip" data-sched="upcoming">Upcoming</button>
+    <button type="button" class="chip" data-sched="results">Results</button>
+  </div>
+  {% if team.games %}
+  <ol class="games games--full">
+    {% for g in team.games %}{{ game_line(g) }}{% endfor %}
+  </ol>
+  {% else %}<p class="empty">The {{ season }} schedule isn't posted yet.</p>{% endif %}
+  {% if team.source %}<p class="source">Source: <a href="{{ team.source_url }}">{{ team.source }}</a>. Times shown in Central; the home team's local time is in parentheses when different.</p>{% endif %}
+</section>
+{% endblock %}

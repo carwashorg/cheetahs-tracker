@@ -1,0 +1,93 @@
+# Weekly refresh: every Monday evening (Central). Also the "Run now" button.
+#   Feb 1 - Jun 15: full refresh (rosters, stats, schedules, news, RPI)
+#   Jan 1 - Jan 31: schedule-only refresh (so calendars fill in before opening day)
+#   Rest of the year: does nothing, so the site keeps its final season data.
+name: Weekly refresh
+
+on:
+  schedule:
+    - cron: "0 1 * * 2"   # 01:00 UTC Tuesday = 7 pm CST / 8 pm CDT Monday
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "What to refresh"
+        type: choice
+        options: [full, schedule]
+        default: full
+      pretend_date:
+        description: "Testing only: pretend today is this date (YYYY-MM-DD) and obey the season dates"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: site-refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    outputs:
+      ran: ${{ steps.mode.outputs.ran }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Check the season dates
+        id: mode
+        env:
+          PRETEND_DATE: ${{ inputs.pretend_date }}
+        run: |
+          # Manual runs always run, unless a pretend date is given (to test the date check).
+          FORCE=false
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ -z "$PRETEND_DATE" ]; then FORCE=true; fi
+          WANT="${{ inputs.mode || 'full' }}"
+          FULL=$(FORCE=$FORCE python scripts/check_window.py full | tee /dev/stderr | grep -q "running" && echo yes || echo no)
+          SCHED=$(FORCE=$FORCE python scripts/check_window.py schedule | tee /dev/stderr | grep -q "running" && echo yes || echo no)
+          if [ "$FULL" = yes ] && [ "$WANT" = full ]; then echo "mode=full" >> "$GITHUB_OUTPUT"; echo "ran=true" >> "$GITHUB_OUTPUT";
+          elif [ "$SCHED" = yes ]; then echo "mode=schedule" >> "$GITHUB_OUTPUT"; echo "ran=true" >> "$GITHUB_OUTPUT";
+          else echo "mode=none" >> "$GITHUB_OUTPUT"; echo "ran=false" >> "$GITHUB_OUTPUT"; echo "Outside the season dates. Nothing to do."; fi
+      - uses: actions/cache@v4
+        if: steps.mode.outputs.mode != 'none'
+        with:
+          path: .cache/http
+          key: http-${{ github.run_id }}
+          restore-keys: http-
+      - name: Refresh data and build the site
+        if: steps.mode.outputs.mode != 'none'
+        run: |
+          if [ "${{ steps.mode.outputs.mode }}" = schedule ]; then python scripts/build.py --schedule; else python scripts/build.py --crosscheck; fi
+          cat reports/build-log.md >> "$GITHUB_STEP_SUMMARY"
+      - name: Save refreshed data to the repo
+        if: steps.mode.outputs.mode != 'none'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data reports
+          if git diff --cached --quiet; then echo "No data changes."; else
+            git commit -m "Refresh (${{ steps.mode.outputs.mode }}) $(TZ=America/Chicago date +%F)"
+            for i in 1 2 3; do git pull -q --rebase --autostash && git push && break; sleep 5; done
+          fi
+      - uses: actions/upload-pages-artifact@v3
+        if: steps.mode.outputs.mode != 'none' && github.ref == 'refs/heads/main'
+        with:
+          path: site
+
+  deploy:
+    needs: refresh
+    if: needs.refresh.outputs.ran == 'true' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

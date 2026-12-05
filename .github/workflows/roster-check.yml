@@ -9,7 +9,8 @@ on:
     paths:
       - "data/players.json"
       - "data/schools.json"
-      - "tracker/**"
+      - "tracker/rosters.py"
+      - "tracker/fetch.py"
       - "scripts/discover_rosters.py"
       - ".github/workflows/roster-check.yml"
 
@@ -42,5 +43,5 @@ jobs:
             echo "No changes to save."
           else
             git commit -m "Roster check results"
-            git push
+            for i in 1 2 3; do git pull -q --rebase --autostash && git push && break; sleep 5; done
           fi

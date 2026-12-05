@@ -1,0 +1,19 @@
+# Build log
+
+Started Sat Dec 5, 2026 2:29 PM CT, finished 2:29 PM CT. Mode: schedule. Season: 2027.
+
+- mode schedule, season 2027
+- schedule Akron 2027: School athletics schedule page had no games recognized (https://gozips.com/sports/softball/schedule/2027)
+- schedule Akron 2027: School text-only schedule had no games recognized (https://gozips.com/sports/softball/schedule/text/2027)
+- schedule Cal Poly 2027: School athletics schedule page had no games recognized (https://gopoly.com/sports/softball/schedule/2027)
+- schedule Cal Poly 2027: School text-only schedule skipped, page shows results for future dates, so it is really another season (https://gopoly.com/sports/softball/schedule/text/2027)
+- schedule Creighton 2027: School athletics schedule page had no games recognized (https://gocreighton.com/sports/softball/schedule/2027)
+- schedule Creighton 2027: School text-only schedule skipped, page shows results for future dates, so it is really another season (https://gocreighton.com/sports/softball/schedule/text/2027)
+- schedule Georgia Tech 2027: using School athletics schedule page (https://ramblinwreck.com/sports/w-softbl/schedule/season/2026-27/), 48 games
+- schedule Northwestern 2027: School athletics schedule page had no games recognized (https://nusports.com/sports/softball/schedule/season/2027)
+- schedule Penn 2027: School athletics schedule page had no games recognized (https://pennathletics.com/sports/softball/schedule/2027?print=true)
+- schedule Penn 2027: School schedule grid view had no games recognized (https://pennathletics.com/sports/softball/schedule/2027?grid=true)
+- schedule South Carolina 2027: using School athletics schedule page (https://gamecocksonline.com/sports/softball/schedule/season/2027/), 55 games
+- site: built 8 player cards, 7 team cards, 12 news items, 103 games in calendars
+georgia-tech: 48 games, 0 conference
+south-carolina: 55 games, 24 conference

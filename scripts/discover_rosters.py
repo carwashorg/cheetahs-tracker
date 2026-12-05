@@ -92,6 +92,20 @@ def main() -> int:
                     out.update(keep, stale=True)
                     detail += " (kept last good roster info)"
 
+        ov = p.get("overrides") or {}
+        if ov:
+            until = str(ov.get("until_roster_season", ""))
+            season = (roster.season_label if roster else "") or ""
+            stale = not until or not season or season[:4] < until[:4]
+            if stale:
+                for k, v in ov.items():
+                    if k not in ("until_roster_season", "note"):
+                        out[k] = v
+                out["overrides_applied"] = True
+                detail = (detail + " " if detail else "") + (
+                    f"Manual override used ({', '.join(k for k in ov if k not in ('until_roster_season', 'note'))}) "
+                    f"because the roster page shows {season or 'no season'}."
+                )
         out["roster_status"] = status
         out["roster_season"] = roster.season_label if roster else None
         resolved.append(out)

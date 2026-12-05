@@ -1,0 +1,82 @@
+{% macro logo(school, colors, size=40) -%}
+<span class="logo" style="--c1: {{ colors[0] }}; --c2: {{ colors[1] }}; width: {{ size }}px; height: {{ size }}px">
+  <img src="https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/{{ school.ncaa_logo }}.svg" alt="" loading="lazy" onerror="this.remove()">
+  <span class="logo__mono" aria-hidden="true">{{ (school.nickname or '?')[0] }}</span>
+</span>
+{%- endmacro %}
+
+{% macro game_line(g, show_team=false) -%}
+<li data-kind="{{ 'results' if g.status == 'final' else 'upcoming' }}" class="game{% if g.reunion %} game--reunion{% endif %}{% if g.status != 'scheduled' and g.status != 'final' %} game--{{ g.status }}{% endif %}">
+  <span class="game__day">{{ g.day }}</span>
+  <span class="game__what">
+    {% if show_team %}<strong>{{ g.team_name }}</strong> {% endif %}{{ g.vs }} {{ g.opponent }}{% if g.opp_rank %} <span class="rank">#{{ g.opp_rank }} RPI</span>{% endif %}
+    {% if g.reunion %}<span class="reunion" title="Two tracked teams meet">🐆 Cheetahs reunion</span>{% endif %}
+    {% if g.status == 'postponed' %}<span class="flag">Postponed</span>{% elif g.status == 'canceled' %}<span class="flag">Canceled</span>{% endif %}
+  </span>
+  <span class="game__when">
+    {% if g.status == 'final' %}<span class="score score--{{ g.result }}">{{ g.score }}</span>{% if g.boxscore_url %} <a href="{{ g.boxscore_url }}" class="box">Box</a>{% endif %}
+    {% else %}{{ g.time_ct }}{% if g.time_local %} <span class="local">({{ g.time_local }})</span>{% endif %}{% endif %}
+  </span>
+  {% if g.location or g.tv or g.stream_url %}<span class="game__where">{{ g.location }}{% if g.tv %} · {{ g.tv }}{% endif %}{% if g.stream_url %} · <a href="{{ g.stream_url }}">Watch</a>{% endif %}</span>{% endif %}
+</li>
+{%- endmacro %}
+
+{% macro player_card(c, root) -%}
+<article class="pcard{% if c.freshman %} pcard--fresh{% endif %}" id="p-{{ c.slug }}" data-player="{{ c.slug }}" style="--c1: {{ c.colors[0] }}; --c2: {{ c.colors[1] }}"{% if c.tiny_tyson %} data-tt="{{ c.tiny_tyson|join('; ') }}"{% endif %}>
+  <div class="pcard__band"></div>
+  <div class="pcard__top">
+    <a class="pcard__photo" href="{{ c.roster_url or '#' }}" title="Photo from the {{ c.school }} roster">
+      <span class="initials">{{ c.initials }}</span>{% if c.headshot_url %}<img src="{{ c.headshot_url }}" alt="{{ c.name }}" loading="lazy" onerror="this.remove()">{% endif %}
+    </a>
+    <div class="pcard__id">
+      <h3 class="pcard__name"><a href="{{ root }}players/{{ c.slug }}.html">{{ c.name }}</a></h3>
+      <p class="pcard__school">{{ logo(c.school_info, c.colors, 22) }} {{ c.school }}</p>
+      <p class="pcard__meta">{% if c.jersey %}<span>#{{ c.jersey }}</span>{% endif %}{% if c.position %}<span>{{ c.position }}</span>{% endif %}{% if c.class_year %}<span>{{ c.class_year }}</span>{% endif %}</p>
+    </div>
+    {% if c.hot %}<span class="badge badge--hot" title="Strong week">🔥 Hot week</span>{% endif %}
+  </div>
+  {% if c.freshman %}
+  <div class="debut">
+    <p class="debut__title">College debut coming</p>
+    {% if c.next %}<p class="debut__next">First up: {{ c.next.day }} {{ c.next.vs }} {{ c.next.opponent }}</p>{% endif %}
+    {% if c.days_to_opener and c.days_to_opener > 0 %}<p class="debut__count"><span class="num" data-count="{{ c.days_to_opener }}" data-kind="int">{{ c.days_to_opener }}</span> days to opening day</p>{% elif c.state == 'in-season' %}<p class="debut__count">Season under way. Waiting on her first appearance.</p>{% endif %}
+    {% if c.hometown %}<p class="debut__home">From {{ c.hometown }}</p>{% endif %}
+  </div>
+  {% else %}
+  <p class="pcard__season">{{ c.stats_season }} season{% if c.stats_season != season %} (final){% endif %}{% if c.role == 'two-way' %} · two-way{% endif %}</p>
+  <dl class="statline">
+    {% for s in c.headline %}<div><dt>{{ s.label }}</dt><dd{% if s.raw is not none %} data-count="{{ s.raw }}" data-kind="{{ s.kind }}"{% endif %}>{{ s.value }}</dd></div>{% endfor %}
+  </dl>
+  {% endif %}
+  <div class="pcard__team">
+    <span>{{ c.record.overall }}{% if c.record.conference %} ({{ c.record.conference }} conf){% endif %}</span>
+    {% if c.last %}<span>Last: {{ c.last.score }} {{ c.last.vs }} {{ c.last.opponent }}</span>{% endif %}
+    {% if c.next and not c.freshman %}<span>Next: {{ c.next.day }} {{ c.next.vs }} {{ c.next.opponent }}, {{ c.next.time_ct }}</span>{% endif %}
+  </div>
+  <a class="pcard__more" href="{{ root }}players/{{ c.slug }}.html">Full stats and schedule →</a>
+  {% if c.rec and c.rec.source %}<p class="source">Source: <a href="{{ c.rec.url }}">{{ c.rec.source }}</a>{% if c.rec.stale %} · as of {{ c.rec.as_of[:10] }}{% endif %}</p>{% endif %}
+</article>
+{%- endmacro %}
+
+
+{% macro legend_card(lg, root) -%}
+<article class="pcard pcard--legend" id="p-{{ lg.slug }}" style="--c1: {{ lg.colors[0] }}; --c2: {{ lg.colors[1] }}">
+  <div class="pcard__band"></div>
+  <span class="badge badge--legend">Coach · Cheetahs legend</span>
+  <div class="pcard__top">
+    <a class="pcard__photo" href="{{ lg.roster_url }}" title="Photo from the {{ lg.school }} roster">
+      <span class="initials">{{ lg.initials }}</span>{% if lg.headshot_url %}<img src="{{ lg.headshot_url }}" alt="{{ lg.name }}" loading="lazy" onerror="this.remove()">{% endif %}
+    </a>
+    <div class="pcard__id">
+      <h3 class="pcard__name"><a href="{{ root }}players/{{ lg.slug }}.html">{{ lg.name }}</a></h3>
+      <p class="pcard__school">{{ logo(lg.school_info, lg.colors, 22) }} {{ lg.school }} · {{ lg.years }}</p>
+      <p class="pcard__meta"><span>{{ lg.title }}</span></p>
+    </div>
+  </div>
+  <p class="pcard__season">College career</p>
+  <dl class="statline">
+    {% for s in lg.headline %}<div><dt>{{ s.label }}</dt><dd>{{ s.value }}</dd></div>{% endfor %}
+  </dl>
+  <a class="pcard__more" href="{{ root }}players/{{ lg.slug }}.html">Season by season →</a>
+</article>
+{%- endmacro %}

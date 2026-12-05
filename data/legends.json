@@ -1,0 +1,14 @@
+[
+  {
+    "name": "Mary Connolly",
+    "title": "Head coach, Chicago Cheetahs Connolly 18U",
+    "school": "DePaul",
+    "years": "2012–2015",
+    "roster_url": "https://depaulbluedemons.com/sports/softball/roster/mary-connolly/1399",
+    "colors": ["#005EB8", "#E4002B"],
+    "ncaa_logo": "depaul",
+    "hitting_csv": "data/legends/mary-connolly-hitting.csv",
+    "pitching_csv": "data/legends/mary-connolly-pitching.csv",
+    "note": "Career stats supplied by Eric. Shown for fun; not part of the leaderboards or refreshes."
+  }
+]

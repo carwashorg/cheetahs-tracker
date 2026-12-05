@@ -1,0 +1,17 @@
+{
+  "season": "auto",
+  "season_note": "\"auto\" shows the upcoming or current season (2027 from August 2026 on). Set a year like 2026 to pin it.",
+  "full_refresh_window": [
+    "02-01",
+    "06-15"
+  ],
+  "schedule_refresh_window": [
+    "01-01",
+    "06-15"
+  ],
+  "timezone": "America/Chicago",
+  "site_title": "Cheetahs Alumni Tracker",
+  "site_url": "https://carwashorg.github.io/cheetahs-tracker/",
+  "news_max_items": 50,
+  "news_max_age_days": 450
+}

@@ -1,0 +1,58 @@
+# Build log
+
+Started Sat Dec 5, 2026 2:29 PM CT, finished 2:29 PM CT. Mode: full. Season: 2026.
+
+- mode full, season 2026
+- schedule Akron 2026: using School athletics schedule page (https://gozips.com/sports/softball/schedule/2026), 62 games
+- schedule Cal Poly 2026: using School athletics schedule page (https://gopoly.com/sports/softball/schedule/2026), 51 games
+- schedule Creighton 2026: using School athletics schedule page (https://gocreighton.com/sports/softball/schedule/2026), 60 games
+- schedule Georgia Tech 2026: using School athletics schedule page (https://ramblinwreck.com/sports/w-softbl/schedule/season/2025-26/), 62 games
+- schedule Northwestern 2026: using School athletics schedule page (https://nusports.com/sports/softball/schedule/season/2026), 52 games
+- schedule Penn 2026: using School athletics schedule page (https://pennathletics.com/sports/softball/schedule/2026?print=true), 45 games
+- schedule South Carolina 2026: using School athletics schedule page (https://gamecocksonline.com/sports/softball/schedule/season/2026/), 60 games
+- stats South Carolina 2026: School athletics site failed: no player stats recognized on https://gamecocksonline.com/sports/softball/cumestats/season/2026/
+- stats South Carolina 2026: Conference website failed: no Sidearm conference stats site configured
+- stats Georgia Tech 2026: School athletics site failed: no player stats recognized on https://ramblinwreck.com/sports/w-softbl/stats/season/2025-26/
+- stats Georgia Tech 2026: using Conference website (https://theacc.com/stats.aspx?path=softball&year=2026)
+- stats Northwestern 2026: School athletics site failed: no player stats recognized on https://nusports.com/sports/softball/stats/season/2026
+- stats Northwestern 2026: using Conference website (https://bigten.org/stats.aspx?path=softball&year=2026)
+- stats Creighton 2026: using School athletics site (https://gocreighton.com/sports/softball/stats/2026)
+- stats Chiqui Vasquez: School athletics site and Conference website differ: BA 0.300 vs 0.294; AB 20.000 vs 17.000 (using School athletics site)
+- stats Cal Poly 2026: using School athletics site (https://gopoly.com/sports/softball/stats/2026)
+- stats Karina Choi: School athletics site and Conference website differ: BA 0.188 vs 0.180; AB 48.000 vs 50.000 (using School athletics site)
+- stats Akron 2026: using School athletics site (https://gozips.com/sports/softball/stats/2026)
+- stats Penn 2026: using School athletics site (https://pennathletics.com/sports/softball/stats/2026)
+- legend Mary Connolly: photo found
+- x account Akron: no softball account linked on the school's pages
+- x account Cal Poly: no softball account linked on the school's pages
+- x account Creighton: @BluejaySoftball (linked from https://gocreighton.com/sports/softball)
+- x account Georgia Tech: @GaTechSoftball (linked from https://ramblinwreck.com/sports/w-softbl/news/)
+- x account Northwestern: https://nusports.com/sports/softball/schedule/season not read (https://nusports.com/sports/softball/schedule/season returned HTTP 404)
+- x account Northwestern: no softball account linked on the school's pages
+- x account Penn: no softball account linked on the school's pages
+- x account South Carolina: @GamecockSoftbll (linked from https://gamecocksonline.com/sports/softball/news/)
+- news South Carolina: read news page https://gamecocksonline.com/sports/softball/news/
+- news Georgia Tech: read news page https://ramblinwreck.com/sports/w-softbl/news/
+- news ACC: read conference RSS
+- news Northwestern: read RSS https://nusports.com/rss?path=softball
+- news Northwestern: read news page https://nusports.com/sports/softball/news
+- news Big Ten: read conference RSS
+- news Creighton: read RSS https://gocreighton.com/rss?path=softball
+- news Creighton: read news page https://gocreighton.com/sports/softball
+- news Creighton: read news page https://gocreighton.com/sports/softball/archives
+- news Big East: read conference RSS
+- news Cal Poly: read RSS https://gopoly.com/rss?path=softball
+- news Cal Poly: read news page https://gopoly.com/sports/softball
+- news Cal Poly: read news page https://gopoly.com/sports/softball/archives
+- news Big West: read conference RSS
+- news Akron: read RSS https://gozips.com/rss?path=softball
+- news Akron: read news page https://gozips.com/sports/softball
+- news Akron: read news page https://gozips.com/sports/softball/archives
+- news MAC: read conference RSS
+- news Penn: read RSS https://pennathletics.com/rss?path=softball
+- news Penn: read news page https://pennathletics.com/sports/softball
+- news Penn: read news page https://pennathletics.com/sports/softball/archives
+- news Ivy League: read conference RSS
+- news: 246 articles checked, 12 mention tracked players
+- rpi: using NCAA (308 teams)
+- site: built 8 player cards, 7 team cards, 12 news items, 392 games in calendars
