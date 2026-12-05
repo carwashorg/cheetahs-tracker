@@ -3,7 +3,7 @@
 The build never reads X itself: X's API needs a paid key and its pages block
 robots. Instead it reads each school's own softball page and keeps the X link
 the school publishes there. Only a handle that looks like a softball account
-(its name contains "softball", "sb" or "soft") is kept, so a general athletics
+(its name contains "softball" or "soft", or ends in "SB" but not "BSB") is kept, so a general athletics
 account is never shown by mistake. A handle in data/schools.json under "x_handle"
 always wins over the found one.
 """
@@ -16,7 +16,8 @@ from . import fetch
 
 LINK_RX = re.compile(r"https?://(?:www\.|mobile\.)?(?:twitter|x)\.com/(?:#!/)?@?([A-Za-z0-9_]{2,15})(?=[/?\"'#\s<]|$)", re.I)
 SKIP = {"intent", "share", "home", "search", "hashtag", "i", "login", "signup", "tos", "privacy"}
-SOFTBALL_RX = re.compile(r"softball|sb|soft", re.I)
+# "softball", or ending in SB (GamecockSB) but not BSB, which is baseball.
+SOFTBALL_RX = re.compile(r"softball|(?<![bB])SB$|Soft", re.I)
 
 
 def handles_in(html: str) -> list[str]:
