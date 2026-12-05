@@ -61,7 +61,7 @@ jobs:
           git add data reports
           if git diff --cached --quiet; then echo "No data changes."; else
             git commit -m "Daily schedule refresh $(TZ=America/Chicago date +%F)"
-            for i in 1 2 3; do git pull -q --rebase && git push && break; sleep 5; done
+            for i in 1 2 3; do git pull -q --rebase --autostash && git push && break; sleep 5; done
           fi
       - uses: actions/upload-pages-artifact@v3
         if: steps.window.outputs.run == 'true' && github.ref == 'refs/heads/main'

@@ -43,5 +43,5 @@ jobs:
             echo "No changes to save."
           else
             git commit -m "Roster check results"
-            for i in 1 2 3; do git pull -q --rebase && git push && break; sleep 5; done
+            for i in 1 2 3; do git pull -q --rebase --autostash && git push && break; sleep 5; done
           fi
