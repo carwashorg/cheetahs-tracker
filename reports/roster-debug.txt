@@ -1,0 +1,41 @@
+## Sam Lehnherr https://gozips.com/sports/softball/roster/sammy-lehnherr/10012
+LABEL: <dl class="s-text-regular" data-v-0f7eb2a2=""><dt class="s-text-regular-bold text-theme-brand-light mr-1.5 inline" data-test-id="roster-bio-player-fields-component__ranked-field-label-value" data-v-0f7eb2a2="">Class: </dt><dd class="inline" data-test-id="roster-bio-player-fields-component__ranked-field-label-value" data-v-0f7eb2a2="">Freshman</dd></dl>
+LABEL: <dl class="s-text-regular" data-v-0f7eb2a2=""><dt class="s-text-regular-bold text-theme-brand-light mr-1.5 inline" data-test-id="roster-bio-player-fields-component__ranked-field-label-value" data-v-0f7eb2a2="">Hometown: </dt><dd class="inline" data-test-id="roster-bio-player-fields-component__ranked-field-label-value" data-v-0f7eb2a2="">Downers Grove, IL</dd></dl>
+IMG: <picture data-test-id="s-image-resized__root"><!--[--><!--[--><!--[--><source data-test-id="s-image-resized__source-item--webp" media="(min-width:0px)" srcset="https://images.sidearmdev.com/crop?url=https%3A%2F%2Fdxbhsrqyrr690.cloudfront.net%2Fsidearm.nextgen.sites%2Fakron.sidearmsports.com%2Fimages%2F2026%2F1%2F12%2F17_Sammy_Lehnherr_2026_web.jpg&amp;width=180&amp;height=270&amp;type=webp" type="image/webp"/><source data-test-id="s-image-resized__source-item" media="(min-width:0px)" srcset="https://images.sidearmdev.com/crop?url=https%3A%2F%2Fdxbhsrqyrr690.cloudfront.net%2Fsidearm.nextgen.sites%2Fakron.sidearmsports.com%2Fimages%2F2026%2F1%2F12%2F17_Sammy_Lehnherr_2026_web.jpg&amp;width=180&amp;height=270&amp;type=webp" type="image/jpeg"/><!--]--><!--]--><img alt="17_Sammy_Lehnherr_2026_web.jpg" class="block aspect-[2/3] h-full w-full max-w-[120px] md:max-w-[180px]" data-test-id="s-image-resized__img" loading="eager" src="https://images.sidearmdev.com/crop?url=https%3A%2F%2Fdxbhsrqyrr690.cloudfront.net%2Fsidearm.nextgen.sites%2Fakron.sidearmsports.com%2Fimages%2F2026%2F1%2F12%2F17_Sammy_Lehnherr_2026_web.jpg&amp;width=180&amp;height=270&amp;type=webp" style=""/><!--]--></picture>
+NUM: <div class="s-text-heading-large h-[36px] w-[36px] c-rosterbio__player__number text-on-primary bg-primary flex place-content-center items-center rounded-[10px] md:h-[48px] md:w-[48px]" data-test-id="roster-bio-player-component__jersey-details-value"><span class="sr-only">Jersey Number</span> 17</div
+OG: https://images.sidearmdev.com/resize?url=https%3A%2F%2Fdxbhsrqyrr690.cloudfront.net%2Fsidearm.nextgen.sites%2Fakron.sidearmsports.com%2Fimages%2F2026%2F1%2F12%2F17_Sammy_Lehnherr_2026_web.jpg&width=1600&type=jpeg
+
+## Ana Cisek https://pennathletics.com/roster.aspx?rp_id=26658
+LABEL: <div class="flex-item-1"> <span class="sidearm-roster-player-field-label">Class</span> <span>Freshman</span> </div>
+LABEL: <div class="flex-item-1"> <span class="sidearm-roster-player-field-label">Hometown</span> <span>Orland Park, Ill</span> </div>
+NUM: <span class="sidearm-roster-player-jersey-number"> 10 </span>
+OG: None
+
+## Alyssa Shimanski http://uicflames.com/roster.aspx?rp_id=12152
+LABEL: <dl class="flex-item-1"> <dt>Class:</dt> <dd>Freshman</dd> </dl>
+LABEL: <dl class="flex-item-1"> <dt>Hometown:</dt> <dd>Long Grove, Ill. </dd> </dl>
+NUM: <span class="sidearm-roster-player-jersey-number"> #18 OF </span>
+OG: None
+
+## Ashley Ellevog http://uicflames.com/roster.aspx?rp_id=12156
+LABEL: <dl class="flex-item-1"> <dt>Class:</dt> <dd>Freshman</dd> </dl>
+LABEL: <dl class="flex-item-1"> <dt>Hometown:</dt> <dd>Chicago, Ill.</dd> </dl>
+NUM: <span class="sidearm-roster-player-jersey-number"> #28 C/INF </span>
+OG: None
+
+## Kylee Sisco https://rvcsports.com/roster.aspx?rp_id=4595
+LABEL: <div class="flex-item-1"> <span class="sidearm-roster-player-field-label">Class</span> <span>Sophomore</span> </div>
+LABEL: <div class="flex-item-1"> <span class="sidearm-roster-player-field-label">Hometown</span> <span>Carol Stream, IL</span> </div>
+NUM: <span class="sidearm-roster-player-jersey-number"> 23 </span>
+NUM: <span class="sidearm-roster-player-jersey hide-on-small-down"> <span>34</span> </span>
+NUM: <div class="sidearm-roster-player-jersey hide-on-medium"> <div>34</div> </div>
+NUM: <span class="sidearm-roster-player-jersey hide-on-small-down"> <span>23</span> </span>
+NUM: <div class="sidearm-roster-player-jersey hide-on-medium"> <div>23</div> </div>
+OG: None
+
+## Makayla Van Dinther https://parksiderangers.com/roster.aspx?rp_id=6003
+LABEL: <div class="flex-item-1"> <span class="sidearm-roster-player-field-label">Position</span> <span>Pitcher</span> </div>
+LABEL: <div class="flex-item-1"> <span class="sidearm-roster-player-field-label">Class</span> <span>Freshman</span> </div>
+LABEL: <div class="flex-item-1"> <span class="sidearm-roster-player-field-label">Hometown</span> <span>St. Charles, Ill.</span> </div>
+NUM: <span class="sidearm-roster-player-jersey-number"> 25 </span>
+OG: None
