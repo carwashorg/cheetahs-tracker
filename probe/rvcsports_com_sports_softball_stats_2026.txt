@@ -1,0 +1,74 @@
+URL https://rvcsports.com/sports/softball/stats/2026
+FINAL https://rvcsports.com/sports/softball/schedule len=487657
+TITLE 2026 Softball Schedule - Rock Valley College Athletics
+TABLE 0 id=None class=['sidearm-table'] caption=Score By Period
+  HDR Team | Period | F
+  ROW Winner: |  | Away Team Final Score
+  ROW Winner: |  | Home Team Final Score
+TABLE 1 id=None class=['sidearm-table'] caption=Score By Period
+  HDR Team | Period | F
+  ROW Winner: |  | Away Team Final Score
+  ROW Winner: |  | Home Team Final Score
+A /calendar.aspx :: All Events
+A /sports/baseball/schedule :: Baseball: Schedule
+A /sports/mens-basketball/schedule :: Basketball: Schedule
+A /sports/mens-soccer/schedule :: Soccer: Schedule
+A /sports/mens-bowling/schedule :: Men's Bowling: Schedule
+A /sports/golf/schedule :: Golf: Schedule
+A /sports/womens-basketball/schedule :: Basketball: Schedule
+A /sports/womens-soccer/schedule :: Soccer: Schedule
+A /sports/softball/schedule :: Softball: Schedule
+A /sports/womens-volleyball/schedule :: Volleyball: Schedule
+A /sports/womens-bowling/schedule :: Women's Bowling: Schedule
+A /sports/womens-golf/schedule :: Golf: Schedule
+A https://fan.hudl.com/usa/il/rockford/organization/110330/rock-valley-communit/schedule?date=2023-10-01T05%3A00%3A00.000Z&range=Month&s=U2NoZWR1bGVFbnRyeVB1YmxpY1N1bW1hcnk2NGQ1MGIxMTY5N2FlYmU4MDM3MjE4OGU%3D :: Live Streaming via Golden Eagle TV
+A https://njcaastats.prestosports.com/sports/sball/2024-25/div2/teams/rockvalleycollege?view=profile&p=statistics&path=softball :: Statistics
+A https://rvcsports.com/sports/softball/schedule?print=true :: Print
+A /sports/softball/schedule/2026?grid=true :: Grid
+A /services/schedule_txt.ashx?schedule=160 :: Text
+SCRIPT type=text/javascript id=None len=2170 :: 
+  window.__gpp_addFrame=function(e){if(!window.frames[e]){if(document.body){var t=document.createElement('iframe');t.style.cssText='display:none',t.name=e,document.body.appendChild(t)}else window.setTimeout(window.__gppaddFrame,10,e)}},window.__gpp_stub=function(){var e=arguments;if(__gpp.queue=__gpp.queue||[],!e.length)return __gpp.queue;var t=e[0],a=e.length>1?e[1]:null,n=e.length>2?e[2]:null;
+SCRIPT type=application/ld+json id=None len=12409 :: [{"@context":"https://schema.org/","name":"Rock Valley College At Saint Xavier University (Ill.)","url":null,"homeTeam":{"@type":"SportsTeam","sameAs":null,"name":"Rock Valley College"},"awayTeam":{"@type":"SportsTeam","sameAs":null,"name":"Saint Xavier University (Ill.)"},"startDate":"2026-09-11T00:00:00","endDate":"2026-09-11T00:00:00","eventStatus":null,"location":{"sameAs":null,"image":null,"@
+SCRIPT type=None id=None len=2406 ::  
+                Date.prototype.to_iso_with_offset = function() {
+                    var time_zone_offset = -this.getTimezoneOffset(),
+                        time_zone_diff = time_zone_offset >= 0 ? '+' : '-',
+                        pad = function(num) {
+                            var norm = Math.floor(Math.abs(num));
+                            return (norm < 10 ? '0' : '') + norm;
+  
+SCRIPT type=None id=None len=59985 :: 
+    var obj = {"start":0,"count":20,"name":"","sport_id":0,"count_breakpoints":null,"css_class":"","pinned_id":"","extra":{"school_name":"Rock Valley College"},"context":null,"dummy":false,"type":"events","id":"bd25b47d-856b-4519-a7ca-792e96fdd7bc","data":[{"id":12271,"game_pregame_story_id":null,"game_postgame_story_id":null,"date":"2026-11-18T15:00:00","end_date":null,"date_utc":"2026-11-18T21
+SCRIPT type=None id=None len=155471 :: 
+    var obj = {"start":0,"count":10,"name":"main-nav","sport_id":null,"count_breakpoints":null,"css_class":"","pinned_id":"","extra":{"watch_badge":false},"context":null,"dummy":false,"type":"main-navigation","id":"d8d0a3c1-7c74-4dd2-a871-3b43ee11e578","data":[{"id":1,"title":"Sports","rank":1,"url":"","open_in_new_window":false,"include_social_media":true,"include_schedule_roster_news":true,"in
+SCRIPT type=None id=None len=16829 :: 
+    var obj = {"start":0,"count":10,"name":"sports-nav","sport_id":null,"count_breakpoints":null,"css_class":"","pinned_id":"","extra":{"sport":{"id":6,"title":"Softball","abbreviation":"SB","shortname":"softball","short_title":null,"global_sport_id":null,"non_sport":false,"show_at_vs":false,"global_sport_shortname":"softball","gender":null,"youtube":null,"facebook":null,"twitter":"@CoachMonroe9
+SCRIPT type=None id=None len=13901 :: 
+
+        var sport_id = 6;
+        var sport_short_name = "softball";
+        var schedule_id = 160;
+        if (location.search.indexOf('?grid=true') >= 0) {
+            if (schedule_id !== 0)
+                $('.sidearm-schedule-select-schedule select').val('/sports/softball/schedule/2026?grid=true');
+            else
+                $('.sidearm-schedule-select-schedule select').find("
+SCRIPT type=None id=None len=3421 :: 
+    var obj = {"start":0,"count":10,"name":"model-l7-footer-sponsors","sport_id":null,"count_breakpoints":null,"css_class":"","pinned_id":"","extra":{},"context":null,"dummy":false,"type":"ads","id":"d9da4cb7-a44d-4238-b6cf-7d95ccb8c827","data":{"location":{"id":177,"title":"Model L7 Footer Sponsors","type":"multi","effect":"slide","fixed_image_sizes":true,"excluded_sport_ids":[],"slick":true,"d
+SCRIPT type=None id=None len=2219 :: 
+    var obj = {"start":0,"count":10,"name":"model-l7-footer-logos","sport_id":null,"count_breakpoints":null,"css_class":"","pinned_id":"","extra":{},"context":null,"dummy":false,"type":"ads","id":"8d4a6cf2-cedc-4175-86d9-cd2c4114414f","data":{"location":{"id":178,"title":"Model L7 Footer Logos","type":"multi","effect":"none","fixed_image_sizes":true,"excluded_sport_ids":[],"slick":false,"dfp":fa
+SCRIPT type=None id=None len=2405 :: 
+                document.addEventListener('click', function(e) {
+                    if (e.target && e.target.classList.contains('sidearm-accessible-slick-pause-all')) {
+                        var button = e.target,
+                            paused = button.classList.contains('sidearm-paused'),
+                            slickSliders = document.querySelectorAll('.slick-initialized'),
+  
+GAME Scheduled Games Sep 11 (Fri) 2:00 PM at Saint Xavier University (Ill.) (DH) History Chicago, IL Chicago, IL History Sep 18 (Fri) 2:00 PM vs Roosevelt University History History Sep 19 (Sat) 12:00 PM at Bradley University (DH) History Peoria, IL Peoria, IL History Sep 25 (Fri) 5:00 PM at University of Wisconsin History Madison, WI Madison, WI History Northern Illinois University Sep 26 (Sat) 2:30 P
+GAMEHTML <section aria-labelledby="heading_scheduled_games" class="sidearm-schedule-games" data-bind="stopBindings: true"> <h3 class="a11y-hide" id="heading_scheduled_games">Scheduled Games</h3> <ul class="sidearm-schedule-games-container"> <li "="" aria-live="polite" aria-relevant="additions" class="sidearm-schedule-game sidearm-schedule-away-game upcoming-game sidearm-schedule-game-upcoming" data-game-id="12116" data-game-opponent-id="1217" data-sport-id="6"> <div class="sidearm-schedule-game-row flex flex-wrap flex-align-center row"> <div class="sidearm-schedule-game-opponent flex flex-align-center x-large-5 medium-8 x-small-12 full columns"> <div class="sidearm-schedule-game-opponent-logo noprint"> <img alt="Saint Xavier University (Ill.) Logo" class="lazyload" data-src="/images/logos/St.-Xavier.png?width=80&amp;height=80&amp;mode=max"/> </div> <div class="sidearm-schedule-game-opponent-details flex-item-1"> <div class="flex flex-justify-between"> <div class="sidearm-schedule-game-opponent-date flex-item-1"> <span>Sep 11 (Fri)</span> <span>2:00 PM </span> </div> <div class="sidearm-schedule-game-conference-conference flex flex-inline noprint"> </div> </div> <div class="sidearm-schedule-game-opponent-text"> <span class="sidearm-schedule-game-conference-vs flex flex-inline"> <span class="sidearm-schedule-game-away">at</span> </span> <div class="sidearm-schedule-game-opponent-name"> <a aria-label="Saint Xavier University (Ill.) on September 11 2:00 PM " href="http://www.sxucougars.co
+GAME Sep 11 (Fri) 2:00 PM at Saint Xavier University (Ill.) (DH) History Chicago, IL Chicago, IL History Sep 18 (Fri) 2:00 PM vs Roosevelt University History History Sep 19 (Sat) 12:00 PM at Bradley University (DH) History Peoria, IL Peoria, IL History Sep 25 (Fri) 5:00 PM at University of Wisconsin History Madison, WI Madison, WI History Northern Illinois University Sep 26 (Sat) 2:30 PM Lincoln Land C
+GAMEHTML <ul class="sidearm-schedule-games-container"> <li "="" aria-live="polite" aria-relevant="additions" class="sidearm-schedule-game sidearm-schedule-away-game upcoming-game sidearm-schedule-game-upcoming" data-game-id="12116" data-game-opponent-id="1217" data-sport-id="6"> <div class="sidearm-schedule-game-row flex flex-wrap flex-align-center row"> <div class="sidearm-schedule-game-opponent flex flex-align-center x-large-5 medium-8 x-small-12 full columns"> <div class="sidearm-schedule-game-opponent-logo noprint"> <img alt="Saint Xavier University (Ill.) Logo" class="lazyload" data-src="/images/logos/St.-Xavier.png?width=80&amp;height=80&amp;mode=max"/> </div> <div class="sidearm-schedule-game-opponent-details flex-item-1"> <div class="flex flex-justify-between"> <div class="sidearm-schedule-game-opponent-date flex-item-1"> <span>Sep 11 (Fri)</span> <span>2:00 PM </span> </div> <div class="sidearm-schedule-game-conference-conference flex flex-inline noprint"> </div> </div> <div class="sidearm-schedule-game-opponent-text"> <span class="sidearm-schedule-game-conference-vs flex flex-inline"> <span class="sidearm-schedule-game-away">at</span> </span> <div class="sidearm-schedule-game-opponent-name"> <a aria-label="Saint Xavier University (Ill.) on September 11 2:00 PM " href="http://www.sxucougars.com/" target="_blank">Saint Xavier University (Ill.)</a> (DH) </div> </div> <div class="sidearm-schedule-game-links show-on-medium-only"> <ul> <li class="sidearm-schedule-game-links-oppone
+GAME Sep 11 (Fri) 2:00 PM at Saint Xavier University (Ill.) (DH) History Chicago, IL Chicago, IL History
+GAMEHTML <li "="" aria-live="polite" aria-relevant="additions" class="sidearm-schedule-game sidearm-schedule-away-game upcoming-game sidearm-schedule-game-upcoming" data-game-id="12116" data-game-opponent-id="1217" data-sport-id="6"> <div class="sidearm-schedule-game-row flex flex-wrap flex-align-center row"> <div class="sidearm-schedule-game-opponent flex flex-align-center x-large-5 medium-8 x-small-12 full columns"> <div class="sidearm-schedule-game-opponent-logo noprint"> <img alt="Saint Xavier University (Ill.) Logo" class="lazyload" data-src="/images/logos/St.-Xavier.png?width=80&amp;height=80&amp;mode=max"/> </div> <div class="sidearm-schedule-game-opponent-details flex-item-1"> <div class="flex flex-justify-between"> <div class="sidearm-schedule-game-opponent-date flex-item-1"> <span>Sep 11 (Fri)</span> <span>2:00 PM </span> </div> <div class="sidearm-schedule-game-conference-conference flex flex-inline noprint"> </div> </div> <div class="sidearm-schedule-game-opponent-text"> <span class="sidearm-schedule-game-conference-vs flex flex-inline"> <span class="sidearm-schedule-game-away">at</span> </span> <div class="sidearm-schedule-game-opponent-name"> <a aria-label="Saint Xavier University (Ill.) on September 11 2:00 PM " href="http://www.sxucougars.com/" target="_blank">Saint Xavier University (Ill.)</a> (DH) </div> </div> <div class="sidearm-schedule-game-links show-on-medium-only"> <ul> <li class="sidearm-schedule-game-links-opponent-history"><a aria-label="History vs Saint Xa
+GAME Sep 11 (Fri) 2:00 PM at Saint Xavier University (Ill.) (DH) History Chicago, IL Chicago, IL History
+GAMEHTML <div class="sidearm-schedule-game-row flex flex-wrap flex-align-center row"> <div class="sidearm-schedule-game-opponent flex flex-align-center x-large-5 medium-8 x-small-12 full columns"> <div class="sidearm-schedule-game-opponent-logo noprint"> <img alt="Saint Xavier University (Ill.) Logo" class="lazyload" data-src="/images/logos/St.-Xavier.png?width=80&amp;height=80&amp;mode=max"/> </div> <div class="sidearm-schedule-game-opponent-details flex-item-1"> <div class="flex flex-justify-between"> <div class="sidearm-schedule-game-opponent-date flex-item-1"> <span>Sep 11 (Fri)</span> <span>2:00 PM </span> </div> <div class="sidearm-schedule-game-conference-conference flex flex-inline noprint"> </div> </div> <div class="sidearm-schedule-game-opponent-text"> <span class="sidearm-schedule-game-conference-vs flex flex-inline"> <span class="sidearm-schedule-game-away">at</span> </span> <div class="sidearm-schedule-game-opponent-name"> <a aria-label="Saint Xavier University (Ill.) on September 11 2:00 PM " href="http://www.sxucougars.com/" target="_blank">Saint Xavier University (Ill.)</a> (DH) </div> </div> <div class="sidearm-schedule-game-links show-on-medium-only"> <ul> <li class="sidearm-schedule-game-links-opponent-history"><a aria-label="History vs Saint Xavier University (Ill.)" href="/sports/softball/opponent-history/saint-xavier-university-ill-/1217">History</a></li> </ul> </div> </div> </div> <div class="x-large-4 hide-on-large-down columns"> <div class="sidearm-schedule-ga

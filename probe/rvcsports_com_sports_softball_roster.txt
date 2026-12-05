@@ -1,0 +1,84 @@
+URL https://rvcsports.com/sports/softball/roster
+FINAL https://rvcsports.com/sports/softball/roster len=800267
+TITLE 2026-2027 Softball Roster - Rock Valley College Athletics
+TABLE 0 id=None class=['sidearm-table'] caption=Player Statistics
+  HDR Statistic
+  ROW 
+TABLE 1 id=None class=['sidearm-table'] caption=Player Statistics
+  HDR Statistic
+  ROW 
+TABLE 2 id=None class=['sidearm-table', 'sidearm-table-grid-template-1', 'sidearm-table-grid-template-1-breakdown-large'] caption=2026-2027 Softball Roster
+  HDR # | Full Name | Pos | Ht. | Academic Year | Hometown / High School
+  ROW 0 | Charley Perkins | OF | - | Fr. | Taylor Ridge, IL / Rockridge High School
+  LINK /sports/softball/roster/charley-perkins/4597
+  ROW 1 | Makayla Nordahl | RHP/1B | - | Fr. | Wonder Lake, IL  / Woodstock North High School
+  LINK /sports/softball/roster/makayla-nordahl/4598
+  ROW 2 | Camille Sporer | IF/UTL | - | Fr. | Kenosha, WI / Tremper High School
+  LINK /sports/softball/roster/camille-sporer/4599
+TABLE 3 id=None class=['sidearm-table', 'sidearm-table-grid-template-1'] caption=Softball - Coaching Staff
+  HDR Image | Name | Title
+  ROW  | Darin  Monroe | Head Softball Coach/Athletic Director
+  LINK /sports/softball/roster/coaches/darin-monroe/1467
+  ROW  | Jenna Davis | Operations Assistant/Assistant Softball Coach
+  LINK /sports/softball/roster/coaches/jenna-davis/1471
+  ROW  | Jesse Fudge JR | Assistant Softball Coach
+  LINK /sports/softball/roster/coaches/jesse-fudge-jr/1468
+TABLE 4 id=None class=['sidearm-table', 'sidearm-table-grid-template-1'] caption=Softball - Support Staff
+  HDR Image | Name | Title
+  ROW  | James Buss | Strength & Conditioning Coach
+  LINK /sports/softball/roster/staff/james-buss/86
+  ROW  | Vivana Dahle | Athletic Academic & Transfer Advisor
+  LINK /sports/softball/roster/staff/vivana-dahle/87
+  ROW  | Kristen Kearns | Head Athletic Trainer
+  LINK /sports/softball/roster/staff/kristen-kearns/88
+A /calendar.aspx :: All Events
+A /sports/baseball/schedule :: Baseball: Schedule
+A /sports/mens-basketball/schedule :: Basketball: Schedule
+A /sports/mens-soccer/schedule :: Soccer: Schedule
+A /sports/mens-bowling/schedule :: Men's Bowling: Schedule
+A /sports/golf/schedule :: Golf: Schedule
+A /sports/womens-basketball/schedule :: Basketball: Schedule
+A /sports/womens-soccer/schedule :: Soccer: Schedule
+A /sports/softball/schedule :: Softball: Schedule
+A /sports/womens-volleyball/schedule :: Volleyball: Schedule
+A /sports/womens-bowling/schedule :: Women's Bowling: Schedule
+A /sports/womens-golf/schedule :: Golf: Schedule
+A https://fan.hudl.com/usa/il/rockford/organization/110330/rock-valley-communit/schedule?date=2023-10-01T05%3A00%3A00.000Z&range=Month&s=U2NoZWR1bGVFbnRyeVB1YmxpY1N1bW1hcnk2NGQ1MGIxMTY5N2FlYmU4MDM3MjE4OGU%3D :: Live Streaming via Golden Eagle TV
+A https://njcaastats.prestosports.com/sports/sball/2024-25/div2/teams/rockvalleycollege?view=profile&p=statistics&path=softball :: Statistics
+A /sports/softball/roster/emma-tapia/4608 :: 
+SCRIPT type=text/javascript id=None len=2170 :: 
+  window.__gpp_addFrame=function(e){if(!window.frames[e]){if(document.body){var t=document.createElement('iframe');t.style.cssText='display:none',t.name=e,document.body.appendChild(t)}else window.setTimeout(window.__gppaddFrame,10,e)}},window.__gpp_stub=function(){var e=arguments;if(__gpp.queue=__gpp.queue||[],!e.length)return __gpp.queue;var t=e[0],a=e.length>1?e[1]:null,n=e.length>2?e[2]:null;
+SCRIPT type=application/ld+json id=None len=6947 :: {"@type":"ListItem","@context":"http://www.schema.org","position":"25","item":[{"@type":"Person","@context":"http://schema.org","image":{"@type":"ImageObject","url":"https://rvcsports.com/images/2026/9/14/_0_Perkins__Charley.jpg","width":80,"height":102},"name":"Charley Perkins","gender":"F","url":"https://rvcsports.com/roster.aspx?rp_id=4597"},{"@type":"Person","@context":"http://schema.org","ima
+SCRIPT type=None id=None len=2408 ::  
+                Date.prototype.to_iso_with_offset = function() {
+                    var time_zone_offset = -this.getTimezoneOffset(),
+                        time_zone_diff = time_zone_offset >= 0 ? '+' : '-',
+                        pad = function(num) {
+                            var norm = Math.floor(Math.abs(num));
+                            return (norm < 10 ? '0' : '') + norm;
+  
+SCRIPT type=None id=None len=59985 :: 
+    var obj = {"start":0,"count":20,"name":"","sport_id":0,"count_breakpoints":null,"css_class":"","pinned_id":"","extra":{"school_name":"Rock Valley College"},"context":null,"dummy":false,"type":"events","id":"c9cf6646-04c0-49b0-98ff-9dcbf7b14cde","data":[{"id":12271,"game_pregame_story_id":null,"game_postgame_story_id":null,"date":"2026-11-18T15:00:00","end_date":null,"date_utc":"2026-11-18T21
+SCRIPT type=None id=None len=155471 :: 
+    var obj = {"start":0,"count":10,"name":"main-nav","sport_id":null,"count_breakpoints":null,"css_class":"","pinned_id":"","extra":{"watch_badge":false},"context":null,"dummy":false,"type":"main-navigation","id":"d0f03b33-6af6-4757-acc9-256f232dafda","data":[{"id":1,"title":"Sports","rank":1,"url":"","open_in_new_window":false,"include_social_media":true,"include_schedule_roster_news":true,"in
+SCRIPT type=None id=None len=16829 :: 
+    var obj = {"start":0,"count":10,"name":"sports-nav","sport_id":null,"count_breakpoints":null,"css_class":"","pinned_id":"","extra":{"sport":{"id":6,"title":"Softball","abbreviation":"SB","shortname":"softball","short_title":null,"global_sport_id":null,"non_sport":false,"show_at_vs":false,"global_sport_shortname":"softball","gender":null,"youtube":null,"facebook":null,"twitter":"@CoachMonroe9
+SCRIPT type=None id=None len=13018 :: 
+                        require(["knockout", "jquery", "models/showcase-player", "underscore", "vanillaLazyLoad", "sidearm-responsive"], function (ko, $, ShowcasePlayer, _, LazyLoad) {
+                            $(window).sidearmResponsive();
+
+                            var vm = function () {
+                                var self = this;
+
+                                var defaultVie
+SCRIPT type=None id=None len=3421 :: 
+    var obj = {"start":0,"count":10,"name":"model-l7-footer-sponsors","sport_id":null,"count_breakpoints":null,"css_class":"","pinned_id":"","extra":{},"context":null,"dummy":false,"type":"ads","id":"614cb8c8-8f81-4539-af9e-91437afe6fd5","data":{"location":{"id":177,"title":"Model L7 Footer Sponsors","type":"multi","effect":"slide","fixed_image_sizes":true,"excluded_sport_ids":[],"slick":true,"d
+SCRIPT type=None id=None len=2219 :: 
+    var obj = {"start":0,"count":10,"name":"model-l7-footer-logos","sport_id":null,"count_breakpoints":null,"css_class":"","pinned_id":"","extra":{},"context":null,"dummy":false,"type":"ads","id":"6e201846-4023-4dda-adac-63934c9bf311","data":{"location":{"id":178,"title":"Model L7 Footer Logos","type":"multi","effect":"none","fixed_image_sizes":true,"excluded_sport_ids":[],"slick":false,"dfp":fa
+SCRIPT type=None id=None len=2405 :: 
+                document.addEventListener('click', function(e) {
+                    if (e.target && e.target.classList.contains('sidearm-accessible-slick-pause-all')) {
+                        var button = e.target,
+                            paused = button.classList.contains('sidearm-paused'),
+                            slickSliders = document.querySelectorAll('.slick-initialized'),
+  
