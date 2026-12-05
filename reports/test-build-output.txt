@@ -1,17 +1,18 @@
 # Build log
 
-Started Sat Dec 5, 2026 3:11 PM CT, finished 3:22 PM CT. Mode: full. Season: 2026.
+Started Sat Dec 5, 2026 3:30 PM CT, finished 3:31 PM CT. Mode: full. Season: 2026.
 
 - mode full, season 2026
 - schedule Akron 2026: using School athletics schedule page (https://gozips.com/sports/softball/schedule/2026), 62 games
 - schedule Cal Poly 2026: using School athletics schedule page (https://gopoly.com/sports/softball/schedule/2026), 51 games
 - schedule Creighton 2026: using School athletics schedule page (https://gocreighton.com/sports/softball/schedule/2026), 60 games
 - schedule Georgia Tech 2026: using School athletics schedule page (https://ramblinwreck.com/sports/w-softbl/schedule/season/2025-26/), 62 games
-- schedule McLennan 2026: School athletics schedule page failed: https://mclennanathletics.com/sports/sball/2025-26/schedule returned HTTP 405
+- schedule McLennan 2026: School athletics schedule page failed: mclennanathletics.com asked for a robot check, so it was not read (the site keeps its last good copy)
+- schedule McLennan: every source failed; kept schedule from 2026-12-05T20:50:00+00:00
 - schedule Northwestern 2026: using School athletics schedule page (https://nusports.com/sports/softball/schedule/season/2026), 52 games
 - schedule Penn 2026: using School athletics schedule page (https://pennathletics.com/sports/softball/schedule/2026?print=true), 45 games
-- schedule Rock Valley 2026: School athletics schedule page had no games recognized (https://rvcsports.com/sports/softball/schedule/2026?print=true)
-- schedule Rock Valley 2026: School schedule grid view had no games recognized (https://rvcsports.com/sports/softball/schedule/2026?grid=true)
+- schedule Rock Valley 2026: School athletics schedule page had no games recognized (https://rvcsports.com/sports/softball/schedule/2025-26?print=true)
+- schedule Rock Valley 2026: School schedule grid view had no games recognized (https://rvcsports.com/sports/softball/schedule/2025-26?grid=true)
 - schedule South Carolina 2026: using School athletics schedule page (https://gamecocksonline.com/sports/softball/schedule/season/2026/), 60 games
 - schedule UIC 2026: using School athletics schedule page (https://uicflames.com/sports/softball/schedule/2026?print=true), 56 games
 - stats South Carolina 2026: School athletics site failed: no player stats recognized on https://gamecocksonline.com/sports/softball/cumestats/season/2026/
@@ -34,8 +35,8 @@ Started Sat Dec 5, 2026 3:11 PM CT, finished 3:22 PM CT. Mode: full. Season: 202
 - x account Cal Poly: no softball account linked on the school's pages
 - x account Creighton: @BluejaySoftball (linked from https://gocreighton.com/sports/softball)
 - x account Georgia Tech: @GaTechSoftball (linked from https://ramblinwreck.com/sports/w-softbl/news/)
-- x account McLennan: https://mclennanathletics.com/sports/sball/2025-26/releases not read (https://mclennanathletics.com/sports/sball/2025-26/releases returned HTTP 405)
-- x account McLennan: https://mclennanathletics.com/sports/sball not read (https://mclennanathletics.com/sports/sball returned HTTP 405)
+- x account McLennan: https://mclennanathletics.com/sports/sball/2025-26/releases not read (mclennanathletics.com asked for a robot check, so it was not read (the site keeps its last good copy))
+- x account McLennan: https://mclennanathletics.com/sports/sball not read (mclennanathletics.com asked for a robot check, so it was not read (the site keeps its last good copy))
 - x account McLennan: no softball account linked on the school's pages
 - x account Northwestern: https://nusports.com/sports/softball/schedule/season not read (https://nusports.com/sports/softball/schedule/season returned HTTP 404)
 - x account Northwestern: no softball account linked on the school's pages
@@ -69,10 +70,10 @@ Started Sat Dec 5, 2026 3:11 PM CT, finished 3:22 PM CT. Mode: full. Season: 202
 - news UIC: read news page https://uicflames.com/sports/softball
 - news UIC: read news page https://uicflames.com/sports/softball/archives
 - news MVC: read conference RSS
-- news McLennan: news page failed: https://mclennanathletics.com/sports/sball/2025-26/releases returned HTTP 405
+- news McLennan: news page failed: mclennanathletics.com asked for a robot check, so it was not read (the site keeps its last good copy)
 - news Rock Valley: read RSS https://rvcsports.com/rss?path=softball
 - news Rock Valley: read news page https://rvcsports.com/sports/softball
 - news Rock Valley: read news page https://rvcsports.com/sports/softball/archives
 - news: 270 articles checked, 14 mention tracked players
 - rpi: using NCAA (308 teams)
-- site: built 13 player cards, 10 team cards, 14 news items, 448 games in calendars
+- site: built 13 player cards, 10 team cards, 14 news items, 510 games in calendars
