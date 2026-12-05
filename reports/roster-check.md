@@ -1,6 +1,6 @@
 # Roster check
 
-Run Sat Dec 5, 2026 at 2:36 PM Central. Every player in `data/players.json` checked against her school's official roster.
+Run Sat Dec 5, 2026 at 3:07 PM Central. Every player in `data/players.json` checked against her school's official roster.
 
 | Player | School | Result | Pos | Class | # | Details |
 |---|---|---|---|---|---|---|
@@ -10,10 +10,15 @@ Run Sat Dec 5, 2026 at 2:36 PM Central. Every player in `data/players.json` chec
 | [Hunter Lewis](https://nusports.com/sports/softball/roster/player/hunter-lewis) | Northwestern | ✅ On roster | RHP /UTL | First Year | 23 |  |
 | [Chiqui Vasquez](https://gocreighton.com/sports/softball/roster/chiqui-vazquez/9140) | Creighton | ✅ On roster | Infielder | Sophomore | 27 |  |
 | [Karina Choi](https://gopoly.com/sports/softball/roster/karina-choi/11165) | Cal Poly | ✅ On roster | OF | Sophomore | 00 |  |
-| [Sam Lehnherr](https://gozips.com/sports/softball/roster/sammy-lehnherr/10012) | Akron | ✅ On roster | INF | Sophomore | 17 | Manual override used (class_year) because the roster page shows no season. |
+| [Sam Lehnherr](https://gozips.com/sports/softball/roster/sammy-lehnherr/10012) | Akron | ✅ On roster | INF | Sophomore | 17 | Manual override used (class_year) because the roster page shows 2026. |
 | [Ana Cisek](https://pennathletics.com/roster.aspx?rp_id=26658) | Penn | ✅ On roster |  | Freshman | 10 | Not found on bio page: position |
+| [Alyssa Shimanski](http://uicflames.com/roster.aspx?rp_id=12152) | UIC | ✅ On roster |  | Freshman |  | Not found on bio page: position, jersey |
+| [Ashley Ellevog](http://uicflames.com/roster.aspx?rp_id=12156) | UIC | ✅ On roster |  | Freshman |  | Not found on bio page: position, jersey |
+| Ava Potempa | McLennan | ⛔ Roster page could not be read |  |  |  | https://mclennanathletics.com/sports/sball/2026-27/roster returned HTTP 405 |
+| Aubrey Mazza | McLennan | ⛔ Roster page could not be read |  |  |  | https://mclennanathletics.com/sports/sball/2026-27/roster returned HTTP 405 |
+| Kylee Sisco | Rock Valley | ⛔ Roster page could not be read |  |  |  | roster page loaded but no player links were recognized |
 
-**Needs attention:** none.
+**Needs attention:** Ava Potempa, Aubrey Mazza, Kylee Sisco.
 
 Roster pages read:
 
@@ -22,5 +27,8 @@ Roster pages read:
 - https://nusports.com/sports/softball/roster (22 players, season 2027)
 - https://gocreighton.com/sports/softball/roster (22 players, season 2027)
 - https://gopoly.com/sports/softball/roster (21 players, season 2026-27)
-- https://gozips.com/sports/softball/roster (23 players, season not shown)
+- https://gozips.com/sports/softball/roster (23 players, season 2026)
 - https://pennathletics.com/sports/softball/roster (39 players, season 2027)
+- https://uicflames.com/sports/softball/roster (46 players, season 2026-27)
+- https://mclennanathletics.com/sports/sball/2026-27/roster (error: https://mclennanathletics.com/sports/sball/2026-27/roster returned HTTP 405)
+- https://rvcsports.com/sports/softball/roster/kylee--sisco/4595 (error: roster page loaded but no player links were recognized)
