@@ -278,6 +278,7 @@ def render(season: int, settings: dict, log: list[str]) -> None:
     prev_sched = load_json(DATA / "schedules" / f"{season - 1}.json", {"teams": {}})
     news_data = load_json(DATA / "news.json", {"items": []})
     rpi_data = load_json(DATA / "rpi.json", {}) or {}
+    social = load_json(DATA / "social.json", {}) or {}
     rpi_ranks = rpi_data.get("all_ranks") or {}
 
     by_school_name = {s["slug"]: name for name, s in schools.items() if "slug" in s}
@@ -385,6 +386,7 @@ def render(season: int, settings: dict, log: list[str]) -> None:
         games = games_for(slug)
         team_cards.append({
             "slug": slug, "name": name, "school": school, "colors": school.get("colors", ["#333", "#999"]),
+            "x": (school.get("x_handle") or social.get(slug, {}).get("x") or "").lstrip("@") or None,
             "players": [c for c in cards if c["team"] == slug],
             "record": sch.record([g for g in games if g["date"] <= as_of.isoformat()]),
             "this_week": [view(g) for g in games if mon.isoformat() <= g["date"] <= sun.isoformat()],

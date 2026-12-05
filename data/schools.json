@@ -35,8 +35,8 @@
       "#003057"
     ],
     "ncaa_logo": "georgia-tech",
-    "schedule_url": "https://ramblinwreck.com/sports/w-softbl/schedule/season/{season_minus_1}/",
-    "stats_url": "https://ramblinwreck.com/sports/w-softbl/stats/season/{season_minus_1}/",
+    "schedule_url": "https://ramblinwreck.com/sports/w-softbl/schedule/season/{season_span}/",
+    "stats_url": "https://ramblinwreck.com/sports/w-softbl/stats/season/{season_span}/",
     "news_pages": [
       "https://ramblinwreck.com/sports/w-softbl/news/"
     ],

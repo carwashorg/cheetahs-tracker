@@ -93,7 +93,11 @@ def make_game(school: dict, team_slug: str, *, day: date, t: time | None, tz_nam
     tz = ZoneInfo(tz_name or school["tz"])
     if start_utc is None and t is not None:
         start_utc = datetime.combine(day, t, tz).astimezone(timezone.utc)
-    opponent = re.sub(r"^\*\s*", "", opponent).strip()
+    if "*" in opponent and conference is None:
+        conference = True  # schools mark conference games with an asterisk
+    opponent = re.sub(r"\*", "", opponent)
+    opponent = re.sub(r"^(no\.\s*\d+|#\s*\d+|\(\d+\))\s+", "", opponent.strip(), flags=re.I)  # rankings
+    opponent = " ".join(opponent.split())
     game = {
         "date": day.isoformat(),
         "start_utc": start_utc.isoformat().replace("+00:00", "Z") if start_utc else None,
@@ -248,8 +252,12 @@ def parse_table(html: str, school: dict, team_slug: str, season: int, base_url: 
 
 # --- chain -----------------------------------------------------------------
 
+def season_fmt(season: int) -> dict:
+    return {"season": season, "season_minus_1": season - 1, "season_span": f"{season - 1}-{str(season)[2:]}"}
+
+
 def schedule_urls(school: dict, season: int) -> list[tuple[str, str]]:
-    main = school["schedule_url"].format(season=season, season_minus_1=season - 1)
+    main = school["schedule_url"].format(**season_fmt(season))
     urls = [("School athletics schedule page", main)]
     if school.get("platform") == "sidearm-nextgen":
         urls.append(("School text-only schedule", main.rstrip("/").rsplit("/", 1)[0] + f"/text/{season}"))

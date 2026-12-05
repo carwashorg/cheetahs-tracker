@@ -127,6 +127,18 @@ def refresh_rpi(players, schools, season, sched, log) -> dict:
     return out
 
 
+def refresh_social(schools, players, log) -> None:
+    """Official softball X accounts, as linked from each school's own pages (no key)."""
+    from tracker import social
+    out = load_json(DATA / "social.json", {})
+    for school_name in sorted({p["school"] for p in players if p.get("active", True)}):
+        school = schools.get(school_name, {})
+        h = social.find_handle(school, log, school_name)
+        if h:
+            out[school["slug"]] = {"x": h}
+    save_json(DATA / "social.json", out)
+
+
 def refresh_legends(log) -> None:
     """Photo and bio details for the legend cards (e.g. the Cheetahs coach)."""
     from tracker import rosters
@@ -198,6 +210,7 @@ def main() -> int:
         if not (DATA / "schedules" / f"{season - 1}.json").exists():
             stage("last season schedules", refresh_schedules, players, schools, season - 1, log)
         stage("legends", refresh_legends, log)
+        stage("x accounts", refresh_social, schools, players, log)
         stage("news", refresh_news, players, schools, settings, log)
         stage("rpi", refresh_rpi, players, schools, season, sched, log)
 

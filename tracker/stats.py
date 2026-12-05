@@ -217,7 +217,8 @@ def parse_tables(html: str, base_url: str) -> list[dict] | None:
 # --- sources --------------------------------------------------------------
 
 def school_site(school: dict, season: int) -> tuple[list[dict] | None, str]:
-    url = school["stats_url"].format(season=season, season_minus_1=season - 1)
+    url = school["stats_url"].format(season=season, season_minus_1=season - 1,
+                                     season_span=f"{season - 1}-{str(season)[2:]}")
     page = fetch.get(url)
     players = parse_nextgen(page.text) or parse_tables(page.text, page.url)
     if not players:

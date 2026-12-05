@@ -18,7 +18,7 @@
     <div><dt>Last 10</dt><dd>{{ team.record.last10 }}</dd></div>
     <div><dt>Streak</dt><dd>{{ team.record.streak or '—' }}</dd></div>
   </dl>
-  <p><a class="button" href="../calendar.html#{{ team.slug }}">📅 Add {{ team.name }} games to your calendar</a></p>
+  <p><a class="button" href="../calendar.html#{{ team.slug }}">📅 Add {{ team.name }} games to your calendar</a>{% if team.x %} <a class="button button--ghost" href="https://x.com/{{ team.x }}" rel="noopener" target="_blank">Team news on X: @{{ team.x }}</a>{% endif %}</p>
   <div class="filters" role="group" aria-label="Show games" hidden>
     <button type="button" class="chip is-on" data-sched="all">All games</button>
     <button type="button" class="chip" data-sched="upcoming">Upcoming</button>
