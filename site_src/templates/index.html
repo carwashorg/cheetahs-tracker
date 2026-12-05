@@ -32,7 +32,7 @@
         {% for it in b.rows %}
         <li class="board__row{% if not it.qualified %} board__row--nq{% endif %} place-{{ loop.index }}">
           <span class="board__place">{{ loop.index }}</span>
-          <span class="board__avatar" style="--c1: {{ it.card.colors[0] }}">{{ it.card.initials }}{% if it.card.headshot_url %}<img src="{{ it.card.headshot_url }}" alt="" loading="lazy" onerror="this.remove()">{% endif %}</span>
+          <span class="board__avatar" style="--c1: {{ it.card.colors[0] }}">{{ it.card.initials }}{% if it.card.headshot_url %}<img src="{{ it.card.headshot_url if it.card.headshot_url.startswith('http') else root ~ it.card.headshot_url }}" alt="" loading="lazy" onerror="this.remove()">{% endif %}</span>
           <span class="board__who"><a href="players/{{ it.card.slug }}.html">{{ it.card.name }}</a><small>{{ it.card.school }}</small></span>
           <span class="board__val" data-count="{{ it.value }}" data-kind="{{ b.kind }}">{{ it.display }}</span>
           {% if not it.qualified %}<span class="nq">not yet qualified</span>{% endif %}
@@ -69,7 +69,7 @@
         {{ logo(t.school, t.colors, 44) }}
         <div><h3><a href="teams/{{ t.slug }}.html">{{ t.name }}</a></h3>
         <p class="tcard__players">{% for p in t.players %}<a href="players/{{ p.slug }}.html">{{ p.name }}</a>{% if not loop.last %}, {% endif %}{% endfor %}</p></div>
-        {% if t.rpi and t.rpi.rank %}<span class="rpi-chip">RPI #{{ t.rpi.rank }}</span>{% elif t.school.junior_college %}<span class="rpi-chip" title="Junior college: not part of the NCAA RPI">{{ t.school.division }}</span>{% endif %}
+        {% if t.rpi and t.rpi.rank %}<span class="rpi-chip">RPI #{{ t.rpi.rank }}</span>{% endif %}
       </header>
       <dl class="rec">
         <div><dt>Overall</dt><dd>{{ t.record.overall }}</dd></div>

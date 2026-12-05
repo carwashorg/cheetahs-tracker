@@ -1,6 +1,6 @@
 # Roster check
 
-Run Sat Dec 5, 2026 at 3:54 PM Central. Every player in `data/players.json` checked against her school's official roster.
+Run Sat Dec 5, 2026 at 4:43 PM Central. Every player in `data/players.json` checked against her school's official roster.
 
 | Player | School | Result | Pos | Class | # | Details |
 |---|---|---|---|---|---|---|
@@ -17,6 +17,7 @@ Run Sat Dec 5, 2026 at 3:54 PM Central. Every player in `data/players.json` chec
 | Ava Potempa | McLennan | ⛔ Roster page could not be read | Pitcher | Freshman | 18 | mclennanathletics.com asked for a robot check, so it was not read (the site keeps its last good copy) (kept last good roster info) |
 | Aubrey Mazza | McLennan | ⛔ Roster page could not be read | Infielder | Freshman | 7 | mclennanathletics.com asked for a robot check, so it was not read (the site keeps its last good copy) (kept last good roster info) |
 | [Kylee Sisco](https://rvcsports.com/roster.aspx?rp_id=4595) | Rock Valley | ✅ On roster |  | Sophomore | 23 | Not found on bio page: position |
+| [Makayla Van Dinther](https://parksiderangers.com/roster.aspx?rp_id=6003) | UW-Parkside | ✅ On roster | Pitcher | Freshman | 25 | Not found on bio page: headshot_url |
 
 **Needs attention:** Ava Potempa, Aubrey Mazza.
 
@@ -32,3 +33,4 @@ Roster pages read:
 - https://uicflames.com/sports/softball/roster (46 players, season 2026-27)
 - https://mclennanathletics.com/sports/sball/2026-27/roster (error: mclennanathletics.com asked for a robot check, so it was not read (the site keeps its last good copy))
 - https://rvcsports.com/sports/softball/roster (52 players, season 2026)
+- https://parksiderangers.com/sports/softball/roster (56 players, season 2027)

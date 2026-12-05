@@ -826,5 +826,289 @@
   "akron-2027-05-11-sec-tournament-1": {
     "hash": "93adb0e92fe6950643ae55caa9a5e380a780e786",
     "seq": 0
+  },
+  "uw-parkside-2027-02-11-university-of-illinois-springfield-1": {
+    "hash": "44b07c7dc1a0d0414f1448e816156022b00f8f7c",
+    "seq": 0
+  },
+  "uw-parkside-2027-02-11-university-of-illinois-springfield-2": {
+    "hash": "55ece0de38f8a541d699ad487c8aaeb7b9a34e53",
+    "seq": 0
+  },
+  "uw-parkside-2027-02-12-university-of-missouri-st-louis-1": {
+    "hash": "9a395948dfb097f5797f3915fd3779b6f4020cde",
+    "seq": 0
+  },
+  "uw-parkside-2027-02-12-university-of-missouri-st-louis-2": {
+    "hash": "9f7e23305921383b42cc7043a16e07311b02d3e4",
+    "seq": 0
+  },
+  "uw-parkside-2027-02-17-lewis-dome-tournament-games-1": {
+    "hash": "f117d073ca049354406ea0c550e7bf732e6a19fa",
+    "seq": 0
+  },
+  "uw-parkside-2027-02-26-mckendree-university-1": {
+    "hash": "bcc9cc2a526d0ae0c03bbb002ed76cf773a1e251",
+    "seq": 0
+  },
+  "uw-parkside-2027-02-26-northwood-university-1": {
+    "hash": "f2d3e2aa2b9a838e45dba18cf29565c5799e0070",
+    "seq": 0
+  },
+  "uw-parkside-2027-02-27-lincoln-college-1": {
+    "hash": "face54501ce496cb6565fc9b069ca816f7aa58e1",
+    "seq": 0
+  },
+  "uw-parkside-2027-02-27-ohio-dominican-university-1": {
+    "hash": "e0122dd5d7a2bc04b43c9f7020a70bbba86c19cc",
+    "seq": 0
+  },
+  "uw-parkside-2027-03-12-maryville-university-1": {
+    "hash": "02236cd7b851e8c4837b791faa92e29027a4821f",
+    "seq": 0
+  },
+  "uw-parkside-2027-03-12-maryville-university-2": {
+    "hash": "92d2f808263ac58df8f7e13d057fa9fdc1544cb8",
+    "seq": 0
+  },
+  "akron-2027-03-12-texas-tech-1": {
+    "hash": "a05fc9b5b4f5c7a50e406023a7894bc9d6c9b710",
+    "seq": 0
+  },
+  "uw-parkside-2027-03-13-university-of-missouri-st-louis-1": {
+    "hash": "b6b28160d8a83184bb7f74ae09c300cae630f058",
+    "seq": 0
+  },
+  "uw-parkside-2027-03-13-university-of-missouri-st-louis-2": {
+    "hash": "44328bbe5c7165b3423c54a240ccbcec9492793d",
+    "seq": 0
+  },
+  "akron-2027-03-13-texas-tech-1": {
+    "hash": "5c9ee62eed5b7d9cef0fab4b12795dbeba0a8347",
+    "seq": 0
+  },
+  "uw-parkside-2027-03-14-mckendree-university-1": {
+    "hash": "1e0e5509aacc57a8725a137fa492423eed121f6f",
+    "seq": 0
+  },
+  "uw-parkside-2027-03-14-mckendree-university-2": {
+    "hash": "b28224932b502c6e3f839d5fdc03f6dc720b5ec1",
+    "seq": 0
+  },
+  "akron-2027-03-14-texas-tech-1": {
+    "hash": "23bd09f34f3d3a4c3c9141f6c97e0fc95d0f7477",
+    "seq": 0
+  },
+  "uw-parkside-2027-03-24-lewis-university-1": {
+    "hash": "69d86e8e8a21e90485385edd05271fa2ee268f97",
+    "seq": 0
+  },
+  "uw-parkside-2027-03-24-lewis-university-2": {
+    "hash": "7827ee9e6eeb414e1cb47388e8b9a3ecb217052a",
+    "seq": 0
+  },
+  "akron-2027-03-25-utah-1": {
+    "hash": "e4f08519ca371df55f0817760989f4ecfb138703",
+    "seq": 0
+  },
+  "uw-parkside-2027-03-26-ferris-state-university-1": {
+    "hash": "2562c2641d693416b0b8c4a374e90d022cee4dd9",
+    "seq": 0
+  },
+  "uw-parkside-2027-03-26-ferris-state-university-2": {
+    "hash": "966d1050a7c6679ed6d508b3fc1e7bcaf083111a",
+    "seq": 0
+  },
+  "akron-2027-03-26-utah-1": {
+    "hash": "b455668908fa2d0e11c52d3dcb53445e8d9f8784",
+    "seq": 0
+  },
+  "uw-parkside-2027-03-27-davenport-university-1": {
+    "hash": "c3861045c5c01231bad7ae1f1853f99c59c83282",
+    "seq": 0
+  },
+  "uw-parkside-2027-03-27-davenport-university-2": {
+    "hash": "f1eb16ef9ed54721e1a008efda3dd9a9861a4d67",
+    "seq": 0
+  },
+  "akron-2027-03-27-utah-1": {
+    "hash": "1997f85d87fffab491496287a0fd6b3c63c2c80c",
+    "seq": 0
+  },
+  "akron-2027-04-01-byu-1": {
+    "hash": "7d083180b1051a69bb00e5316d88d0cce10bae0d",
+    "seq": 0
+  },
+  "akron-2027-04-02-byu-1": {
+    "hash": "0b63a823e5cc744261f0d3b4f71bcc6903f41b91",
+    "seq": 0
+  },
+  "uw-parkside-2027-04-03-saginaw-valley-state-university-1": {
+    "hash": "661ee916ec8639e462ccc0783903b05579b8430d",
+    "seq": 0
+  },
+  "uw-parkside-2027-04-03-saginaw-valley-state-university-2": {
+    "hash": "e7220b00adbabd241081157d1a12a29e5df12670",
+    "seq": 0
+  },
+  "akron-2027-04-03-byu-1": {
+    "hash": "6efe3bfa39064eecd47d167fc2afdbf09af667a1",
+    "seq": 0
+  },
+  "uw-parkside-2027-04-04-wayne-state-university-1": {
+    "hash": "cade01ae6246168fb63ec36aec71066ee621fdd1",
+    "seq": 0
+  },
+  "uw-parkside-2027-04-04-wayne-state-university-2": {
+    "hash": "b429c9d90267cbf7d7c6dbc6e9d827068c2282a8",
+    "seq": 0
+  },
+  "uw-parkside-2027-04-07-roosevelt-university-1": {
+    "hash": "5b7e52c8e5934ec4ae66a3882ee71c031571e827",
+    "seq": 0
+  },
+  "uw-parkside-2027-04-07-roosevelt-university-2": {
+    "hash": "381e9ce3dc8597580adb6166c952c076e21a4cb8",
+    "seq": 0
+  },
+  "akron-2027-04-09-ucf-1": {
+    "hash": "3a78fe50f0e17c4776ce775f006a97bea6a6c2d4",
+    "seq": 0
+  },
+  "uw-parkside-2027-04-10-grand-valley-state-university-1": {
+    "hash": "46bf2b73ba7ed30dcba197953bc7dbf404752970",
+    "seq": 0
+  },
+  "uw-parkside-2027-04-10-grand-valley-state-university-2": {
+    "hash": "b873a59a33a0f1932d7e0a429f6307779fbeed51",
+    "seq": 0
+  },
+  "akron-2027-04-10-ucf-1": {
+    "hash": "baf65dcc010d71a2252c24fb16edde8ce87b5a34",
+    "seq": 0
+  },
+  "uw-parkside-2027-04-11-purdue-northwest-1": {
+    "hash": "4b2a99b2de1fa8ba230d2ba2b4fa26215ca53768",
+    "seq": 0
+  },
+  "uw-parkside-2027-04-11-purdue-northwest-2": {
+    "hash": "8b15c98e8cc451d59eef11a47fcc6485c5d87aa3",
+    "seq": 0
+  },
+  "akron-2027-04-11-ucf-1": {
+    "hash": "8232abf5b77c9b89d05bfa5cde9613552b0f917e",
+    "seq": 0
+  },
+  "akron-2027-04-16-iowa-state-1": {
+    "hash": "dd08cfe030b68518a4b90817ff350dacf4b27a6d",
+    "seq": 0
+  },
+  "uw-parkside-2027-04-17-davenport-university-1": {
+    "hash": "2144bb6d8d3796ca2e1e1183a2d312836cdcc902",
+    "seq": 0
+  },
+  "uw-parkside-2027-04-17-davenport-university-2": {
+    "hash": "a4e6c4ad5f49abfe84ce98718355f6d0301c25df",
+    "seq": 0
+  },
+  "akron-2027-04-17-iowa-state-1": {
+    "hash": "a7a3b67efc1f48d17a182bd34f87d5029cdad86f",
+    "seq": 0
+  },
+  "uw-parkside-2027-04-18-ferris-state-university-1": {
+    "hash": "e220ce413cec1d3884e41b4d24d0252f8cf2faa7",
+    "seq": 0
+  },
+  "uw-parkside-2027-04-18-ferris-state-university-2": {
+    "hash": "3f16add29d6ee31a0f46a8d49167f927206876ec",
+    "seq": 0
+  },
+  "akron-2027-04-18-iowa-state-1": {
+    "hash": "8a4fce7932be969abee18652d57d9edfe8e4b2d0",
+    "seq": 0
+  },
+  "akron-2027-04-23-oklahoma-state-1": {
+    "hash": "4cb7838f8f131e78a45f44b561fb744b42cdbc1f",
+    "seq": 0
+  },
+  "uw-parkside-2027-04-24-purdue-northwest-1": {
+    "hash": "23c80f1becd371e04566eb6ad680171a8595a804",
+    "seq": 0
+  },
+  "uw-parkside-2027-04-24-purdue-northwest-2": {
+    "hash": "2496ce2c274f1db6b00a93c77ce23bcacb7a915a",
+    "seq": 0
+  },
+  "akron-2027-04-24-oklahoma-state-1": {
+    "hash": "9cc24a05ca294dcf0a431d4342eb7069e33e39c8",
+    "seq": 0
+  },
+  "uw-parkside-2027-04-25-grand-valley-state-university-1": {
+    "hash": "ed2c69403525336731ab8c6d898f46cd959bf8e5",
+    "seq": 0
+  },
+  "uw-parkside-2027-04-25-grand-valley-state-university-2": {
+    "hash": "7f7ca3a20eac55ee9b43c4f10c0d74eea3ea71fc",
+    "seq": 0
+  },
+  "akron-2027-04-25-oklahoma-state-1": {
+    "hash": "8a02b75600d7cdcf505b39e1fe0caa57d5efa96f",
+    "seq": 0
+  },
+  "akron-2027-04-30-arizona-1": {
+    "hash": "8798f2947969a05534a75c6102dd9873d6071838",
+    "seq": 0
+  },
+  "uw-parkside-2027-05-01-wayne-state-university-1": {
+    "hash": "23a1c09d5a180e3a71c5298ff3e6087d12e28652",
+    "seq": 0
+  },
+  "uw-parkside-2027-05-01-wayne-state-university-2": {
+    "hash": "28f59d25ec5f5d9f915c028b52d0d5ba9134b118",
+    "seq": 0
+  },
+  "akron-2027-05-01-arizona-1": {
+    "hash": "98765e057b8dadcdfcd3c72e58d43ef98858828c",
+    "seq": 0
+  },
+  "uw-parkside-2027-05-02-saginaw-valley-state-university-1": {
+    "hash": "accc7deb0c391262ddeb20ff9da57c394afd3626",
+    "seq": 0
+  },
+  "uw-parkside-2027-05-02-saginaw-valley-state-university-2": {
+    "hash": "08c6e5f6901d4d57dfb3bb04a7661aa07b0330bd",
+    "seq": 0
+  },
+  "akron-2027-05-02-arizona-1": {
+    "hash": "fdf9a029a0055b54f0053e7ca7b470530c08b859",
+    "seq": 0
+  },
+  "akron-2027-05-06-houston-1": {
+    "hash": "d98a20283407a1f3f0c37c59dee3652171b42807",
+    "seq": 0
+  },
+  "akron-2027-05-07-houston-1": {
+    "hash": "32d63fe8961cb107f1fddafc8fbb8bfe505e9d6e",
+    "seq": 0
+  },
+  "uw-parkside-2027-05-08-roosevelt-university-1": {
+    "hash": "bb9369ee0fa3dd937e7f1beb2e9567eee2ec6e28",
+    "seq": 0
+  },
+  "uw-parkside-2027-05-08-roosevelt-university-2": {
+    "hash": "724546d473df3c599cd762f546d84f90f05112c0",
+    "seq": 0
+  },
+  "akron-2027-05-08-houston-1": {
+    "hash": "7c96f7f0f1dde93295cc8b33b337a2da120ad4e2",
+    "seq": 0
+  },
+  "uw-parkside-2027-05-12-gliac-tournament-1": {
+    "hash": "1d93c14a211b477d5d93cb36210a45a31c64ebc1",
+    "seq": 0
+  },
+  "akron-2027-05-13-big-tournament-1": {
+    "hash": "9dbb18c18104d2c7ac8df1ffa4e3fa6ef6caecad",
+    "seq": 0
   }
 }

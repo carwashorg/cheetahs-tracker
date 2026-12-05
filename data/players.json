@@ -165,5 +165,19 @@
       "Golden Eagles"
     ],
     "active": true
+  },
+  {
+    "name": "Makayla Van Dinther",
+    "school": "UW-Parkside",
+    "division": "NCAA D-II",
+    "roster_url": "",
+    "aliases": [],
+    "news_keywords": [
+      "Parkside softball",
+      "Rangers"
+    ],
+    "active": true,
+    "photo": "static/photos/makayla-van-dinther.jpg",
+    "photo_note": "Photo from Eric; the official roster photo replaces it once Parkside posts one."
   }
 ]

@@ -1,6 +1,6 @@
 # Build log
 
-Started Sat Dec 5, 2026 3:35 PM CT, finished 3:36 PM CT. Mode: full. Season: 2026.
+Started Sat Dec 5, 2026 4:42 PM CT, finished 4:42 PM CT. Mode: full. Season: 2026.
 
 - mode full, season 2026
 - schedule Akron 2026: using School athletics schedule page (https://gozips.com/sports/softball/schedule/2026), 62 games
@@ -16,11 +16,12 @@ Started Sat Dec 5, 2026 3:35 PM CT, finished 3:36 PM CT. Mode: full. Season: 202
 - schedule Rock Valley 2026: School schedule grid view had no games recognized (https://rvcsports.com/sports/softball/schedule/2025-26?grid=true)
 - schedule South Carolina 2026: using School athletics schedule page (https://gamecocksonline.com/sports/softball/schedule/season/2026/), 60 games
 - schedule UIC 2026: using School athletics schedule page (https://uicflames.com/sports/softball/schedule/2026?print=true), 56 games
-- stats South Carolina 2026: School athletics site failed: no player stats recognized on https://gamecocksonline.com/sports/softball/cumestats/season/2026/
+- schedule UW-Parkside 2026: using School athletics schedule page (https://parksiderangers.com/sports/softball/schedule/2026?print=true), 59 games
+- stats South Carolina 2026: School athletics site failed: no player stats posted on https://gamecocksonline.com/sports/softball/cumestats/season/2026/
 - stats South Carolina 2026: Conference website failed: no Sidearm conference stats site configured
-- stats Georgia Tech 2026: School athletics site failed: no player stats recognized on https://ramblinwreck.com/sports/w-softbl/stats/season/2025-26/
+- stats Georgia Tech 2026: School athletics site failed: no player stats posted on https://ramblinwreck.com/sports/w-softbl/stats/season/2025-26/
 - stats Georgia Tech 2026: using Conference website (https://theacc.com/stats.aspx?path=softball&year=2026)
-- stats Northwestern 2026: School athletics site failed: no player stats recognized on https://nusports.com/sports/softball/stats/season/2026
+- stats Northwestern 2026: School athletics site failed: no player stats posted on https://nusports.com/sports/softball/stats/season/2026
 - stats Northwestern 2026: using Conference website (https://bigten.org/stats.aspx?path=softball&year=2026)
 - stats Creighton 2026: using School athletics site (https://gocreighton.com/sports/softball/stats/2026)
 - stats Chiqui Vasquez: School athletics site and Conference website differ: BA 0.300 vs 0.294; AB 20.000 vs 17.000 (using School athletics site)
@@ -29,8 +30,12 @@ Started Sat Dec 5, 2026 3:35 PM CT, finished 3:36 PM CT. Mode: full. Season: 202
 - stats Akron 2026: using School athletics site (https://gozips.com/sports/softball/stats/2026)
 - stats Penn 2026: using School athletics site (https://pennathletics.com/sports/softball/stats/2026)
 - stats UIC 2026: using School athletics site (https://uicflames.com/sports/softball/stats/2026)
-- stats McLennan: no stats page configured
-- stats Rock Valley: no stats page configured
+- stats McLennan 2026: School athletics site failed: mclennanathletics.com asked for a robot check, so it was not read (the site keeps its last good copy)
+- stats McLennan 2026: Conference website failed: no Sidearm conference stats site configured
+- stats Rock Valley 2026: School athletics site failed: no player stats posted on https://rvcsports.com/sports/softball/stats/2026
+- stats Rock Valley 2026: Conference website failed: no Sidearm conference stats site configured
+- stats UW-Parkside 2026: using School athletics site (https://parksiderangers.com/sports/softball/stats/2026)
+- stats UW-Parkside 2026: Conference website failed: no Sidearm conference stats site configured
 - legend Mary Connolly: photo found
 - x account Akron: no softball account linked on the school's pages
 - x account Cal Poly: no softball account linked on the school's pages
@@ -45,6 +50,7 @@ Started Sat Dec 5, 2026 3:35 PM CT, finished 3:36 PM CT. Mode: full. Season: 202
 - x account Rock Valley: no softball account linked on the school's pages
 - x account South Carolina: @GamecockSoftbll (linked from https://gamecocksonline.com/sports/softball/news/)
 - x account UIC: no softball account linked on the school's pages
+- x account UW-Parkside: no softball account linked on the school's pages
 - news South Carolina: read news page https://gamecocksonline.com/sports/softball/news/
 - news Georgia Tech: read news page https://ramblinwreck.com/sports/w-softbl/news/
 - news ACC: read conference RSS
@@ -75,6 +81,9 @@ Started Sat Dec 5, 2026 3:35 PM CT, finished 3:36 PM CT. Mode: full. Season: 202
 - news Rock Valley: read RSS https://rvcsports.com/rss?path=softball
 - news Rock Valley: read news page https://rvcsports.com/sports/softball
 - news Rock Valley: read news page https://rvcsports.com/sports/softball/archives
-- news: 270 articles checked, 14 mention tracked players
+- news UW-Parkside: read RSS https://parksiderangers.com/rss?path=softball
+- news UW-Parkside: read news page https://parksiderangers.com/sports/softball
+- news UW-Parkside: read news page https://parksiderangers.com/sports/softball/archives
+- news: 280 articles checked, 14 mention tracked players
 - rpi: using NCAA (308 teams)
-- site: built 13 player cards, 10 team cards, 14 news items, 510 games in calendars
+- site: built 14 player cards, 11 team cards, 14 news items, 569 games in calendars
