@@ -301,6 +301,7 @@
     ],
     "rpi": false,
     "home_city": "Rockford",
-    "abbr": "RVC"
+    "abbr": "RVC",
+    "schedule_url_alt": "https://rvcsports.com/sports/softball/schedule/{season}?print=true"
   }
 }

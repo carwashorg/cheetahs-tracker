@@ -347,6 +347,8 @@ def season_fmt(season: int) -> dict:
 def schedule_urls(school: dict, season: int) -> list[tuple[str, str]]:
     main = school["schedule_url"].format(**season_fmt(season))
     urls = [("School athletics schedule page", main)]
+    if school.get("schedule_url_alt"):  # e.g. a site that labels seasons "2027" some years, "2026-27" others
+        urls.append(("School schedule page (other season label)", school["schedule_url_alt"].format(**season_fmt(season))))
     if school.get("platform") == "sidearm-nextgen":
         urls.append(("School text-only schedule", main.rstrip("/").rsplit("/", 1)[0] + f"/text/{season}"))
     elif school.get("platform") == "sidearm-classic":
