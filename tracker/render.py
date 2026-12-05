@@ -352,6 +352,8 @@ def render(season: int, settings: dict, log: list[str]) -> None:
         cards.append(card)
         if role:
             board_rows.append(card)
+    # Player cards in alphabetical order by last name, then first name.
+    cards.sort(key=lambda c: (c["name"].split()[-1].lower(), c["name"].lower()))
 
     # Leaderboards
     shown = season if any_current else season - 1
