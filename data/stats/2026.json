@@ -1,46 +1,72 @@
 {
   "season": 2026,
-  "fetched_at": "2026-12-05T21:35:33+00:00",
+  "fetched_at": "2026-12-05T22:24:48+00:00",
   "teams": {
     "south-carolina": {
       "source": null,
       "url": null,
-      "error": "all sources failed"
+      "error": "all sources failed",
+      "blocked": null
     },
     "georgia-tech": {
       "source": "Conference website",
       "url": "https://theacc.com/stats.aspx?path=softball&year=2026",
-      "error": null
+      "error": null,
+      "blocked": null
     },
     "northwestern": {
       "source": "Conference website",
       "url": "https://bigten.org/stats.aspx?path=softball&year=2026",
-      "error": null
+      "error": null,
+      "blocked": null
     },
     "creighton": {
       "source": "School athletics site",
       "url": "https://gocreighton.com/sports/softball/stats/2026",
-      "error": null
+      "error": null,
+      "blocked": null
     },
     "cal-poly": {
       "source": "School athletics site",
       "url": "https://gopoly.com/sports/softball/stats/2026",
-      "error": null
+      "error": null,
+      "blocked": null
     },
     "akron": {
       "source": "School athletics site",
       "url": "https://gozips.com/sports/softball/stats/2026",
-      "error": null
+      "error": null,
+      "blocked": null
     },
     "penn": {
       "source": "School athletics site",
       "url": "https://pennathletics.com/sports/softball/stats/2026",
-      "error": null
+      "error": null,
+      "blocked": null
     },
     "uic": {
       "source": "School athletics site",
       "url": "https://uicflames.com/sports/softball/stats/2026",
-      "error": null
+      "error": null,
+      "blocked": null
+    },
+    "mclennan": {
+      "source": null,
+      "url": null,
+      "error": "all sources failed",
+      "blocked": true
+    },
+    "rock-valley": {
+      "source": null,
+      "url": null,
+      "error": "all sources failed",
+      "blocked": null
+    },
+    "uw-parkside": {
+      "source": "School athletics site",
+      "url": "https://parksiderangers.com/sports/softball/stats/2026",
+      "error": null,
+      "blocked": null
     }
   },
   "players": {
@@ -69,7 +95,7 @@
       "pitching": null,
       "source": "School athletics site",
       "url": "https://gocreighton.com/sports/softball/stats/2026",
-      "as_of": "2026-12-05T21:35:33+00:00"
+      "as_of": "2026-12-05T22:24:48+00:00"
     },
     "karina-choi": {
       "hitting": {
@@ -96,7 +122,7 @@
       "pitching": null,
       "source": "School athletics site",
       "url": "https://gopoly.com/sports/softball/stats/2026",
-      "as_of": "2026-12-05T21:35:33+00:00"
+      "as_of": "2026-12-05T22:24:48+00:00"
     },
     "sam-lehnherr": {
       "hitting": {
@@ -123,7 +149,7 @@
       "pitching": null,
       "source": "School athletics site",
       "url": "https://gozips.com/sports/softball/stats/2026",
-      "as_of": "2026-12-05T21:35:33+00:00"
+      "as_of": "2026-12-05T22:24:48+00:00"
     },
     "alyssa-shimanski": {
       "hitting": {
@@ -150,7 +176,7 @@
       "pitching": null,
       "source": "School athletics site",
       "url": "https://uicflames.com/sports/softball/stats/2026",
-      "as_of": "2026-12-05T21:35:33+00:00"
+      "as_of": "2026-12-05T22:24:48+00:00"
     }
   }
 }

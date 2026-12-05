@@ -1,10 +1,10 @@
 # Build log
 
-Started Sat Dec 5, 2026 3:36 PM CT, finished 3:36 PM CT. Mode: schedule. Season: 2027.
+Started Sat Dec 5, 2026 4:37 PM CT, finished 4:38 PM CT. Mode: schedule. Season: 2027.
 
 - mode schedule, season 2027
 - schedule Akron 2027: School athletics schedule page had no games recognized (https://gozips.com/sports/softball/schedule/2027)
-- schedule Akron 2027: using School text-only schedule (https://gozips.com/sports/softball/schedule/text/2027), 50 games
+- schedule Akron 2027: using School text-only schedule (https://gozips.com/sports/softball/schedule/text/2027), 25 games
 - schedule Cal Poly 2027: School athletics schedule page had no games recognized (https://gopoly.com/sports/softball/schedule/2027)
 - schedule Cal Poly 2027: School text-only schedule skipped, page shows results for future dates, so it is really another season (https://gopoly.com/sports/softball/schedule/text/2027)
 - schedule Creighton 2027: School athletics schedule page had no games recognized (https://gocreighton.com/sports/softball/schedule/2027)
@@ -21,8 +21,10 @@ Started Sat Dec 5, 2026 3:36 PM CT, finished 3:36 PM CT. Mode: schedule. Season:
 - schedule South Carolina 2027: using School athletics schedule page (https://gamecocksonline.com/sports/softball/schedule/season/2027/), 55 games
 - schedule UIC 2027: School athletics schedule page had no games recognized (https://uicflames.com/sports/softball/schedule/2027?print=true)
 - schedule UIC 2027: School schedule grid view had no games recognized (https://uicflames.com/sports/softball/schedule/2027?grid=true)
-- site: built 13 player cards, 10 team cards, 14 news items, 207 games in calendars
-akron: 50 games, 24 conference
+- schedule UW-Parkside 2027: using School athletics schedule page (https://parksiderangers.com/sports/softball/schedule/2027?print=true), 46 games
+- site: built 14 player cards, 11 team cards, 14 news items, 228 games in calendars
+akron: 25 games, 0 conference
 georgia-tech: 48 games, 0 conference
 mclennan: 54 games, 32 conference
 south-carolina: 55 games, 24 conference
+uw-parkside: 46 games, 28 conference
