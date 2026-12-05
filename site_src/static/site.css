@@ -243,3 +243,11 @@ details { margin-top: 10px; } summary { cursor: pointer; color: var(--gold-2); f
   .ticker__list[aria-hidden="true"] { display: none; }
 }
 @media (max-width: 640px) { .ticker { font-size: .8rem; } .tk a { padding: 6px 12px; } .ticker__label { padding: 0 8px; } }
+
+/* iPhone: keep the ticker clear of the status bar / notch and give it room to breathe */
+.ticker { padding-top: env(safe-area-inset-top, 0px); }
+@media (max-width: 640px) {
+  .ticker { padding-top: max(6px, env(safe-area-inset-top, 0px)); font-size: .85rem; }
+  .tk a { padding: 10px 14px; }
+  .ticker__label { padding: 0 10px; }
+}
