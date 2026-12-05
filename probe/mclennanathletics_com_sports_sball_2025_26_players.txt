@@ -1,2 +1,0 @@
-URL https://mclennanathletics.com/sports/sball/2025-26/players
-ERROR https://mclennanathletics.com/sports/sball/2025-26/players returned HTTP 405

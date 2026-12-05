@@ -1,2 +1,0 @@
-URL https://mclennanathletics.com/sports/sball/2025-26/teams/mclennan?view=lineup
-ERROR https://mclennanathletics.com/sports/sball/2025-26/teams/mclennan?view=lineup returned HTTP 404

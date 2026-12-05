@@ -1,2 +1,0 @@
-URL https://mclennanathletics.com/sports/sball/2025-26/teams/mclennancommunitycollege
-ERROR https://mclennanathletics.com/sports/sball/2025-26/teams/mclennancommunitycollege returned HTTP 405

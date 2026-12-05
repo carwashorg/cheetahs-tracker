@@ -14,10 +14,10 @@ The site updates itself. You don't need to do anything during the season.
 |---|---|---|
 | Weekly refresh | Monday evenings, Feb 1 to Jun 15 | Everything: rosters, stats, schedules, news, rankings |
 | Weekly refresh | Monday evenings, Jan 1 to Jan 31 | Schedules only, so calendars fill in before opening day |
-| Daily refresh | Every morning about 6 am Central, Jan 1 to Jun 15 | Schedules, scores and calendars only |
+| Daily refresh | Every morning about 6 am Central, Jan 1 to Jun 15 | Schedules, final scores, the score ticker and calendars |
 | Rest of the year | — | Nothing changes. The site keeps the final season's data. |
 
-Each refresh saves the new data in this repository and republishes the website.
+Each refresh saves the new data in this repository and republishes the website. Scores aren't live: a game played Saturday afternoon shows up after Sunday morning's refresh (or sooner if you click "Run now").
 
 ### Refresh right now ("Run now")
 
@@ -88,7 +88,7 @@ Known limits:
   - Game stats aren't shown. Junior-college stats sites (the NJCAA and regional sites) block automated readers, so the card says so instead of showing numbers.
   - They aren't in the NCAA RPI, so their team cards show "NJCAA" instead of an RPI rank.
   - To add a junior college, copy the McLennan or Rock Valley entry in `data/schools.json` and keep `"junior_college": true` and `"rpi": false`.
-  - McLennan's site sometimes turns the tracker away. When it does, the site keeps the last good copy and the build log says so.
+  - McLennan's site now shows automated readers an "are you a robot" check, and the tracker never gets around those. The site has McLennan's roster and 2027 schedule from Dec 5, 2026, when the site let the tracker in. Updates resume by themselves if McLennan lifts the check. Until then, the build log says "asked for a robot check," and the team keeps its last good copy.
 
 - **Google News isn't used.** Google's robots rules ask automated readers to stay out of its news search. News comes from school and conference sites instead.
 - **NCAA's stats site** (stats.ncaa.org) blocks automated readers, so it can't be a backup.
@@ -101,6 +101,7 @@ Known limits:
 ## The fun parts
 
 - **🔥 Hot week** shows on a player card when her last week was strong. For a hitter that's .400 or better with at least 6 at-bats and an extra-base hit. For a pitcher it's 7+ innings with an ERA of 2.00 or lower.
+- **Score ticker** runs across the top of every page, like a TV sports crawl. For each team it shows the last final score and the next game (date and Central time), with short team names. It stops moving while you hover over or tap it, and stays still for anyone whose device is set to reduce motion. Short names for opponents come from a built-in list. To fix one, add it to [`data/abbreviations.json`](data/abbreviations.json), like `{"Indian Hills Community College": "IHCC"}`. Tracked schools use `abbr` in `data/schools.json`.
 - **🐆 Cheetahs reunion** marks any game between two tracked teams.
 - **Tiny Tyson**, a piece of Cheetahs history, pops up on one standout card or news story each time the page loads. He picks at random from everything that qualifies:
   - **Season:** a qualified hitter batting .400+ or with a 1.200+ OPS; 15+ home runs; a qualified pitcher with an ERA of 1.50 or lower or a WHIP of 0.90 or lower.

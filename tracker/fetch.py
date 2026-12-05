@@ -112,6 +112,10 @@ def get(url: str, *, use_cache: bool = True, ttl: int | None = None) -> Page:
         _wait_turn(domain)
         try:
             resp = _session.get(url, timeout=TIMEOUT_SECONDS * (attempt + 1))
+            if resp.headers.get("x-amzn-waf-action") or resp.headers.get("cf-mitigated"):
+                # An "are you a robot" check. The tracker never tries to get around these.
+                raise FetchError(f"{domain} asked for a robot check, so it was not read "
+                                 "(the site keeps its last good copy)")
             if resp.status_code in (405, 503) and attempt < 2:
                 # Some sites (e.g. PrestoSports junior-college sites) turn visitors away
                 # now and then when busy. Wait a while and ask once or twice more.
