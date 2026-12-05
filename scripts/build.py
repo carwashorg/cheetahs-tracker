@@ -130,7 +130,7 @@ def refresh_rpi(players, schools, season, sched, log) -> dict:
 def refresh_social(schools, players, log) -> None:
     """Official softball X accounts, as linked from each school's own pages (no key)."""
     from tracker import social
-    out = load_json(DATA / "social.json", {})
+    out = {}  # rebuilt each run so a removed or corrected link doesn't linger
     for school_name in sorted({p["school"] for p in players if p.get("active", True)}):
         school = schools.get(school_name, {})
         h = social.find_handle(school, log, school_name)
