@@ -1,0 +1,85 @@
+URL https://uicflames.com/sports/softball
+FINAL https://uicflames.com/sports/softball len=373292
+TITLE Softball - UIC Athletics
+A /sports/baseball/schedule :: Baseball: Schedule
+A /sports/mens-basketball/schedule :: Basketball: Schedule
+A /sports/mens-cross-country/schedule :: Cross Country: Schedule
+A /sports/mens-soccer/schedule :: Soccer: Schedule
+A /sports/mens-swimming-and-diving/schedule :: Swimming & Diving: Schedule
+A /sports/mens-tennis/schedule :: Tennis: Schedule
+A /sports/mens-track-and-field/schedule :: Track & Field: Schedule
+A /sports/womens-basketball/schedule :: Basketball: Schedule
+A /sports/womens-cross-country/schedule :: Cross Country: Schedule
+A /sports/womens-golf/schedule :: Golf: Schedule
+A /sports/womens-soccer/schedule :: Soccer: Schedule
+A /sports/softball/schedule :: Softball: Schedule
+A /sports/womens-swimming-and-diving/schedule :: Swimming & Diving: Schedule
+A /sports/womens-tennis/schedule :: Tennis: Schedule
+A /sports/womens-track-and-field/schedule :: Track & Field: Schedule
+A /sports/womens-volleyball/schedule :: Volleyball: Schedule
+A /sports/softball/stats :: Stats
+A #schedule :: Skip Ad
+SCRIPT type=text/javascript id=None len=2170 :: 
+  window.__gpp_addFrame=function(e){if(!window.frames[e]){if(document.body){var t=document.createElement('iframe');t.style.cssText='display:none',t.name=e,document.body.appendChild(t)}else window.setTimeout(window.__gppaddFrame,10,e)}},window.__gpp_stub=function(){var e=arguments;if(__gpp.queue=__gpp.queue||[],!e.length)return __gpp.queue;var t=e[0],a=e.length>1?e[1]:null,n=e.length>2?e[2]:null;
+SCRIPT type=None id=None len=2374 ::  
+                Date.prototype.to_iso_with_offset = function() {
+                    var time_zone_offset = -this.getTimezoneOffset(),
+                        time_zone_diff = time_zone_offset >= 0 ? '+' : '-',
+                        pad = function(num) {
+                            var norm = Math.floor(Math.abs(num));
+                            return (norm < 10 ? '0' : '') + norm;
+  
+SCRIPT type=None id=None len=150468 :: 
+    var obj = {"start":0,"count":10,"name":"main-nav","sport_id":null,"count_breakpoints":null,"css_class":"","pinned_id":"","extra":{"watch_badge":false},"context":null,"dummy":false,"type":"main-navigation","id":"b7287537-fe82-4e79-aa04-0dafb9d791f5","data":[{"id":2,"title":"Sports","rank":1,"url":"","open_in_new_window":false,"include_social_media":true,"include_schedule_roster_news":true,"in
+SCRIPT type=None id=None len=7009 :: 
+    var obj = {"start":0,"count":10,"name":"sports-nav","sport_id":null,"count_breakpoints":null,"css_class":"","pinned_id":"","extra":{"sport":{"id":11,"title":"Softball","abbreviation":"SB","shortname":"softball","short_title":"Softball","global_sport_id":null,"non_sport":false,"show_at_vs":false,"global_sport_shortname":"softball","gender":null,"youtube":"","facebook":"uicflamessoftball","twi
+SCRIPT type=None id=None len=8699 :: 
+    var obj = {"start":0,"count":4,"name":"slider","sport_id":null,"count_breakpoints":null,"css_class":"","pinned_id":"","extra":{"sports":[{"id":3,"title":"Athletics"},{"id":1,"title":"Baseball"},{"id":26,"title":"Cheer"},{"id":2,"title":"Cross Country"},{"id":27,"title":"General"},{"id":15,"title":"Golf"},{"id":4,"title":"Men's Basketball"},{"id":5,"title":"Men's Cross Country"},{"id":6,"titl
+SCRIPT type=None id=None len=8697 :: 
+    var obj = {"start":0,"count":4,"name":"list","sport_id":null,"count_breakpoints":null,"css_class":"","pinned_id":"","extra":{"sports":[{"id":3,"title":"Athletics"},{"id":1,"title":"Baseball"},{"id":26,"title":"Cheer"},{"id":2,"title":"Cross Country"},{"id":27,"title":"General"},{"id":15,"title":"Golf"},{"id":4,"title":"Men's Basketball"},{"id":5,"title":"Men's Cross Country"},{"id":6,"title"
+SCRIPT type=None id=None len=18151 :: 
+    var obj = {"start":0,"count":7,"name":"results","sport_id":null,"count_breakpoints":"[{\"breakpoint\":1025,\"count\":7},{\"breakpoint\":768,\"count\":4},{\"breakpoint\":0,\"count\":7}]","css_class":"","pinned_id":"","extra":{"school_name":"UIC"},"context":null,"dummy":false,"type":"results","id":"94cb5057-ae1e-4d55-a17e-88f50ecde031","data":[{"id":21578,"game_pregame_story_id":null,"game_pos
+SCRIPT type=None id=None len=3730 :: 
+        require(['jquery', 'jquery-ui'], function($) {
+            window.triggerTabs = function (init) {
+                $('.s-schedule').tabs({ active: init });
+                $('.s-schedule__tabs-item').attr("tabindex", 0);
+            };
+
+            window.triggerTabs(0);
+
+            //Prevents double tab stops with tabs
+            $(function() {
+                var $litabs = $
+SCRIPT type=text/html id=template-stories len=7749 :: <!-- ko if: name() === 'main-story' -->
+<div class="component c-stories c-stories--cover" data-bind="afterBind: {foreach:data, callback:slick}" data-slick-options="{autoplay:true, autoplaySpeed:8000}">
+    <div class="c-stories__item">
+        <!-- ko switch-->
+            <!-- ko case: xlargeUp -->
+                <!-- ko switch-->
+                    <!-- ko case: image_source -->
+       
+SCRIPT type=text/html id=template-search len=3068 :: <!-- ko if: name() === 'popup' -->
+<div class="component c-search c-search--overlay" role="search" data-bind="
+    focusTrapWithin: '.c-search__overlay', 
+    css:{ 
+        'is-open': toggled() 
+    }">
+    <button tabindex="0" class="c-search__toggle" aria-label="Toggle search form" data-bind=" 
+    click: toggleSearch,
+    attr: { 
+        'aria-expanded': toggled() ? 'true' : 'false',
+SCRIPT type=None id=None len=2028 :: 
+                        window.preloaded_templates_are_rendering = true;
+
+                        require(['knockout'], function (ko) {
+                            function register_custom_loader(component, vm_name, template_name) {
+                                if (document.getElementById('template-' + (template_name || component) )) {
+                                    var custom_loade
+SCRIPT type=None id=None len=2405 :: 
+                document.addEventListener('click', function(e) {
+                    if (e.target && e.target.classList.contains('sidearm-accessible-slick-pause-all')) {
+                        var button = e.target,
+                            paused = button.classList.contains('sidearm-paused'),
+                            slickSliders = document.querySelectorAll('.slick-initialized'),
+  

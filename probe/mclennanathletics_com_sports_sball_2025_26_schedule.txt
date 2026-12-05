@@ -1,0 +1,136 @@
+URL https://mclennanathletics.com/sports/sball/2025-26/schedule
+FINAL https://mclennanathletics.com/sports/sball/2025-26/schedule len=605422
+TITLE 2025-26 McLennan Softball Schedule -  McLennan Athletics
+TABLE 0 id=None class=['table', 'table-bordered', 'table-hover', 'small', 'w-100'] caption=Schedule
+  HDR Date | Opponent | Result | Status | Notes | Links
+  ROW Mon. 22 | vs Baylor University |  | 4:00 PM CDT # Do not count in overall record | 10 innings | Details
+  LINK /sports/sball/2025-26/schedule?eid=uh8sfg8tzr4cjv3w
+  ROW Fri. 26 | at Baylor University |  | 5:30 PM CDT # Do not count in overall record | 7 innings | Details
+  LINK /sports/sball/2025-26/schedule?eid=bpzo5qznupjbtxhm
+  ROW Sat. 27 | vs Southwest Mississippi Community College |  | 1:30 PM CDT # Do not count in overall record |  | Details
+  LINK /sports/sball/2025-26/schedule?eid=o5kjlym6xwme1j1c
+TABLE 1 id=None class=['table', 'table-bordered', 'table-hover', 'small', 'w-100'] caption=Schedule
+  HDR Date | Opponent | Result | Status | Notes | Links
+  ROW Fri. 3 | at Oklahoma State University |  | 6:00 PM CDT # Do not count in overall record | 10 innings | Details
+  LINK /sports/sball/2025-26/schedule?eid=z50nv8posr18f06m
+  ROW Sat. 4 | at Wichita State University |  | 1:00 PM CDT # Do not count in overall record | 10 innings | Details
+  LINK /sports/sball/2025-26/schedule?eid=nyh7f18nhhj4xx8u
+  ROW Sun. 5 | at University of Arkansas |  | 1:00 PM CDT # Do not count in overall record | 10 innings | Details
+  LINK /sports/sball/2025-26/schedule?eid=txk9k14lu8hr11ux
+TABLE 2 id=None class=['table', 'table-bordered', 'table-hover', 'small', 'w-100'] caption=Schedule
+  HDR Date | Opponent | Result | Status | Notes | Links
+  ROW Thu. 29 | vs Chipola  College | W , 8-7 | Final | Battle on the Bosque | Box Score Recap Details
+  LINK /sports/sball/2025-26/boxscores/20260129_fmbj.xml
+  ROW  | vs Blinn College | L , 7-3 | Final | Battle on the Bosque | Box Score Recap Details
+  LINK /sports/sball/2025-26/boxscores/20260129_v08v.xml
+  ROW Fri. 30 | vs Chipola  College | W , 9-4 | Final | Battle on the Bosque | Box Score Recap Details
+  LINK /sports/sball/2025-26/boxscores/20260130_ozge.xml
+TABLE 3 id=None class=['table', 'table-bordered', 'table-hover', 'small', 'w-100'] caption=Schedule
+  HDR Date | Opponent | Result | Status | Notes | Links
+  ROW Thu. 5 | vs Indian Hills Community College | W , 7-3 | Final | @ Waco, TX | Box Score Recap Details
+  LINK /sports/sball/2025-26/boxscores/20260205_b977.xml
+  ROW  | vs Tyler Junior College | W , 10-5 | Final | Highlander Games-Bosque River Ballpark-McLennan Round Robin Tourney l Waco, TX | Box Score Recap Details
+  LINK /sports/sball/2025-26/boxscores/20260205_8m08.xml
+  ROW Fri. 6 | vs Indian Hills Community College | W , 14-13 | Final | @ Waco, TX | Box Score Recap Details
+  LINK /sports/sball/2025-26/boxscores/20260206_4ren.xml
+TABLE 4 id=None class=['table', 'table-bordered', 'table-hover', 'small', 'w-100'] caption=Schedule
+  HDR Date | Opponent | Result | Status | Notes | Links
+  ROW Wed. 11 | at Ranger College | W , 9-1 | Final - 5 innings * Conference |  | Box Score Recap Details
+  LINK /sports/sball/2025-26/boxscores/20260311_eir4.xml
+  ROW  | at Ranger College | W , 8-0 | Final - 5 innings * Conference |  | Box Score Recap Details
+  LINK /sports/sball/2025-26/boxscores/20260311_fsr3.xml
+  ROW Sat. 14 | vs Ranger College | W , 8-0 | Final - 5 innings * Conference |  | Box Score Recap Details
+  LINK /sports/sball/2025-26/boxscores/20260314_6ids.xml
+TABLE 5 id=None class=['table', 'table-bordered', 'table-hover', 'small', 'w-100'] caption=Schedule
+  HDR Date | Opponent | Result | Status | Notes | Links
+  ROW Fri. 3 | vs Weatherford College | W , 11-4 | Final * Conference |  | Box Score Recap Details
+  LINK /sports/sball/2025-26/boxscores/20260403_dm27.xml
+  ROW  | vs Weatherford College | L , 3-1 | Final * Conference |  | Box Score Recap Details
+  LINK /sports/sball/2025-26/boxscores/20260403_fdqk.xml
+  ROW Wed. 8 | at Vernon College | W , 14-1 | Final - 6 innings * Conference |  | Box Score Recap Details
+  LINK /sports/sball/2025-26/boxscores/20260408_fgnd.xml
+TABLE 6 id=None class=['table', 'table-bordered', 'table-hover', 'small', 'w-100'] caption=Schedule
+  HDR Date | Opponent | Result | Status | Notes | Links
+  ROW Sat. 2 | at Cisco College | W , 14-0 | Final - 5 innings * Conference |  | Box Score Recap Details
+  LINK /sports/sball/2025-26/boxscores/20260502_a2lm.xml
+  ROW  | at Cisco College | W , 9-1 | Final - 6 innings * Conference |  | Box Score Recap Details
+  LINK /sports/sball/2025-26/boxscores/20260502_gbgg.xml
+  ROW Thu. 7 | vs Grayson College | W , 5-0 | Final * Conference |  | Box Score Recap Details
+  LINK /sports/sball/2025-26/boxscores/20260507_nr4w.xml
+A /sports/bsb/2026-27/schedule :: Schedule
+A /sports/mbkb/2026-27/schedule :: Schedule
+A /sports/mgolf/2026-27/schedule :: Schedule
+A /sports/wbkb/2026-27/schedule :: Schedule
+A /sports/dance/2026-27/schedule :: Schedule
+A /sports/wgolf/2026-27/Schedule :: Schedule
+A /sports/sball/2026-27/schedule :: Schedule
+A /sports/wvball/2026-27/schedule :: Schedule
+A  /sports/sball/2026-27/schedule  :: Schedule/Results
+A /sports/sball/2025-26/schedule?eid=uh8sfg8tzr4cjv3w :: Details
+A /sports/sball/2025-26/schedule?eid=bpzo5qznupjbtxhm :: Details
+A /sports/sball/2025-26/schedule?eid=o5kjlym6xwme1j1c :: Details
+A /sports/sball/2025-26/schedule?eid=cvt1inz9dm9qbgk9 :: Details
+A /sports/sball/2025-26/schedule?eid=z50nv8posr18f06m :: Details
+A /sports/sball/2025-26/schedule?eid=nyh7f18nhhj4xx8u :: Details
+A /sports/sball/2025-26/schedule?eid=txk9k14lu8hr11ux :: Details
+A /sports/sball/2025-26/schedule?eid=yeurmhw68v551b0r :: Details
+A /sports/sball/2025-26/schedule?eid=f4v7ramjrsbda365 :: Details
+A /sports/sball/2025-26/schedule?eid=5sie15gs9pmt1biw :: Details
+A /sports/sball/2025-26/schedule?eid=lw1nlpvrez5kue5i :: Details
+A /sports/sball/2025-26/schedule?eid=em73dzi8bgvo7nqo :: Details
+A /sports/sball/2025-26/boxscores/20260129_fmbj.xml :: Box Score
+A /sports/sball/2025-26/schedule?eid=fmbjbkk4fr9g4o3t :: Details
+A /sports/sball/2025-26/boxscores/20260129_v08v.xml :: Box Score
+A /sports/sball/2025-26/schedule?eid=v08vmg2vaso8bh39 :: Details
+A /sports/sball/2025-26/boxscores/20260130_ozge.xml :: Box Score
+A /sports/sball/2025-26/schedule?eid=ozgejyb3je3k2pui :: Details
+A /sports/sball/2025-26/boxscores/20260130_mem2.xml :: Box Score
+A /sports/sball/2025-26/schedule?eid=mem2rdpwl26p0jtz :: Details
+A /sports/sball/2025-26/schedule?eid=awytqepeb9zgniwm :: Details
+A /sports/sball/2025-26/boxscores/20260205_b977.xml :: Box Score
+A /sports/sball/2025-26/schedule?eid=b977rdb98lugsbn7 :: Details
+A /sports/sball/2025-26/boxscores/20260205_8m08.xml :: Box Score
+A /sports/sball/2025-26/schedule?eid=8m08x5drnhz140fp :: Details
+A /sports/sball/2025-26/boxscores/20260206_4ren.xml :: Box Score
+A /sports/sball/2025-26/schedule?eid=4rensuqsojcu4ipc :: Details
+A /sports/sball/2025-26/boxscores/20260206_vjv9.xml :: Box Score
+A /sports/sball/2025-26/schedule?eid=vjv9nzar6ul81et9 :: Details
+A /sports/sball/2025-26/boxscores/20260207_y7xh.xml :: Box Score
+A /sports/sball/2025-26/schedule?eid=y7xhzr83vm13000i :: Details
+A /sports/sball/2025-26/boxscores/20260207_rff3.xml :: Box Score
+A /sports/sball/2025-26/schedule?eid=rff3tu56nkv81gwb :: Details
+A /sports/sball/2025-26/boxscores/20260212_qkob.xml :: Box Score
+A /sports/sball/2025-26/schedule?eid=qkobkm3do73t8pea :: Details
+A /sports/sball/2025-26/boxscores/20260212_5e0m.xml :: Box Score
+A /sports/sball/2025-26/schedule?eid=5e0mr7kfkq6v7m0a :: Details
+A /sports/sball/2025-26/boxscores/20260213_xcjt.xml :: Box Score
+A /sports/sball/2025-26/schedule?eid=xcjt8979x96gt9fs :: Details
+A /sports/sball/2025-26/boxscores/20260213_h60r.xml :: Box Score
+A /sports/sball/2025-26/schedule?eid=h60rt0fz6qnc26mz :: Details
+A /sports/sball/2025-26/boxscores/20260224_uc9z.xml :: Box Score
+A /sports/sball/2025-26/schedule?eid=uc9zhkzpthvuw0w4 :: Details
+A /sports/sball/2025-26/boxscores/20260224_xnjs.xml :: Box Score
+A /sports/sball/2025-26/schedule?eid=xnjsoavu1wguzcbw :: Details
+A /sports/sball/2025-26/boxscores/20260226_05oy.xml :: Box Score
+A /sports/sball/2025-26/schedule?eid=05oy0as9wuwh6ndf :: Details
+A /sports/sball/2025-26/boxscores/20260226_hqjt.xml :: Box Score
+A /sports/sball/2025-26/schedule?eid=hqjt3rcmqg8bjmsj :: Details
+A /sports/sball/2025-26/boxscores/20260227_33tp.xml :: Box Score
+A /sports/sball/2025-26/schedule?eid=33tpwk7i10qsfhqk :: Details
+A /sports/sball/2025-26/boxscores/20260227_zqa3.xml :: Box Score
+A /sports/sball/2025-26/schedule?eid=zqa35fslvsljgj5y :: Details
+A /sports/sball/2025-26/boxscores/20260228_ss9d.xml :: Box Score
+A /sports/sball/2025-26/schedule?eid=ss9dokdsd5nyyvi8 :: Details
+A /sports/sball/2025-26/boxscores/20260228_ea88.xml :: Box Score
+A /sports/sball/2025-26/schedule?eid=ea8800a86mjpsldp :: Details
+A /sports/sball/2025-26/boxscores/20260311_eir4.xml :: Box Score
+A /sports/sball/2025-26/schedule?eid=eir43ihc8xwe8pzo :: Details
+A /sports/sball/2025-26/boxscores/20260311_fsr3.xml :: Box Score
+A /sports/sball/2025-26/schedule?eid=fsr3ml29el74e5gs :: Details
+SCRIPT type=application/ld+json id=None len=24637 :: 
+                                {"@context":"https://schema.org","@type":"ItemList","name":"2025-26 McLennan Softball Schedule","url":"https://mclennanathletics.com/sports/sball/2025-26/schedule","itemListElement":[
+                                                    
+                                                                                        
+                
+        
+               

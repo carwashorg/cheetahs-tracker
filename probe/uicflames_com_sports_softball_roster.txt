@@ -1,0 +1,90 @@
+URL https://uicflames.com/sports/softball/roster
+FINAL https://uicflames.com/sports/softball/roster len=759857
+TITLE 2026-27 Softball Roster - UIC Athletics
+TABLE 0 id=None class=['sidearm-table'] caption=Player Statistics
+  HDR Statistic
+  ROW 
+TABLE 1 id=None class=['sidearm-table'] caption=Player Statistics
+  HDR Statistic
+  ROW 
+TABLE 2 id=None class=['sidearm-table', 'sidearm-table-grid-template-1', 'sidearm-table-grid-template-1-breakdown-large'] caption=2026 Fall Softball Roster
+  HDR # | Name | Pos. | B/T | Ht. | Year | Hometown | High School | Last College | Twitter | Instagram | Major
+  ROW 00 | McKayla Anderson | P | R/R | 5-4 | Jr. | Algonquin, Ill. | Dundee Crown HS | SIUE |  |  | Criminal, Law & Justice
+  LINK /sports/softball/roster/mckayla-anderson/12145
+  ROW 1 | Jasmine Whorley | P | R/R | 5-5 | Jr. | Alameda, Calif. | Alameda |  |  |  | Rehab Sciences
+  LINK /sports/softball/roster/jasmine-whorley/12144
+  ROW 2 | Morgan Rogers | OF | R/R | 5-6 | Sr. | Chicago, Ill. | Marist HS | DePaul |  |  | 
+  LINK /sports/softball/roster/morgan-rogers/12146
+TABLE 3 id=None class=['sidearm-table', 'sidearm-table-grid-template-1'] caption=Softball - Coaching Staff
+  HDR Image | Name | Title
+  ROW  | Megan Coronado | Head Coach
+  LINK /sports/softball/roster/coaches/megan-coronado/5450
+  ROW  | Natalie Hernandez | Assistant Coach
+  LINK /sports/softball/roster/coaches/natalie-hernandez/5451
+  ROW  | Carlee Jo Clark | Assistant Coach
+  LINK /sports/softball/roster/coaches/carlee-jo-clark/5453
+TABLE 4 id=None class=['sidearm-table', 'sidearm-table-grid-template-1'] caption=Softball - Support Staff
+  HDR Image | Name | Title
+  ROW  | Lyndsey Gough | Athletic Trainer
+  LINK /sports/softball/roster/staff/lyndsey-gough/506
+  ROW  | Jami Sponaugle | Communications
+  LINK /sports/softball/roster/staff/jami-sponaugle/505
+  ROW  | Chris Masters | Sport Administrator
+  LINK /sports/softball/roster/staff/chris-masters/504
+A /sports/baseball/schedule :: Baseball: Schedule
+A /sports/mens-basketball/schedule :: Basketball: Schedule
+A /sports/mens-cross-country/schedule :: Cross Country: Schedule
+A /sports/mens-soccer/schedule :: Soccer: Schedule
+A /sports/mens-swimming-and-diving/schedule :: Swimming & Diving: Schedule
+A /sports/mens-tennis/schedule :: Tennis: Schedule
+A /sports/mens-track-and-field/schedule :: Track & Field: Schedule
+A /sports/womens-basketball/schedule :: Basketball: Schedule
+A /sports/womens-cross-country/schedule :: Cross Country: Schedule
+A /sports/womens-golf/schedule :: Golf: Schedule
+A /sports/womens-soccer/schedule :: Soccer: Schedule
+A /sports/softball/schedule :: Softball: Schedule
+A /sports/womens-swimming-and-diving/schedule :: Swimming & Diving: Schedule
+A /sports/womens-tennis/schedule :: Tennis: Schedule
+A /sports/womens-track-and-field/schedule :: Track & Field: Schedule
+A /sports/womens-volleyball/schedule :: Volleyball: Schedule
+A /sports/softball/stats :: Stats
+SCRIPT type=text/javascript id=None len=2170 :: 
+  window.__gpp_addFrame=function(e){if(!window.frames[e]){if(document.body){var t=document.createElement('iframe');t.style.cssText='display:none',t.name=e,document.body.appendChild(t)}else window.setTimeout(window.__gppaddFrame,10,e)}},window.__gpp_stub=function(){var e=arguments;if(__gpp.queue=__gpp.queue||[],!e.length)return __gpp.queue;var t=e[0],a=e.length>1?e[1]:null,n=e.length>2?e[2]:null;
+SCRIPT type=application/ld+json id=None len=6059 :: {"@type":"ListItem","@context":"http://www.schema.org","position":"22","item":[{"@type":"Person","@context":"http://schema.org","image":{"@type":"ImageObject","url":"http://uicflames.com/images/2026/9/15/McKayla_Anderson.jpg","width":80,"height":102},"name":"McKayla Anderson","gender":"F","url":"http://uicflames.com/roster.aspx?rp_id=12145"},{"@type":"Person","@context":"http://schema.org","image"
+SCRIPT type=None id=None len=2406 ::  
+                Date.prototype.to_iso_with_offset = function() {
+                    var time_zone_offset = -this.getTimezoneOffset(),
+                        time_zone_diff = time_zone_offset >= 0 ? '+' : '-',
+                        pad = function(num) {
+                            var norm = Math.floor(Math.abs(num));
+                            return (norm < 10 ? '0' : '') + norm;
+  
+SCRIPT type=None id=None len=150468 :: 
+    var obj = {"start":0,"count":10,"name":"main-nav","sport_id":null,"count_breakpoints":null,"css_class":"","pinned_id":"","extra":{"watch_badge":false},"context":null,"dummy":false,"type":"main-navigation","id":"86692175-b11d-461b-8e18-786f0e58e574","data":[{"id":2,"title":"Sports","rank":1,"url":"","open_in_new_window":false,"include_social_media":true,"include_schedule_roster_news":true,"in
+SCRIPT type=None id=None len=7009 :: 
+    var obj = {"start":0,"count":10,"name":"sports-nav","sport_id":null,"count_breakpoints":null,"css_class":"","pinned_id":"","extra":{"sport":{"id":11,"title":"Softball","abbreviation":"SB","shortname":"softball","short_title":"Softball","global_sport_id":null,"non_sport":false,"show_at_vs":false,"global_sport_shortname":"softball","gender":null,"youtube":"","facebook":"uicflamessoftball","twi
+SCRIPT type=None id=None len=13018 :: 
+                        require(["knockout", "jquery", "models/showcase-player", "underscore", "vanillaLazyLoad", "sidearm-responsive"], function (ko, $, ShowcasePlayer, _, LazyLoad) {
+                            $(window).sidearmResponsive();
+
+                            var vm = function () {
+                                var self = this;
+
+                                var defaultVie
+SCRIPT type=text/html id=template-search len=3068 :: <!-- ko if: name() === 'popup' -->
+<div class="component c-search c-search--overlay" role="search" data-bind="
+    focusTrapWithin: '.c-search__overlay', 
+    css:{ 
+        'is-open': toggled() 
+    }">
+    <button tabindex="0" class="c-search__toggle" aria-label="Toggle search form" data-bind=" 
+    click: toggleSearch,
+    attr: { 
+        'aria-expanded': toggled() ? 'true' : 'false',
+SCRIPT type=None id=None len=2405 :: 
+                document.addEventListener('click', function(e) {
+                    if (e.target && e.target.classList.contains('sidearm-accessible-slick-pause-all')) {
+                        var button = e.target,
+                            paused = button.classList.contains('sidearm-paused'),
+                            slickSliders = document.querySelectorAll('.slick-initialized'),
+  

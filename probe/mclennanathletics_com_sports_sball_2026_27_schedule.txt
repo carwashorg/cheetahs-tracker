@@ -1,0 +1,128 @@
+URL https://mclennanathletics.com/sports/sball/2026-27/schedule
+FINAL https://mclennanathletics.com/sports/sball/2026-27/schedule len=495196
+TITLE 2026-27 McLennan Softball Schedule -  McLennan Athletics
+TABLE 0 id=None class=['table', 'table-bordered', 'table-hover', 'small', 'w-100'] caption=Schedule
+  HDR Date | Opponent | Result | Status | Notes | Links
+  ROW Thu. 24 | at Baylor University |  | 5:00 PM CDT # Do not count in overall record | 10 innings | Details
+  LINK /sports/sball/2026-27/schedule?eid=ulru5kurvtvo0bcf
+TABLE 1 id=None class=['table', 'table-bordered', 'table-hover', 'small', 'w-100'] caption=Schedule
+  HDR Date | Opponent | Result | Status | Notes | Links
+  ROW Sat. 3 | at Wichita State University |  | 1:00 PM CDT # Do not count in overall record | 10 innings | Details
+  LINK /sports/sball/2026-27/schedule?eid=lxuap5kd2ftue5l2
+  ROW Sun. 4 | at University of Arkansas |  | 12:00 PM CDT # Do not count in overall record | 10 innings | Details
+  LINK /sports/sball/2026-27/schedule?eid=u5vkuy6ncul6ve2m
+  ROW Thu. 8 | at Texas State University |  | 6:00 PM CDT # Do not count in overall record | 10 innings | Details
+  LINK /sports/sball/2026-27/schedule?eid=9yya2vwg8my6tls5
+TABLE 2 id=None class=['table', 'table-bordered', 'table-hover', 'small', 'w-100'] caption=Schedule
+  HDR Date | Opponent | Result | Status | Notes | Links
+  ROW Thu. 5 | at Houston Christian University |  | 2:00 PM CST # Do not count in overall record | 14 innings | Details
+  LINK /sports/sball/2026-27/schedule?eid=sc147i034qhlx9no
+TABLE 3 id=None class=['table', 'table-bordered', 'table-hover', 'small', 'w-100'] caption=Schedule
+  HDR Date | Opponent | Result | Status | Notes | Links
+  ROW Thu. 4 | vs Battle on the Bosque Next Event |  | TBA |  | Details
+  LINK /sports/sball/2026-27/schedule?eid=lcuqtpp3wrxkrxcq
+  ROW Fri. 5 | vs Battle on the Bosque |  | TBA |  | Details
+  LINK /sports/sball/2026-27/schedule?eid=ukwt63hbzeg2uhvg
+  ROW Sat. 6 | vs Battle on the Bosque |  | TBA |  | Details
+  LINK /sports/sball/2026-27/schedule?eid=si2phnl1j1md79v3
+TABLE 4 id=None class=['table', 'table-bordered', 'table-hover', 'small', 'w-100'] caption=Schedule
+  HDR Date | Opponent | Result | Status | Notes | Links
+  ROW Sat. 6 | at San Jacinto College-South |  | 1:00 PM CST |  | Details
+  LINK /sports/sball/2026-27/schedule?eid=lur1200hwhb75570
+  ROW  | at San Jacinto College-South |  | 3:00 PM CST |  | Details
+  LINK /sports/sball/2026-27/schedule?eid=fv61y8se6fp0nn5i
+  ROW Wed. 10 | at Hill College |  | 1:00 PM CST * Conference | HCC Softball Field | Details
+  LINK /sports/sball/2026-27/schedule?eid=kx4xled2lq8ij7cf
+TABLE 5 id=None class=['table', 'table-bordered', 'table-hover', 'small', 'w-100'] caption=Schedule
+  HDR Date | Opponent | Result | Status | Notes | Links
+  ROW Sat. 3 | at Vernon College |  | 12:00 PM CDT * Conference |  | Details
+  LINK /sports/sball/2026-27/schedule?eid=sx073q0fm7bhl9om
+  ROW  | at Vernon College |  | 2:00 PM CDT * Conference |  | Details
+  LINK /sports/sball/2026-27/schedule?eid=we122etbhrzfmw8y
+  ROW Wed. 7 | vs North Central Texas College |  | 1:00 PM CDT * Conference |  | Details
+  LINK /sports/sball/2026-27/schedule?eid=i3ij5waa3aay95lz
+TABLE 6 id=None class=['table', 'table-bordered', 'table-hover', 'small', 'w-100'] caption=Schedule
+  HDR Date | Opponent | Result | Status | Notes | Links
+  ROW Sat. 1 | vs Grayson College |  | 12:00 PM CDT * Conference |  | Details
+  LINK /sports/sball/2026-27/schedule?eid=vrrvnlz2awi2nyrb
+  ROW  | vs Grayson College |  | 2:00 PM CDT * Conference |  | Details
+  LINK /sports/sball/2026-27/schedule?eid=oz62v4j7d72dioha
+  ROW Wed. 5 | vs Ranger College |  | 1:00 PM CDT * Conference ~ Region |  | Details
+  LINK /sports/sball/2026-27/schedule?eid=kvrrl22sncs7ycxk
+A /sports/bsb/2026-27/schedule :: Schedule
+A /sports/mbkb/2026-27/schedule :: Schedule
+A /sports/mgolf/2026-27/schedule :: Schedule
+A /sports/wbkb/2026-27/schedule :: Schedule
+A /sports/dance/2026-27/schedule :: Schedule
+A /sports/wgolf/2026-27/Schedule :: Schedule
+A /sports/sball/2026-27/schedule :: Schedule
+A /sports/wvball/2026-27/schedule :: Schedule
+A  /sports/sball/2026-27/schedule  :: Schedule/Results
+A /sports/sball/2026-27/schedule?eid=ulru5kurvtvo0bcf :: Details
+A /sports/sball/2026-27/schedule?eid=lxuap5kd2ftue5l2 :: Details
+A /sports/sball/2026-27/schedule?eid=u5vkuy6ncul6ve2m :: Details
+A /sports/sball/2026-27/schedule?eid=9yya2vwg8my6tls5 :: Details
+A /sports/sball/2026-27/schedule?eid=0vwc36e3dshkubjt :: Details
+A /sports/sball/2026-27/schedule?eid=ry7tc8212yemtvs6 :: Details
+A /sports/sball/2026-27/schedule?eid=rj3iex6vcsnefwzx :: Details
+A /sports/sball/2026-27/schedule?eid=k9v08pouhojo8hji :: Details
+A /sports/sball/2026-27/schedule?eid=1cdtqu641g2mrc2c :: Details
+A /sports/sball/2026-27/schedule?eid=h7bcmzgvxd950rcm :: Details
+A /sports/sball/2026-27/schedule?eid=sc147i034qhlx9no :: Details
+A /sports/sball/2026-27/schedule?eid=lcuqtpp3wrxkrxcq :: Details
+A /sports/sball/2026-27/schedule?eid=ukwt63hbzeg2uhvg :: Details
+A /sports/sball/2026-27/schedule?eid=si2phnl1j1md79v3 :: Details
+A /sports/sball/2026-27/schedule?eid=mo2f4wvas857xdup :: Details
+A /sports/sball/2026-27/schedule?eid=wiesbjd7fn0a2qiv :: Details
+A /sports/sball/2026-27/schedule?eid=7mml70ylhkw1eidy :: Details
+A /sports/sball/2026-27/schedule?eid=gxadtan6hnorcpuy :: Details
+A /sports/sball/2026-27/schedule?eid=z2og9t0x33z0xan2 :: Details
+A /sports/sball/2026-27/schedule?eid=jyuh48twe6ez7w8c :: Details
+A /sports/sball/2026-27/schedule?eid=hh8rvpgc67g6fk9q :: Details
+A /sports/sball/2026-27/schedule?eid=4i964k792hhx4xma :: Details
+A /sports/sball/2026-27/schedule?eid=cvivllfz2n5hiu7f :: Details
+A /sports/sball/2026-27/schedule?eid=o9v236sz1yvyoopv :: Details
+A /sports/sball/2026-27/schedule?eid=epvhob9so0f9xcmg :: Details
+A /sports/sball/2026-27/schedule?eid=wxg1bg9cyvrxg77l :: Details
+A /sports/sball/2026-27/schedule?eid=tob9pqxn05g5887l :: Details
+A /sports/sball/2026-27/schedule?eid=5fsnv0nmxllpsw3a :: Details
+A /sports/sball/2026-27/schedule?eid=c352fk7yqq1f8jg2 :: Details
+A /sports/sball/2026-27/schedule?eid=lur1200hwhb75570 :: Details
+A /sports/sball/2026-27/schedule?eid=fv61y8se6fp0nn5i :: Details
+A /sports/sball/2026-27/schedule?eid=kx4xled2lq8ij7cf :: Details
+A /sports/sball/2026-27/schedule?eid=n560v1282h45ag72 :: Details
+A /sports/sball/2026-27/schedule?eid=7yhhkdcjs35vwj5d :: Details
+A /sports/sball/2026-27/schedule?eid=z240cmszdq30wm8g :: Details
+A /sports/sball/2026-27/schedule?eid=uath12zaa4fxiolz :: Details
+A /sports/sball/2026-27/schedule?eid=wusnmcp8gclk8ffy :: Details
+A /sports/sball/2026-27/schedule?eid=0ya91jq3bot5voyk :: Details
+A /sports/sball/2026-27/schedule?eid=sdnowpvq5lgkkqd3 :: Details
+A /sports/sball/2026-27/schedule?eid=86fp4lb5nutun7d2 :: Details
+A /sports/sball/2026-27/schedule?eid=2h6bidjhjtglzugf :: Details
+A /sports/sball/2026-27/schedule?eid=lefskcu4t4u8qffg :: Details
+A /sports/sball/2026-27/schedule?eid=f5hdusksuksveltn :: Details
+A /sports/sball/2026-27/schedule?eid=sx073q0fm7bhl9om :: Details
+A /sports/sball/2026-27/schedule?eid=we122etbhrzfmw8y :: Details
+A /sports/sball/2026-27/schedule?eid=i3ij5waa3aay95lz :: Details
+A /sports/sball/2026-27/schedule?eid=0os3o9suf2ffjdee :: Details
+A /sports/sball/2026-27/schedule?eid=8ehiiyyc5y6vv8n1 :: Details
+A /sports/sball/2026-27/schedule?eid=o1nss5pz4hh1069s :: Details
+A /sports/sball/2026-27/schedule?eid=o8x4zdb7ndz23da8 :: Details
+A /sports/sball/2026-27/schedule?eid=ptbnfuia5j0y1nj6 :: Details
+A /sports/sball/2026-27/schedule?eid=sh3s4oq47yubawjq :: Details
+A /sports/sball/2026-27/schedule?eid=uspyqmyih2g15pts :: Details
+A /sports/sball/2026-27/schedule?eid=aparhoj2fd8dfqag :: Details
+A /sports/sball/2026-27/schedule?eid=7clc6afjmh1ntu92 :: Details
+A /sports/sball/2026-27/schedule?eid=ug2lpgqbi6edmczj :: Details
+A /sports/sball/2026-27/schedule?eid=733v65a4pif54pn9 :: Details
+A /sports/sball/2026-27/schedule?eid=j17dmdqtmcnttoir :: Details
+A /sports/sball/2026-27/schedule?eid=7n76qn36nbok7v3d :: Details
+A /sports/sball/2026-27/schedule?eid=vrrvnlz2awi2nyrb :: Details
+A /sports/sball/2026-27/schedule?eid=oz62v4j7d72dioha :: Details
+SCRIPT type=application/ld+json id=None len=13243 :: 
+                                {"@context":"https://schema.org","@type":"ItemList","name":"2026-27 McLennan Softball Schedule","url":"https://mclennanathletics.com/sports/sball/2026-27/schedule","itemListElement":[
+                                                    
+                                                                                        
+                
+        
+               

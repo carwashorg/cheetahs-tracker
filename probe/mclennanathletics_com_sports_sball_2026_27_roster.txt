@@ -1,0 +1,35 @@
+URL https://mclennanathletics.com/sports/sball/2026-27/roster
+FINAL https://mclennanathletics.com/sports/sball/2026-27/roster len=290573
+TITLE 2026-27 McLennan Softball Roster -  McLennan Athletics
+TABLE 0 id=None class=['table', 'table-bordered', 'table-hover', 'small', 'w-100'] caption=Roster
+  HDR No. | Name | Pos. | B/T | Cl. | Ht. | Hometown | Committed
+  ROW 00 | Tayen
+										 
+															Allen Tayen
+										 
+															Allen | Pos.: Infielder | B/T: R/R | Cl.: So. | Ht.: 5-5 | Hometown: Coweta, Oklahoma | Committed:
+  LINK /sports/sball/2026-27/bios/allen_tayen_jq1n
+  ROW 2 | Rylie
+										 
+															Marquart Rylie
+										 
+															Marquart | Pos.: Utility | B/T: R/R | Cl.: So. | Ht.: 5-3 | Hometown: Cypress, Texas | Committed:
+  LINK /sports/sball/2026-27/bios/marquart_rylie_hkxg
+  ROW 3 | KaeLee
+										 
+															Kolden KaeLee
+										 
+															Kolden | Pos.: Utility | B/T: L/R | Cl.: Fr. | Ht.: 5-9 | Hometown: Hauser, Idaho | Committed:
+  LINK /sports/sball/2026-27/bios/kolden_kaelee_uf50
+A /sports/bsb/2026-27/schedule :: Schedule
+A /sports/mbkb/2026-27/schedule :: Schedule
+A /sports/mgolf/2026-27/schedule :: Schedule
+A /sports/wbkb/2026-27/schedule :: Schedule
+A /sports/dance/2026-27/schedule :: Schedule
+A /sports/wgolf/2026-27/Schedule :: Schedule
+A /sports/sball/2026-27/schedule :: Schedule
+A /sports/wvball/2026-27/schedule :: Schedule
+A  /sports/sball/2026-27/schedule  :: Schedule/Results
+SCRIPT type=application/ld+json id=None len=3518 :: 
+    {"@context":"https://schema.org","@type":"SportsTeam","name":"McLennan Athletics Softball","url":"https://mclennanathletics.com/sports/sball/2026-27/roster","sport":"Softball","parentOrganization":{"@type":"SportsOrganization","name":"McLennan Athletics","url":"https://mclennanathletics.com/"},
+     "athlete":[ {"@type":"Person","name":"Tayen Allen","url":"https://mclennanathletics.com/sports

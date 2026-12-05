@@ -1,0 +1,169 @@
+URL https://mvc-sports.com/stats.aspx?path=softball&year=2026
+FINAL https://mvc-sports.com/stats.aspx?path=softball&year=2026 len=1410000
+TITLE 2026 Softball - Overall Statistics - Missouri Valley Conference
+TABLE 0 id=None class=['sidearm-table', 'highlight-column-hover'] caption=Overall Batting Stats
+  HDR Index | Team | AVG | G | AB | R | H | 2B | 3B | HR | RBI | TB | SLG% | BB | HBP | SO | GDP | OB% | SF | SH | SB-ATT | PO | A | E | FLD%
+  ROW  | UNI | .325 | 54 | 1515 | 416 | 493 | 88 | 10 | 103 | 392 | 910 | .601 | 293 | 23 | 304 | 6 | 0.438 | 15 | 9 | 48-63 | 1063 | 406 | 72 | .953
+  LINK /teamstats.aspx?path=softball&year=2026&school=uni
+  ROW  | Southern Illinois | .300 | 52 | 1411 | 286 | 424 | 71 | 5 | 57 | 266 | 676 | .479 | 194 | 14 | 223 | 20 | 0.388 | 9 | 24 | 30-36 | 1039 | 315 | 68 | .952
+  LINK /teamstats.aspx?path=softball&year=2026&school=siu
+  ROW  | UIC | .292 | 54 | 1341 | 244 | 391 | 47 | 11 | 27 | 215 | 541 | .403 | 116 | 30 | 193 | 9 | 0.358 | 13 | 37 | 60-72 | 962 | 413 | 60 | .958
+  LINK /teamstats.aspx?path=softball&year=2026&school=uic
+TABLE 1 id=None class=['sidearm-table', 'highlight-column-hover'] caption=Overall Pitching Stats
+  HDR Index | Team | ERA | W-L | G | SHO | SV | IP | H | R | ER | BB | SO | 2B | 3B | HR | AB | B/AVG | WP | HBP | BK | SFA | SHA
+  ROW  | Belmont | 1.84 | 40-12 | 53 | 18 | 3 | 347.0 | 240 | 117 | 91 | 96 | 509-87 | 47 | 5 | 20 | 1276 | .188 | 20 | 12 | 0 | 3 | 7
+  LINK /teamstats.aspx?path=softball&year=2026&school=bel
+  ROW  | Southern Illinois | 2.93 | 35-17 | 52 | 8 | 8 | 346.1 | 343 | 177 | 145 | 111 | 279-76 | 48 | 12 | 30 | 1355 | .253 | 11 | 22 | 0 | 8 | 35
+  LINK /teamstats.aspx?path=softball&year=2026&school=siu
+  ROW  | Murray State | 3.91 | 31-21 | 52 | 5 | 5 | 350.2 | 375 | 233 | 196 | 148 | 204-68 | 75 | 11 | 37 | 1391 | .270 | 25 | 21 | 0 | 18 | 31
+  LINK /teamstats.aspx?path=softball&year=2026&school=mur
+TABLE 2 id=None class=['sidearm-table', 'highlight-column-hover'] caption=Overall Field Stats
+  HDR Index | Team | C | PO | A | E | FLD% | DP | SBA | CSB | SBA% | PB | CI
+  ROW  | Belmont | 1327 | 1041 | 253 | 33 | .975 | 11 | 27 | 6 | .818 | 9 | 0
+  LINK /teamstats.aspx?path=softball&year=2026&school=bel
+  ROW  | Illinois State | 1636 | 1069 | 512 | 55 | .966 | 23 | 33 | 10 | .767 | 5 | 0
+  LINK /teamstats.aspx?path=softball&year=2026&school=isu
+  ROW  | Murray State | 1424 | 1052 | 323 | 49 | .966 | 5 | 35 | 15 | .700 | 6 | 0
+  LINK /teamstats.aspx?path=softball&year=2026&school=mur
+TABLE 3 id=None class=['sidearm-table', 'highlight-column-hover'] caption=Individual Hitting Stats
+  HDR Index | Player | AVG | OPS | GP-GS | AB | R | H | 2B | 3B | HR | RBI | TB | SLG% | BB | HBP | SO | GDP | OB% | SF | SH | SB-ATT
+  ROW  | Skylar Benesh (UNI) | .444 | 1.330 | 54-54 | 187 | 69 | 83 | 11 | 3 | 16 | 47 | 148 | .791 | 41 | 0 | 28 | 0 | 0.539 | 2 | 0 | 15-19
+  ROW  | Spindler, Rylee (Belmont) | .428 | 1.102 | 50-50 | 159 | 37 | 68 | 12 | 4 | 3 | 39 | 97 | .610 | 20 | 2 | 13 | 0 | 0.492 | 2 | 0 | 3-4
+  ROW  | Kate Lappe (UNI) | .411 | 1.471 | 54-54 | 163 | 62 | 67 | 15 | 1 | 22 | 58 | 150 | .920 | 51 | 1 | 54 | 0 | 0.551 | 1 | 1 | 1-1
+TABLE 4 id=None class=['sidearm-table', 'highlight-column-hover'] caption=Individual Pitching Stats
+  HDR Index | Player | ERA | W | L | GS | CG | SHO | SV | IP | H | R | ER | BB | SO | KL | 2B | 3B | HR | AB | B/AVG | WP | HBP | BK
+  ROW  | Johnson, Maya (Belmont) | 0.81 | 27 | 3 | 31 | 30 | 14-0 | 2 | 208.2 | 106 | 30 | 24 | 34 | 382 | 53 | 23 | 0 | 6 | 730 | .145 | 5 | 3 | 0
+  ROW  | Delgado, Emily (Southern Illinois) | 2.40 | 11 | 5 | 5 | 1 | 1-0 | 5 | 93.1 | 90 | 39 | 32 | 24 | 77 | 28 | 10 | 4 | 2 | 361 | .249 | 3 | 7 | 0
+  ROW  | Rummans, Paige (Illinois State) | 2.47 | 14 | 7 | 20 | 6 | 1-0 | 1 | 116.1 | 137 | 52 | 41 | 33 | 50 | 14 | 20 | 1 | 8 | 473 | .290 | 1 | 7 | 0
+TABLE 5 id=None class=['sidearm-table', 'highlight-column-hover'] caption=Individual Fielding Stats
+  HDR Index | Player | C | PO | A | E | FLD% | DP | SBA | CSB | SBA% | PB | CI
+  ROW  | Kynadee Warner (Murray State) | 91 | 89 | 2 | 0 | 1.000 | 0 | 0 | 0 | .000 | 0 | 0
+  ROW  | Coburn, Mikaela (Southern Illinois) | 71 | 68 | 3 | 0 | 1.000 | 0 | 0 | 0 | .000 | 0 | 0
+  ROW  | Adams Morgan (Evansville) | 346 | 327 | 18 | 1 | .997 | 6 | 0 | 0 | .000 | 0 | 0
+TABLE 6 id=None class=['sidearm-table', 'sidearm-table-caption-as-thead'] caption=Batting Average
+  HDR  | Skylar Benesh (UNI) | .444
+  ROW  | Spindler, Rylee (BEL) | .428
+  ROW  | Kate Lappe (UNI) | .411
+  ROW  | Atkinson, Bella (ILLINOIS) | .391
+TABLE 7 id=None class=['sidearm-table', 'sidearm-table-caption-as-thead'] caption=Slugging Percentage
+  HDR  | Kate Lappe (UNI) | .920
+  ROW  | Skylar Benesh (UNI) | .791
+  ROW  | Meshnick, Hannah (ILLINOIS) | .780
+  ROW  | Williams, Emily (SIU) | .707
+TABLE 8 id=None class=['sidearm-table', 'sidearm-table-caption-as-thead'] caption=On Base Percentage
+  HDR  | Kate Lappe (UNI) | 0.551
+  ROW  | Skylar Benesh (UNI) | 0.539
+  ROW  | Ava Husak (DRAKE) | 0.510
+  ROW  | Spindler, Rylee (BEL) | 0.492
+TABLE 9 id=None class=['sidearm-table', 'sidearm-table-caption-as-thead'] caption=On Base + Slugging PCT (OPS)
+  HDR  | Kate Lappe (UNI) | 1.471
+  ROW  | Skylar Benesh (UNI) | 1.330
+  ROW  | Ava Husak (DRAKE) | 1.203
+  ROW  | Meshnick, Hannah (ILLINOIS) | 1.169
+TABLE 10 id=None class=['sidearm-table', 'sidearm-table-caption-as-thead'] caption=Runs Scored
+  HDR  | Skylar Benesh (UNI) | 69
+  ROW  | Kate Lappe (UNI) | 62
+  ROW  | Boyer, Ella (ILLINOIS) | 47
+  ROW  | Sykora Smith (UNI) | 47
+TABLE 11 id=None class=['sidearm-table', 'sidearm-table-caption-as-thead'] caption=Hits
+  HDR  | Boyer, Ella (ILLINOIS) | 86
+  ROW  | Skylar Benesh (UNI) | 83
+  ROW  | Kynadee Warner (MURRAY S) | 71
+  ROW  | Atkinson, Bella (ILLINOIS) | 70
+TABLE 12 id=None class=['sidearm-table', 'sidearm-table-caption-as-thead'] caption=Runs Batted In
+  HDR  | Williams, Emily (SIU) | 64
+  ROW  | Brynn Acton (UNI) | 59
+  ROW  | Kate Lappe (UNI) | 58
+  ROW  | Skylar Benesh (UNI) | 47
+TABLE 13 id=None class=['sidearm-table', 'sidearm-table-caption-as-thead'] caption=Doubles
+  HDR  | McCoy, Kierston (BRAD) | 20
+  ROW  | Bode Niki (UE) | 18
+  ROW  | Atkinson, Bella (ILLINOIS) | 17
+  ROW  | Tourtill, Sam (UIC) | 17
+A /stats.aspx?path=softball&year=2026&conf=true :: Conference Only Stats
+A /teamstats.aspx?path=softball&year=2026&school=uni :: UNI
+A /teamstats.aspx?path=softball&year=2026&school=siu :: Southern Illinois
+A /teamstats.aspx?path=softball&year=2026&school=uic :: UIC
+A /teamstats.aspx?path=softball&year=2026&school=mur :: Murray State
+A /teamstats.aspx?path=softball&year=2026&school=isu :: Illinois State
+A /teamstats.aspx?path=softball&year=2026&school=bel :: Belmont
+A /teamstats.aspx?path=softball&year=2026&school=valpo :: Valparaiso
+A /teamstats.aspx?path=softball&year=2026&school=brad :: Bradley
+A /teamstats.aspx?path=softball&year=2026&school=drake :: Drake
+A /teamstats.aspx?path=softball&year=2026&school=evans :: Evansville
+A /teamstats.aspx?path=softball&year=2026&school=indstate :: Indiana State
+A boxscore.aspx?id=7ltyipP022aUJKmSgYVs3wXi7up73ghniwD5ElWyd07J7BNseBaMQePf0fY%2f3yUP0jEMQ3HqAOsPZqZl2VhCe9LzJ%2bV%2b%2bZgAmFV1fpKs38hbtXSSyo5M%2bZ01sPCmleRkRFpx0QG%2f0IaKGGnCPKokr8hKcGPoK5EdyukkYGT%2bd9U%3d&path=softball :: Belmont 0 - 3 Alabama
+A boxscore.aspx?id=7ltyipP022aUJKmSgYVs3wXi7up73ghniwD5ElWyd07J7BNseBaMQePf0fY%2f3yUP0jEMQ3HqAOsPZqZl2VhCe9LzJ%2bV%2b%2bZgAmFV1fpKs38hbtXSSyo5M%2bZ01sPCmleRkfi3P1PrcCGcO5RSKJA7YsPK5aIoQJL8Igi5yV1ehNRg%3d&path=softball :: Belmont 1 - 10 USC Upstate
+A boxscore.aspx?id=7ltyipP022aUJKmSgYVs3wXi7up73ghniwD5ElWyd07J7BNseBaMQePf0fY%2f3yUP0jEMQ3HqAOsPZqZl2VhCe9LzJ%2bV%2b%2bZgAmFV1fpKs38hbtXSSyo5M%2bZ01sPCmleRkgJnTkdKMV0ButW7bLzYuMh3iV90LTeW%2bgGyudoktgAI%3d&path=softball :: Belmont 2 - 0 Southeastern
+A boxscore.aspx?id=7ltyipP022aUJKmSgYVs3wXi7up73ghniwD5ElWyd07J7BNseBaMQePf0fY%2f3yUP0jEMQ3HqAOsPZqZl2VhCe9LzJ%2bV%2b%2bZgAmFV1fpKs38hbtXSSyo5M%2bZ01sPCmleRk0THCXX9RdBDX1riT4v7BXoRxstUE7yacihl27ZFeUrE%3d&path=softball :: Murray State 1 - 8 Belmont
+A boxscore.aspx?id=7ltyipP022aUJKmSgYVs3wXi7up73ghniwD5ElWyd07J7BNseBaMQePf0fY%2f3yUPRuklDhqvcOPrkfLEifh6JhQc8WEaA3CMnoXmT5EA02yoe7jSbRffJ6PXP%2fPz2bbBUTtRUZBmgVUMBZsSy4L5Cp2e4pkfYUc%2b1Fn%2bjDPtgUpfyISfFQjU9QCVDmThz7kj&path=softball :: Illinois State 0 - 1 Southern Illinois
+A boxscore.aspx?id=7ltyipP022aUJKmSgYVs3wXi7up73ghniwD5ElWyd07J7BNseBaMQePf0fY%2f3yUPhQI09xXXC7v2TiYkACOGbBD9YSyX3FgjJZmHF%2fmcMKIV83B9YTocUnHapdZq84QwOtFfDTEaY3fx1mNFtHsJfI9Ibpz7jq%2feQTuH7DUACng%3d&path=softball :: Southern Illinois 1 - 6 Murray State
+A boxscore.aspx?id=7ltyipP022aUJKmSgYVs3wXi7up73ghniwD5ElWyd07J7BNseBaMQePf0fY%2f3yUPho%2f03LBpPe9eEf95UCu0O50fnJuL%2butDAFBq6ae9NMm5G2L6bKzMPvCcdJ2rT94TbQAAvUdrW4EJWvzk5PlDGqdKr2BW8b7zTWZadp4y0nxWm1iIiQtELG1vr6ogELmJH0%2bGVdbERnZ22E5bpngrYA%3d%3d&path=softball :: Murray State 0 - 4 Belmont
+A boxscore.aspx?id=7ltyipP022aUJKmSgYVs3wXi7up73ghniwD5ElWyd07J7BNseBaMQePf0fY%2f3yUPRuklDhqvcOPrkfLEifh6JhQc8WEaA3CMnoXmT5EA02yoe7jSbRffJ6PXP%2fPz2bbBEniVP03twxx9gs%2bMCAYsTcq8ar4pQ%2fJeVlo9YwT3aOk%3d&path=softball :: Illinois State 0 - 4 Belmont
+A boxscore.aspx?id=7ltyipP022aUJKmSgYVs3wXi7up73ghniwD5ElWyd07J7BNseBaMQePf0fY%2f3yUPyS8eeuSY3tNsrCuY1dJBGyNFj%2fL2wtupH5CicFMFYTcO7GD2s6zuPPGM3fn6kO5s9yTSnvoyKvCYyWraAzLCNJnCesNk36O0PkP9GMB%2fQfQ%3d&path=softball :: Illinois State 7 - 6 UNI
+A boxscore.aspx?id=7ltyipP022aUJKmSgYVs3wXi7up73ghniwD5ElWyd07J7BNseBaMQePf0fY%2f3yUPhQI09xXXC7v2TiYkACOGbBD9YSyX3FgjJZmHF%2fmcMKIV83B9YTocUnHapdZq84QwMKKvRaPZaoT7lcaP4g5Hjx6dNoNu3HiSho7FR0rxcxw%3d&path=softball :: Southern Illinois 5 - 6 Murray State
+A boxscore.aspx?id=7ltyipP022aUJKmSgYVs3wXi7up73ghniwD5ElWyd07J7BNseBaMQePf0fY%2f3yUPRuklDhqvcOPrkfLEifh6JhQc8WEaA3CMnoXmT5EA02yoe7jSbRffJ6PXP%2fPz2bbBd00Ms0BqncIc%2bBmhn3UCcPhgB%2fxBKyEbADSoYPX6pYA%3d&path=softball :: Illinois State 7 - 6 UNI
+A boxscore.aspx?id=7ltyipP022aUJKmSgYVs3wXi7up73ghniwD5ElWyd07J7BNseBaMQePf0fY%2f3yUPho%2f03LBpPe9eEf95UCu0O50fnJuL%2butDAFBq6ae9NMm5G2L6bKzMPvCcdJ2rT94TbQAAvUdrW4EJWvzk5PlDGvbjTEGjM3RCbYgYf2%2fDIa7WvrvDxbGwdwjADILVjALuC1hSaaUazoQxJYfJLVVYbQ%3d%3d&path=softball :: Murray State 9 - 1 Evansville
+A boxscore.aspx?id=7ltyipP022aUJKmSgYVs3wXi7up73ghniwD5ElWyd07J7BNseBaMQePf0fY%2f3yUPvuzZ2tF2Mnl5upCk9vjuDTVuPDmsyGlZlp%2flWg1rWG0ryLmxjXupKzRqk5LQaRZdbPxEH%2bOl%2bmy20L%2blfRLQS0GaV4FhH36E02XMwidC3ovNcgnaYRpL3yZdx5uueQG3&path=softball :: UNI 11 - 7 Evansville
+A boxscore.aspx?id=7ltyipP022aUJKmSgYVs3wXi7up73ghniwD5ElWyd07J7BNseBaMQePf0fY%2f3yUP6315tDVMtvQ%2fyBVn7yt2aHet%2f7Kh69TuALdf8y7xjTxPBnKrI4MDUtTqOK06EDebUXC4DeV4NsgDMC7871PVlAi6iJiV6E%2bQT2ObORCDQHYT2YS6CCeSXqLrnp0955eK&path=softball :: * Illinois State 9 - 1 Bradley
+A boxscore.aspx?id=7ltyipP022aUJKmSgYVs3wXi7up73ghniwD5ElWyd07J7BNseBaMQePf0fY%2f3yUPhQI09xXXC7v2TiYkACOGbBD9YSyX3FgjJZmHF%2fmcMKIV83B9YTocUnHapdZq84QwL57%2fknd7UberAsmkFK922IYAenoXTvZrvuggL4GDt5M%3d&path=softball :: * Southern Illinois 11 - 6 UIC
+A boxscore.aspx?id=7ltyipP022aUJKmSgYVs3wXi7up73ghniwD5ElWyd07J7BNseBaMQePf0fY%2f3yUPStestg6lOaTBxM5cLjvvFjgqcNKL%2bW09lSrRoCAZ%2bvtWJpdze8%2f8wVFohjeQiHSALFFnFywj3XbazhksjendUiTwM4L43%2fo%2bSkVq%2bssWXRjYWi5%2buSRhptA6kMNkg%2bVMrJUtZ78GvBiiZ5XR%2b5OaOg%3d%3d&path=softball :: * Indiana State 2 - 5 UNI
+A boxscore.aspx?id=7ltyipP022aUJKmSgYVs3wXi7up73ghniwD5ElWyd07J7BNseBaMQePf0fY%2f3yUPGt4eLWzyrWJKAt%2bBO%2bPs8nTpFqaVBYoOQ%2fRcoUavcW16%2fFlNH%2f0LEnXlPYfza2WOkthMU01y5fABo6S%2f6w7aSToz65KYJ6i5AqnH9ekKaDc%3d&path=softball :: * Drake 7 - 9 Murray State
+A boxscore.aspx?id=7ltyipP022aUJKmSgYVs3wXi7up73ghniwD5ElWyd07J7BNseBaMQePf0fY%2f3yUPvuzZ2tF2Mnl5upCk9vjuDTVuPDmsyGlZlp%2flWg1rWG0ryLmxjXupKzRqk5LQaRZdBhhN7s8pjYbqwN4JZ%2b%2fRtaL%2fLxw%2f95qYj2rizaHRuhRIAs9DwlKwMANNReSbw0wV&path=softball :: * Evansville 1 - 4 Valparaiso
+A boxscore.aspx?id=7ltyipP022aUJKmSgYVs3wXi7up73ghniwD5ElWyd07J7BNseBaMQePf0fY%2f3yUP0jEMQ3HqAOsPZqZl2VhCe9LzJ%2bV%2b%2bZgAmFV1fpKs38hbtXSSyo5M%2bZ01sPCmleRkPiwS63iIzz1RLOgiub%2bZHsoqhvesNB1hGvJDHfANw40%3d&path=softball :: Belmont 3 - 0 Saint Louis
+A boxscore.aspx?id=7ltyipP022aUJKmSgYVs3wXi7up73ghniwD5ElWyd07J7BNseBaMQePf0fY%2f3yUP6315tDVMtvQ%2fyBVn7yt2aHet%2f7Kh69TuALdf8y7xjTxPBnKrI4MDUtTqOK06EDebZQTGKae2bBCRWUM%2fy0SDb76kljle%2bfiWTMV3pXPUwzMCn4Gkbhfnm73ZDFAfdQ33&path=softball :: * Illinois State 2 - 9 Bradley
+A boxscore.aspx?id=7ltyipP022aUJKmSgYVs3wXi7up73ghniwD5ElWyd07J7BNseBaMQePf0fY%2f3yUP6315tDVMtvQ%2fyBVn7yt2aHet%2f7Kh69TuALdf8y7xjTxPBnKrI4MDUtTqOK06EDebZQTGKae2bBCRWUM%2fy0SDb50vlyY%2bs6Gu8VWZVeziEcDMMsSFMoQz4cr7n2Vih4dQ&path=softball :: * Illinois State 9 - 2 Bradley
+A boxscore.aspx?id=7ltyipP022aUJKmSgYVs3wXi7up73ghniwD5ElWyd07J7BNseBaMQePf0fY%2f3yUPRuklDhqvcOPrkfLEifh6JhQc8WEaA3CMnoXmT5EA02yoe7jSbRffJ6PXP%2fPz2bbBV%2bEw9UO7eWyKCpt4rfsmfNSDTJpohXe9MM1f1Q3jCKs%3d&path=softball :: * Illinois State 9 - 2 Bradley
+A boxscore.aspx?id=7ltyipP022aUJKmSgYVs3wXi7up73ghniwD5ElWyd07J7BNseBaMQePf0fY%2f3yUPhQI09xXXC7v2TiYkACOGbBD9YSyX3FgjJZmHF%2fmcMKIV83B9YTocUnHapdZq84Qwvy9zz2576JmQRaBBgFPLMLaWZHJFQ8hN%2faeJf6WUW0g%3d&path=softball :: * Southern Illinois 2 - 1 UIC
+A boxscore.aspx?id=7ltyipP022aUJKmSgYVs3wXi7up73ghniwD5ElWyd07J7BNseBaMQePf0fY%2f3yUPhQI09xXXC7v2TiYkACOGbBD9YSyX3FgjJZmHF%2fmcMKIV83B9YTocUnHapdZq84Qw4zq7Z1hEWbsmtA0x%2bK0dI67YRhuQEFRfurVi1rykor0%3d&path=softball :: * Southern Illinois 6 - 4 UIC
+A boxscore.aspx?id=7ltyipP022aUJKmSgYVs3wXi7up73ghniwD5ElWyd07J7BNseBaMQePf0fY%2f3yUPyS8eeuSY3tNsrCuY1dJBGyNFj%2fL2wtupH5CicFMFYTcO7GD2s6zuPPGM3fn6kO5sH7%2fZ8o3eA0R9hBDu2UtI100XAXQgwaZBj0NdVKnqGqk%3d&path=softball :: * Indiana State 4 - 9 UNI
+A boxscore.aspx?id=7ltyipP022aUJKmSgYVs3wXi7up73ghniwD5ElWyd07J7BNseBaMQePf0fY%2f3yUPStestg6lOaTBxM5cLjvvFjgqcNKL%2bW09lSrRoCAZ%2bvtWJpdze8%2f8wVFohjeQiHSAL5C1JqxJOMi4U9%2feChzugrhPSOCJwziBV2XCDtsINsXexwnb9zkEImxKapjWQ8R1&path=softball :: * Indiana State 1 - 3 UNI
+A boxscore.aspx?id=7ltyipP022aUJKmSgYVs3wXi7up73ghniwD5ElWyd07J7BNseBaMQePf0fY%2f3yUPGt4eLWzyrWJKAt%2bBO%2bPs8nTpFqaVBYoOQ%2fRcoUavcW16%2fFlNH%2f0LEnXlPYfza2WOUQXt3xCPoOjgVpBhMPHottJvcWazhkA10iyuhzzT8ArggkzIJU4CqXjMErvjOzkF&path=softball :: * Drake 5 - 6 Murray State
+A boxscore.aspx?id=7ltyipP022aUJKmSgYVs3wXi7up73ghniwD5ElWyd07J7BNseBaMQePf0fY%2f3yUPGt4eLWzyrWJKAt%2bBO%2bPs8nTpFqaVBYoOQ%2fRcoUavcW16%2fFlNH%2f0LEnXlPYfza2WOihsvSWKx0b4OYpNvNomH5U8uBg3S6vu8gzYIqK6%2b24pJRrdA3oAZEN8DY4Zl6zrt&path=softball :: * Drake 6 - 17 Murray State
+A boxscore.aspx?id=7ltyipP022aUJKmSgYVs3wXi7up73ghniwD5ElWyd07J7BNseBaMQePf0fY%2f3yUPGb4vogWoijgj1%2fv6k7sz3EZ4krxbApp06Ip2NODe1yiQbjVRW5DLlXvA%2fUaGb2hc9feoVeti6zcaZ%2bJthmsApWKac9%2b02wGgI%2bTFKxzwUF8%2fPIKgzxXUNnz%2fRye3I6UW&path=softball :: * Evansville 3 - 13 Valparaiso
+A boxscore.aspx?id=7ltyipP022aUJKmSgYVs3wXi7up73ghniwD5ElWyd07J7BNseBaMQePf0fY%2f3yUPGb4vogWoijgj1%2fv6k7sz3EZ4krxbApp06Ip2NODe1yiQbjVRW5DLlXvA%2fUaGb2hc9feoVeti6zcaZ%2bJthmsApYmJUMzYSkuO4PQim0b66cI9pwjMW94EcRfVwwoLTr2U&path=softball :: * Evansville 1 - 7 Valparaiso
+A boxscore.aspx?id=7ltyipP022aUJKmSgYVs3wXi7up73ghniwD5ElWyd07J7BNseBaMQePf0fY%2f3yUP0jEMQ3HqAOsPZqZl2VhCe9LzJ%2bV%2b%2bZgAmFV1fpKs38hbtXSSyo5M%2bZ01sPCmleRkscP%2fgxdN0PeLlfhTxzKp4DRHSTfkQYAOGzWLIqonv9E%3d&path=softball :: Belmont 3 - 1 Saint Louis
+A boxscore.aspx?id=7ltyipP022aUJKmSgYVs3wXi7up73ghniwD5ElWyd07J7BNseBaMQePf0fY%2f3yUPhQI09xXXC7v2TiYkACOGbBD9YSyX3FgjJZmHF%2fmcMKIV83B9YTocUnHapdZq84QwvHcv%2bAAy0lW75Hq52w1YdFnT7rX0ArExWtpmde7MRys%3d&path=softball :: Southern Illinois 10 - 1 SIUE
+A boxscore.aspx?id=7ltyipP022aUJKmSgYVs3wXi7up73ghniwD5ElWyd07J7BNseBaMQePf0fY%2f3yUPGt4eLWzyrWJKAt%2bBO%2bPs8nTpFqaVBYoOQ%2fRcoUavcW16%2fFlNH%2f0LEnXlPYfza2WOheApykHY9qJxsGyeIfvlXkLBpyhPlhcOp5C5iYzSNAs%3d&path=softball :: Drake 3 - 7 Iowa St.
+A boxscore.aspx?id=7ltyipP022aUJKmSgYVs3wXi7up73ghniwD5ElWyd07J7BNseBaMQePf0fY%2f3yUPvuzZ2tF2Mnl5upCk9vjuDTVuPDmsyGlZlp%2flWg1rWG0ryLmxjXupKzRqk5LQaRZdJGxCon1dm72fFAS3biCvlr3r5J5u9RgVvDeFqu%2b5mNYUSdipbspJlbZEjHwwo5ET&path=softball :: Evansville 0 - 8 Indiana
+A boxscore.aspx?id=7ltyipP022aUJKmSgYVs3wXi7up73ghniwD5ElWyd07J7BNseBaMQePf0fY%2f3yUPGb4vogWoijgj1%2fv6k7sz3EZ4krxbApp06Ip2NODe1yiQbjVRW5DLlXvA%2fUaGb2hc9feoVeti6zcaZ%2bJthmsApc0GS7dFaVQs%2fvEaS6X%2fUZcH4%2fab0GSZjQBlEiudOCCs&path=softball :: Valparaiso 3 - 6 Illinois
+A boxscore.aspx?id=7ltyipP022aUJKmSgYVs3wXi7up73ghniwD5ElWyd07J7BNseBaMQePf0fY%2f3yUP6315tDVMtvQ%2fyBVn7yt2aHet%2f7Kh69TuALdf8y7xjTxPBnKrI4MDUtTqOK06EDebncl7kvaLSJA9%2bsg4lqKMP3fCgR%2bFdMRzV6M9XQjTusYwRSmeLqCrxin0lMDcr8WJ&path=softball :: * UNI 10 - 9 Bradley
+A boxscore.aspx?id=7ltyipP022aUJKmSgYVs3wXi7up73ghniwD5ElWyd07J7BNseBaMQePf0fY%2f3yUP6315tDVMtvQ%2fyBVn7yt2aHet%2f7Kh69TuALdf8y7xjTxPBnKrI4MDUtTqOK06EDebncl7kvaLSJA9%2bsg4lqKMP9ybJcDXJD0XgHe1Gu8oeQ2lrS0ff6XBkrV3Ju7XNbbV&path=softball :: * UNI 9 - 0 Bradley
+A boxscore.aspx?id=7ltyipP022aUJKmSgYVs3wXi7up73ghniwD5ElWyd07J7BNseBaMQePf0fY%2f3yUPTrahNeUEpFYshujFxeQbb0bbJszbZaN4npMQs5%2bP1okoWvp1pQJ%2boJINmLaay98r7N9n1xzDSeRjz%2bV2XQJyRALH%2ftijLYHo8uB1Ewm2EGPORSGWsHVlTgdXVESxyjfpapBuotmtWeltmFFNlKdY4g%3d%3d&path=softball :: UIC 5 - 13 Notre Dame
+A boxscore.aspx?id=7ltyipP022aUJKmSgYVs3wXi7up73ghniwD5ElWyd07J7BNseBaMQePf0fY%2f3yUPRuklDhqvcOPrkfLEifh6JhQc8WEaA3CMnoXmT5EA02yoe7jSbRffJ6PXP%2fPz2bbBzo8pnKGsv4z%2bpIKtArTItfWx3IG2UACiB%2btAOEW3QWU%3d&path=softball :: * Illinois State 1 - 6 Murray State
+A boxscore.aspx?id=7ltyipP022aUJKmSgYVs3wXi7up73ghniwD5ElWyd07J7BNseBaMQePf0fY%2f3yUPStestg6lOaTBxM5cLjvvFjgqcNKL%2bW09lSrRoCAZ%2bvtWJpdze8%2f8wVFohjeQiHSAf28X8fX%2fqztoQNyF0meLLqWqVrb9L9mw%2bU3AP%2b6CUMD1JHv0XKOZno9SQLOUjXCY&path=softball :: * Indiana State 1 - 0 Drake
+A boxscore.aspx?id=7ltyipP022aUJKmSgYVs3wXi7up73ghniwD5ElWyd07J7BNseBaMQePf0fY%2f3yUPRuklDhqvcOPrkfLEifh6JhQc8WEaA3CMnoXmT5EA02yoe7jSbRffJ6PXP%2fPz2bbBorlCfRsSmgcCuEe1%2fWWqRPie9tSb4jQ6N1V0%2bRKzWgE%3d&path=softball :: * Illinois State 7 - 13 Murray State
+A boxscore.aspx?id=7ltyipP022aUJKmSgYVs3wXi7up73ghniwD5ElWyd07J7BNseBaMQePf0fY%2f3yUPho%2f03LBpPe9eEf95UCu0O50fnJuL%2butDAFBq6ae9NMm5G2L6bKzMPvCcdJ2rT94TkNL6OuPMwDE%2fvGXo91JXb9zxmPczwKML2O9HH%2f%2bLImPosz70DcFlt9MDUl1GB0BCsfAbxV0eNLwKuMQ6OlCkbQ%3d%3d&path=softball :: * Illinois State 5 - 6 Murray State
+A boxscore.aspx?id=7ltyipP022aUJKmSgYVs3wXi7up73ghniwD5ElWyd07J7BNseBaMQePf0fY%2f3yUPRuklDhqvcOPrkfLEifh6JhQc8WEaA3CMnoXmT5EA02yoe7jSbRffJ6PXP%2fPz2bbBM%2bk%2fKztDIUD5fiCcjvSHrrGC3oUPXS8xh3pqZrdXCaQ%3d&path=softball :: * Illinois State 5 - 6 Murray State
+A boxscore.aspx?id=7ltyipP022aUJKmSgYVs3wXi7up73ghniwD5ElWyd07J7BNseBaMQePf0fY%2f3yUPGt4eLWzyrWJKAt%2bBO%2bPs8nTpFqaVBYoOQ%2fRcoUavcW16%2fFlNH%2f0LEnXlPYfza2WO1kT%2bBl5o0ZYKiRoDeZxHO0ROIaonxGgmPZsUAgT6HUY%3d&path=softball :: * Indiana State 1 - 2 Drake
+A boxscore.aspx?id=7ltyipP022aUJKmSgYVs3wXi7up73ghniwD5ElWyd07J7BNseBaMQePf0fY%2f3yUPGt4eLWzyrWJKAt%2bBO%2bPs8nTpFqaVBYoOQ%2fRcoUavcW16%2fFlNH%2f0LEnXlPYfza2WOksSjrq6aE%2bpzSqiSHc1zvfQQ7y665LTF2lUCxNSb3VUqhx3VAt%2bLkLVCj3UEaavH&path=softball :: * Indiana State 1 - 0 Drake
+A boxscore.aspx?id=7ltyipP022aUJKmSgYVs3wXi7up73ghniwD5ElWyd07J7BNseBaMQePf0fY%2f3yUPStestg6lOaTBxM5cLjvvFjgqcNKL%2bW09lSrRoCAZ%2bvtWJpdze8%2f8wVFohjeQiHSAbNlgTl%2blUBQWpRCKT2C3%2fFVxHHiwXewgIJJ3yA6lrytXLozFnqOxiDORvLN%2bSIp%2f&path=softball :: * Indiana State 1 - 0 Drake
+A boxscore.aspx?id=7ltyipP022aUJKmSgYVs3wXi7up73ghniwD5ElWyd07J7BNseBaMQePf0fY%2f3yUP0jEMQ3HqAOsPZqZl2VhCe9LzJ%2bV%2b%2bZgAmFV1fpKs38hbtXSSyo5M%2bZ01sPCmleRku8m1xklpVmjnouI4ntWIoAEceVoGoEpTe41KpSCyCTo%3d&path=softball :: * UNI 1 - 9 Belmont
+A boxscore.aspx?id=7ltyipP022aUJKmSgYVs3wXi7up73ghniwD5ElWyd07J7BNseBaMQePf0fY%2f3yUPTrahNeUEpFYshujFxeQbb0bbJszbZaN4npMQs5%2bP1okoWvp1pQJ%2boJINmLaay98rjDLe3Smh8J%2bXCMFD4X8vrtNI9guEyGMcIhAJE3n6kucE6lao9eUGFReaaIPnFBCE&path=softball :: * Evansville 4 - 7 UIC
+A boxscore.aspx?id=7ltyipP022aUJKmSgYVs3wXi7up73ghniwD5ElWyd07J7BNseBaMQePf0fY%2f3yUP6315tDVMtvQ%2fyBVn7yt2aHet%2f7Kh69TuALdf8y7xjTxPBnKrI4MDUtTqOK06EDebcLUEriwOrYMf3DrdpVX3Jw2qNngTs74rPULm1e4yitqPYlm39yaaieRQrIvpi5ou&path=softball :: * Bradley 5 - 2 Valparaiso
+A boxscore.aspx?id=7ltyipP022aUJKmSgYVs3wXi7up73ghniwD5ElWyd07J7BNseBaMQePf0fY%2f3yUP6315tDVMtvQ%2fyBVn7yt2aHet%2f7Kh69TuALdf8y7xjTxPBnKrI4MDUtTqOK06EDebcLUEriwOrYMf3DrdpVX3J%2bQtUjexz9SyRE07zZwPVCV94fQwG3w7z%2fQu9q8uE5%2bG&path=softball :: * Bradley 4 - 6 Valparaiso
+A boxscore.aspx?id=7ltyipP022aUJKmSgYVs3wXi7up73ghniwD5ElWyd07J7BNseBaMQePf0fY%2f3yUPyS8eeuSY3tNsrCuY1dJBGyNFj%2fL2wtupH5CicFMFYTcO7GD2s6zuPPGM3fn6kO5sgZf%2bBGVrUPq73ACBHZTb2qP6fQIZ8ODfRdDtMfDSKH0%3d&path=softball :: * UNI 0 - 7 Belmont
+A boxscore.aspx?id=7ltyipP022aUJKmSgYVs3wXi7up73ghniwD5ElWyd07J7BNseBaMQePf0fY%2f3yUP0jEMQ3HqAOsPZqZl2VhCe9LzJ%2bV%2b%2bZgAmFV1fpKs38hbtXSSyo5M%2bZ01sPCmleRkOIqx4uDrHhOh92lcCVp4nRTEzSr7Gg2SHrCAU3CbcGM%3d&path=softball :: * UNI 6 - 5 Belmont
+A boxscore.aspx?id=7ltyipP022aUJKmSgYVs3wXi7up73ghniwD5ElWyd07J7BNseBaMQePf0fY%2f3yUPvuzZ2tF2Mnl5upCk9vjuDTVuPDmsyGlZlp%2flWg1rWG0ryLmxjXupKzRqk5LQaRZdWrYk2zgCIBh5mveCQ44aO4xS8WxAjGK3uriu6Eu6PP5hgNNcYhbtMKHFCKX9BHEs&path=softball :: * Evansville 6 - 8 UIC
+A boxscore.aspx?id=7ltyipP022aUJKmSgYVs3wXi7up73ghniwD5ElWyd07J7BNseBaMQePf0fY%2f3yUPvuzZ2tF2Mnl5upCk9vjuDTVuPDmsyGlZlp%2flWg1rWG0ryLmxjXupKzRqk5LQaRZd04yZAyF8tvURSg%2fRIY9VtJCIomwjxn9BrUaT%2fuyW58DhDSDul7x5VvOQaKnD2jmW&path=softball :: * Evansville 16 - 0 UIC
+A boxscore.aspx?id=7ltyipP022aUJKmSgYVs3wXi7up73ghniwD5ElWyd07J7BNseBaMQePf0fY%2f3yUP6315tDVMtvQ%2fyBVn7yt2aHet%2f7Kh69TuALdf8y7xjTxPBnKrI4MDUtTqOK06EDebcLUEriwOrYMf3DrdpVX3J661NykxnfupnXfIfgefaDJyMZ5aUIqBkfgPEGeRRxPC&path=softball :: * Bradley 6 - 7 Valparaiso
+A boxscore.aspx?id=7ltyipP022aUJKmSgYVs3wXi7up73ghniwD5ElWyd07J7BNseBaMQePf0fY%2f3yUPyS8eeuSY3tNsrCuY1dJBGyNFj%2fL2wtupH5CicFMFYTcO7GD2s6zuPPGM3fn6kO5sycfNYHD4FQ4vROuaJCqgFGN9P50GfbQJNKc6y%2bZyF00%3d&path=softball :: UNI 17 - 21 Iowa
+A boxscore.aspx?id=7ltyipP022aUJKmSgYVs3wXi7up73ghniwD5ElWyd07J7BNseBaMQePf0fY%2f3yUPTrahNeUEpFYshujFxeQbb0bbJszbZaN4npMQs5%2bP1okoWvp1pQJ%2boJINmLaay98rayXa68eeaRc5wK4%2f6sntnvJNVS5fowc%2bAOwjIeMG2CmdfcUgqUzJ3a08HVQ1Hhsn&path=softball :: UIC 3 - 6 Eastern Illinois
+A boxscore.aspx?id=7ltyipP022aUJKmSgYVs3wXi7up73ghniwD5ElWyd07J7BNseBaMQePf0fY%2f3yUPGb4vogWoijgj1%2fv6k7sz3EZ4krxbApp06Ip2NODe1yiQbjVRW5DLlXvA%2fUaGb2hc9feoVeti6zcaZ%2bJthmsApZhPvtzprJWTUyQDu2KajaHCBPsrs%2f2gZth04eNzLNyy9fWTdk%2b1NZ%2f9VK4bH2uDXw%3d%3d&path=softball :: Valparaiso 1 - 14 Indiana
+SCRIPT type=text/javascript id=None len=2170 :: 
+  window.__gpp_addFrame=function(e){if(!window.frames[e]){if(document.body){var t=document.createElement('iframe');t.style.cssText='display:none',t.name=e,document.body.appendChild(t)}else window.setTimeout(window.__gppaddFrame,10,e)}},window.__gpp_stub=function(){var e=arguments;if(__gpp.queue=__gpp.queue||[],!e.length)return __gpp.queue;var t=e[0],a=e.length>1?e[1]:null,n=e.length>2?e[2]:null;
+SCRIPT type=None id=None len=9525 :: 
+
+    var component = {"type":"members","id":"711f16b0-913e-4416-9534-137584a0b790","data":[{"id":21,"title":"Belmont","short_display":"Belmont","schedule_display":"Belmont","abbreviation":"BEL","shortname":"belmont","mascot":"Bruins","facebook_page":"https://www.facebook.com/BelmontBruins","twitter_username":"GoBelmontBruins","instagram_username":"GoBelmontBruins","snapchat_username":"GoBelmont
+SCRIPT type=None id=None len=9530 :: 
+
+    var component = {"type":"members","id":"32daf3a4-23d0-41af-a224-f87c9c1cbdc3","data":[{"id":21,"title":"Belmont","short_display":"Belmont","schedule_display":"Belmont","abbreviation":"BEL","shortname":"belmont","mascot":"Bruins","facebook_page":"https://www.facebook.com/BelmontBruins","twitter_username":"GoBelmontBruins","instagram_username":"GoBelmontBruins","snapchat_username":"GoBelmont
+SCRIPT type=None id=None len=63831 :: 
+
+    var component = {"type":"main-navigation","id":"4c7c4b6c-2763-41ea-92c0-d5d8439c2170","data":[{"title":"Sports","rank":1,"url":"","open_in_new_window":false,"class_name":null,"include_schedule_standings_stats_news":true,"items":[{"id":404,"title":"Men's Sports","rank":2,"column":1,"url":"","separator":true,"has_stats_link":false,"stats_link":null,"sport":{"id":0,"title":null,"abbreviation"
+SCRIPT type=None id=None len=6840 :: 
+
+    var component = {"type":"sport-navigation","id":"6613c973-9f9e-465b-ba5d-bd13f4468b97","data":[{"id":0,"title":"Softball","rank":0,"column":0,"url":"/index.aspx?path=softball","separator":false,"has_stats_link":false,"stats_link":null,"sport":null,"open_in_new_window":false,"class_name":"sport-home","social_media_links":null,"schedule_standings_stats_news":null,"items":null},{"id":16,"titl
+SCRIPT type=None id=None len=4149 :: 
+
+    var component = {"type":"ads","id":"99940b6e-0e2b-451d-a6bb-c8167c005fb7","data":{"location":{"name":"sponsors-9e581e","html":null,"accessibility_icons":true,"sidearm_dfp":false,"common_page":false,"type":{"id":2,"title":"Multiple Ads","value":"multi","images":true,"html":false,"dfp":false,"multiple":true,"icons":false},"effect":{"id":2,"title":"Slide","value":"slide","slide":true,"fade":f
