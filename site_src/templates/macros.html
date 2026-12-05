@@ -49,7 +49,7 @@
     {% if c.hometown %}<p class="debut__home">From {{ c.hometown }}</p>{% endif %}
   </div>
   {% else %}
-  <p class="pcard__season">{{ c.stats_season }} season{% if c.stats_season != season %} (final){% endif %}{% if c.role == 'two-way' %} · two-way{% endif %}</p>
+  <p class="pcard__season">{{ c.stats_season }} season{% if c.stats_final %} (final){% endif %}{% if c.role == 'two-way' %} · two-way{% endif %}</p>
   <dl class="statline">
     {% for s in c.headline %}<div><dt>{{ s.label }}</dt><dd{% if s.raw is not none %} data-count="{{ s.raw }}" data-kind="{{ s.kind }}"{% endif %}>{{ s.value }}</dd></div>{% endfor %}
   </dl>

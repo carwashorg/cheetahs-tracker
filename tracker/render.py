@@ -349,7 +349,7 @@ def render(season: int, settings: dict, log: list[str]) -> None:
         nxt, last = next_and_last(games, as_of)
         card = {
             **p, "school_info": school, "colors": school.get("colors", ["#333", "#999"]),
-            "role": role, "stats_season": shown_season if role else None, "rec": rec,
+            "role": role, "stats_season": shown_season if role else None, "stats_final": shown_season != season, "rec": rec,
             "headline": headline(rec, role) if role else [], "qualified": qualified,
             "freshman": not role and not (school.get("junior_college") and not school.get("stats_url")
                                           and not str(p.get("class_year", "")).lower().startswith("fr")),
