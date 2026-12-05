@@ -1,0 +1,21 @@
+URL https://www.ncaa.com/rankings/softball/d1/ncaa-womens-softball-rpi
+FINAL https://www.ncaa.com/rankings/softball/d1/ncaa-womens-softball-rpi len=253861
+OPTION /rankings/softball/d1/espncom/usa-softball :: ESPN.com/USA Softball
+OPTION https://d1softball.com/category/top-25/ :: D1softball.com
+OPTION https://www.on3.com/softball/team-rankings/ :: Softball America
+OPTION https://nfca.org/component/com_nfca/Itemid,230/list,1/pdiv,div1/top25,1/year,2026 :: NFCA/GoRout Coaches
+OPTION /rankings/softball/d1/ncaa-womens-softball-rpi :: NCAA Women's Softball RPI
+TITLE DI Softball Rankings - NCAA Women's Softball RPI | NCAA.com
+TABLE 0 id=None class=['sticky'] caption=None
+  HDR Rank | School | Record | Conf | Road | Neutral | Home | Non-Div I | Prev
+  ROW 1 | Texas | 53-12 | SEC | 14-3 | 15-2 | 24-7 | 0-0 | 4
+  ROW 2 | Nebraska | 52-8 | Big Ten | 17-1 | 15-6 | 20-1 | 0-0 | 3
+  ROW 3 | Alabama | 56-9 | SEC | 14-4 | 9-3 | 33-2 | 0-0 | 2
+A /liveschedule :: Live Video
+A /stats/softball/d1 :: Stats
+A https://www.ncaa.com/rankings/softball/d1/usa-today/nfca-coaches?utm_campaign=links-bundle-asset :: USA TODAY Top 25
+A https://www.ncaa.com/rankings/softball/d1/ncaa-womens-softball-rpi?utm_campaign=links-bundle-asset :: RPI
+A https://www.ncaa.com/news/softball/article/2020-05-04/womens-college-world-series-2021-schedule?utm_campaign=links-bundle-asset :: 2021 WCWS schedule
+A /rss :: RSS
+SCRIPT type=application/json id=None len=7049 :: {"path":{"baseUrl":"\/","pathPrefix":"","currentPath":"node\/590172","currentPathIsAdmin":false,"isFront":false,"currentLanguage":"en","currentQuery":{"_wrapper_format":"html"}},"pluralDelimiter":"\u0003","suppressDeprecationErrors":true,"ajaxPageState":{"libraries":"eJxtkWtyAyEIgC-UjUdyUIlLo-IIptnbl6SdTJzmh4rw8Q4onZrLhQOULYqcwqL5klMEgVCgRfCQqpme9yY7D41TV6BBOZSiuJfkA7OKDuifwQQKibMfs34G7Ae-YIbiA7SG
+SCRIPT type=None id=None len=3018 :: !function(a){var e="https://s.go-mpulse.net/boomerang/",t="addEventListener";if("False"=="True")a.BOOMR_config=a.BOOMR_config||{},a.BOOMR_config.PageParams=a.BOOMR_config.PageParams||{},a.BOOMR_config.PageParams.pci=!0,e="https://s2.go-mpulse.net/boomerang/";if(window.BOOMR_API_key="LHVF5-23BLM-GMX9K-U7LL4-PWYYG",function(){function n(e){a.BOOMR_onload=e&&e.timeStamp||(new Date).getTime()}if(!a.BO
