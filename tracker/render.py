@@ -489,6 +489,11 @@ def render(season: int, settings: dict, log: list[str]) -> None:
         shutil.copy(f, SITE / "static" / f.name)
 
     env = Environment(loader=FileSystemLoader(SRC / "templates"), autoescape=select_autoescape(["html"]))
+    # Cache-busting: browsers keep site.css/site.js for a while, so a new build that
+    # changes them must use a new URL or visitors see the new page with the old styles.
+    import hashlib
+    env.globals["asset_v"] = hashlib.sha1(b"".join(
+        (SRC / "static" / f).read_bytes() for f in ("site.css", "site.js"))).hexdigest()[:10]
     env.filters["avg"] = fmt_avg
     env.filters["era"] = fmt_era
     env.filters["int"] = fmt_int

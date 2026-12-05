@@ -10,7 +10,7 @@
 <link rel="apple-touch-icon" href="{{ root }}static/cheetahs-logo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="{{ root }}static/site.css">
+<link rel="stylesheet" href="{{ root }}static/site.css?v={{ asset_v }}">
 </head>
 <body class="page-{{ page }}">
 <a class="skip" href="#main">Skip to content</a>
@@ -44,6 +44,6 @@
   <button class="tt-secret" type="button" aria-label="A bit of Cheetahs history" data-tt-secret><img src="{{ root }}static/tiny-tyson.png" alt="" width="18" height="28"></button>
 </footer>
 <template id="tt-template"><span class="tt" role="img" aria-label="Tiny Tyson approves"><img src="{{ root }}static/tiny-tyson.png" alt="Tiny Tyson" width="54" height="85"><span class="tt__bubble"></span></span></template>
-<script src="{{ root }}static/site.js" defer></script>
+<script src="{{ root }}static/site.js?v={{ asset_v }}" defer></script>
 </body>
 </html>

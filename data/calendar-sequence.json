@@ -1,0 +1,830 @@
+{
+  "mclennan-2027-02-04-battle-on-the-bosque-1": {
+    "hash": "d50f82f0dc684bcd3489120b5aba977fbecbf902",
+    "seq": 0
+  },
+  "mclennan-2027-02-05-battle-on-the-bosque-1": {
+    "hash": "6571946f0040186efea962ed944104c965c983cb",
+    "seq": 0
+  },
+  "mclennan-2027-02-06-battle-on-the-bosque-1": {
+    "hash": "8a877e01abf7eb342a140b65495d7037b53d73b3",
+    "seq": 0
+  },
+  "akron-2027-02-11-liu-1": {
+    "hash": "5c05ca5b71330b46cd8ebf6ba7013610984cd3ce",
+    "seq": 0
+  },
+  "georgia-tech-2027-02-11-ole-miss-1": {
+    "hash": "74798dd99e48f360e0ef4915b9e4c1011357252c",
+    "seq": 0
+  },
+  "akron-2027-02-11-indiana-1": {
+    "hash": "5d58437c94683b9b6c687d2eb10ab6eda51526a8",
+    "seq": 0
+  },
+  "south-carolina-2027-02-11-ball-state-1": {
+    "hash": "0f8ce565565f9dea08f3d56f400ef780cb1cd01f",
+    "seq": 0
+  },
+  "mclennan-2027-02-11-mclennan-classic-1": {
+    "hash": "409c3f5cae67d77f2f0345ece71749521b3146c0",
+    "seq": 0
+  },
+  "akron-2027-02-12-virginia-tech-1": {
+    "hash": "efd47286013a1aeebe4bba91a53cc8caf40f26f7",
+    "seq": 0
+  },
+  "georgia-tech-2027-02-12-louisiana-monroe-1": {
+    "hash": "966c472ed74e1a4ae7056ccee76c57f54acc0020",
+    "seq": 0
+  },
+  "akron-2027-02-12-liberty-1": {
+    "hash": "84219e3b2494ae9d6c2db93341bbe854bb15b610",
+    "seq": 0
+  },
+  "mclennan-2027-02-12-northeast-alabama-community-college-1": {
+    "hash": "f69ca77faaf8154758ea4997cf4cb851de77c836",
+    "seq": 0
+  },
+  "georgia-tech-2027-02-12-buffalo-1": {
+    "hash": "3dc9b6dc3495a91d4c494bc4b36336c321f4bf1c",
+    "seq": 0
+  },
+  "mclennan-2027-02-12-crowder-college-1": {
+    "hash": "18c2c187d9a841bbdd2b87f20f90c383b8582f62",
+    "seq": 0
+  },
+  "south-carolina-2027-02-12-lehigh-1": {
+    "hash": "cf4d47db22e1584818579c7dd08f30f88a789d7d",
+    "seq": 0
+  },
+  "mclennan-2027-02-12-mclennan-classic-1": {
+    "hash": "8f7dcb377e5f2dae68aab18551260c5425a75b3d",
+    "seq": 0
+  },
+  "mclennan-2027-02-13-northeast-alabama-community-college-1": {
+    "hash": "0d3ce3de256506eaec0f8adcb192f9e5066ad53d",
+    "seq": 0
+  },
+  "akron-2027-02-13-nebraska-1": {
+    "hash": "2ae5e80cb02f80ee8be5506ad8422132c3519ddc",
+    "seq": 0
+  },
+  "georgia-tech-2027-02-13-ole-miss-1": {
+    "hash": "feac0053d41da922f05a4bc321cca3732b769060",
+    "seq": 0
+  },
+  "georgia-tech-2027-02-13-george-washington-1": {
+    "hash": "04328cb3d1363998d823881a88a908cf57f45b2a",
+    "seq": 0
+  },
+  "mclennan-2027-02-13-alvin-college-1": {
+    "hash": "934ab44d07aa0d8b2bbf282aaf17e179f0df6f5e",
+    "seq": 0
+  },
+  "south-carolina-2027-02-13-mount-st-mary-s-1": {
+    "hash": "94bedb6e6c4724e514fad9d138c371e7310f1c00",
+    "seq": 0
+  },
+  "mclennan-2027-02-13-mclennan-classic-1": {
+    "hash": "4d67f78f36f500d0fee38e420be8ddb9c6393839",
+    "seq": 0
+  },
+  "georgia-tech-2027-02-14-louisiana-monroe-1": {
+    "hash": "ffb19be14e4ec957f6078e183fd7162cc0450935",
+    "seq": 0
+  },
+  "south-carolina-2027-02-14-uab-1": {
+    "hash": "e30df67953068ee0f260d99042489952c10e31e8",
+    "seq": 0
+  },
+  "south-carolina-2027-02-16-winthrop-1": {
+    "hash": "b1736dc37a73a4604ccf1f1516bd4bc569f469b8",
+    "seq": 0
+  },
+  "akron-2027-02-17-uab-1": {
+    "hash": "81b93d9b77239b757b0f3a0d61a502970e02f603",
+    "seq": 0
+  },
+  "south-carolina-2027-02-18-east-carolina-1": {
+    "hash": "0404aba48115c66930f6a46ce6d3040b444a341a",
+    "seq": 0
+  },
+  "south-carolina-2027-02-18-florida-state-1": {
+    "hash": "2dc9a4497cf5eff11b7a08577cf1ae3667e1f6a7",
+    "seq": 0
+  },
+  "mclennan-2027-02-18-eastern-arizona-college-1": {
+    "hash": "9f753c34b01b3a8034b968ff0f51c8de3a52a303",
+    "seq": 0
+  },
+  "mclennan-2027-02-18-highlander-games-1": {
+    "hash": "6d158ce1ee920a5987d8a0860533128beb94b393",
+    "seq": 0
+  },
+  "mclennan-2027-02-18-eastern-arizona-college-2": {
+    "hash": "2b0c26cfa387a463ee9fe5d897f2721311d38e0f",
+    "seq": 0
+  },
+  "south-carolina-2027-02-19-washington-1": {
+    "hash": "ba45a2b7c521e08137fb2cc2664bbfb3c77656f4",
+    "seq": 0
+  },
+  "georgia-tech-2027-02-19-michigan-1": {
+    "hash": "b0a5ec0773ddfca85d16f0a88adb92a0de9f57c3",
+    "seq": 0
+  },
+  "akron-2027-02-19-alcorn-state-1": {
+    "hash": "bb7abf4b4e4012bf1355046d3504650dd8b7c2e0",
+    "seq": 0
+  },
+  "georgia-tech-2027-02-19-princeton-1": {
+    "hash": "fc57410d73e74d8a455edabbbaaf8d059b3713b2",
+    "seq": 0
+  },
+  "akron-2027-02-19-virginia-1": {
+    "hash": "c0a7ea7dc0a9d3e315e91d66cce6b73c8f53e1d7",
+    "seq": 0
+  },
+  "mclennan-2027-02-19-highlander-games-1": {
+    "hash": "5dde8588321eaf6e0b7f4cbed391d2a0b1ffa26c",
+    "seq": 0
+  },
+  "south-carolina-2027-02-20-oklahoma-state-1": {
+    "hash": "46f5f8d00d8527c629e87b293422ed6cc928ee3e",
+    "seq": 0
+  },
+  "georgia-tech-2027-02-20-michigan-1": {
+    "hash": "f6910eae6c0e918cac8eea554d29614b76763f79",
+    "seq": 0
+  },
+  "akron-2027-02-20-virginia-1": {
+    "hash": "2844e94c0d9fbbce2b7756b154ee92bd4b76e10f",
+    "seq": 0
+  },
+  "georgia-tech-2027-02-20-lehigh-1": {
+    "hash": "70e565e5a32b2f7d5e076fe3990920be0644535d",
+    "seq": 0
+  },
+  "akron-2027-02-20-sacramento-state-1": {
+    "hash": "88a340c13badcbf7a3df72d2c07c65dcff05c532",
+    "seq": 0
+  },
+  "mclennan-2027-02-20-highlander-games-1": {
+    "hash": "3881017435f56bd0bbbff17977dc44126e67c9f9",
+    "seq": 0
+  },
+  "south-carolina-2027-02-21-ucf-1": {
+    "hash": "16726b1a16f629d6171ce5262b6b15b89e638a0c",
+    "seq": 0
+  },
+  "georgia-tech-2027-02-21-princeton-1": {
+    "hash": "48beaa9d0134857f17501696d15dbd0e8187b866",
+    "seq": 0
+  },
+  "akron-2027-02-21-sacramento-state-1": {
+    "hash": "ca68eb55742f42cd9d6fd1e3682e349060c2a4ed",
+    "seq": 0
+  },
+  "georgia-tech-2027-02-21-columbia-1": {
+    "hash": "db79bcf487db1afa6fc92e384202f0f5e1892a64",
+    "seq": 0
+  },
+  "south-carolina-2027-02-24-georgia-southern-1": {
+    "hash": "8788f26141fc7e4596b1d18e25f5282a155d85ab",
+    "seq": 0
+  },
+  "akron-2027-02-25-mary-nutter-collegiate-classic-1": {
+    "hash": "49504242e2b67dc6b7c1374fe09e000c0a6c3d40",
+    "seq": 0
+  },
+  "mclennan-2027-02-25-lander-jamboree-1": {
+    "hash": "26b6b1ccfa81fb00f53c599775b5ee5285ae83eb",
+    "seq": 0
+  },
+  "south-carolina-2027-02-26-virginia-tech-1": {
+    "hash": "36f29e17310710631e4ab0c9c15f6e776a9daee0",
+    "seq": 0
+  },
+  "mclennan-2027-02-26-lander-jamboree-1": {
+    "hash": "883da8aa5b916f3c291876cc070f0549be065d1e",
+    "seq": 0
+  },
+  "south-carolina-2027-02-27-campbell-1": {
+    "hash": "f1c0e069abe3a69ecf71ac2aa982e3b07bcdb034",
+    "seq": 0
+  },
+  "south-carolina-2027-02-27-virginia-tech-1": {
+    "hash": "7f20c879d26d11947b9c56ca071dba75eeb055a3",
+    "seq": 0
+  },
+  "mclennan-2027-02-27-lander-jamboree-1": {
+    "hash": "bb69e73014fb4b5affe00079b6246f366f8a76cf",
+    "seq": 0
+  },
+  "south-carolina-2027-02-28-wofford-1": {
+    "hash": "0cb72b0016bc4c4d9eed78b7432e31bb44102a3a",
+    "seq": 0
+  },
+  "south-carolina-2027-03-02-coastal-carolina-1": {
+    "hash": "5a3547b472fc41ddc0776ba93790d34dc3eafd56",
+    "seq": 0
+  },
+  "akron-2027-03-03-oakland-1": {
+    "hash": "9a3bfbc7b203aaee0db48eca5acf6744d4cd08be",
+    "seq": 0
+  },
+  "akron-2027-03-03-oakland-2": {
+    "hash": "9a3bfbc7b203aaee0db48eca5acf6744d4cd08be",
+    "seq": 0
+  },
+  "georgia-tech-2027-03-04-georgia-state-1": {
+    "hash": "e0628a5d99cf8decf0762cfcf49f42009f17cc7b",
+    "seq": 0
+  },
+  "south-carolina-2027-03-04-southeastern-la-1": {
+    "hash": "ca5ace15cc1d6a09d0a6f2fce4554c0f6c388f21",
+    "seq": 0
+  },
+  "georgia-tech-2027-03-05-florida-atlantic-1": {
+    "hash": "3f933b6848d429b877802f822fbd757128ee71db",
+    "seq": 0
+  },
+  "akron-2027-03-05-alabama-state-1": {
+    "hash": "c8fb5a54d6d8c2e83a9d96b51139f96e53c6fe0a",
+    "seq": 0
+  },
+  "georgia-tech-2027-03-05-iowa-1": {
+    "hash": "3470e5684df37a172254c682a170deb2cf8e6806",
+    "seq": 0
+  },
+  "akron-2027-03-05-troy-1": {
+    "hash": "7d7eea94f91d9485af8ebfd60a97ebb0a8bc0602",
+    "seq": 0
+  },
+  "south-carolina-2027-03-05-james-madison-1": {
+    "hash": "6403cb839a7097ab86b0840489db3902cf42f8a2",
+    "seq": 0
+  },
+  "georgia-tech-2027-03-06-iowa-1": {
+    "hash": "823b9862933dd49879b28a6d55fc591abd800603",
+    "seq": 0
+  },
+  "mclennan-2027-03-06-san-jacinto-college-south-1": {
+    "hash": "4c50d511506602dad705ee09ea256c04b50192bd",
+    "seq": 0
+  },
+  "akron-2027-03-06-troy-1": {
+    "hash": "b98ef83ecdd65aa853231cfb53e6d4dff06ae4bd",
+    "seq": 0
+  },
+  "georgia-tech-2027-03-06-jacksonville-st-1": {
+    "hash": "cba2fbf00a6d63e01c25f9629d38956889ef725d",
+    "seq": 0
+  },
+  "mclennan-2027-03-06-san-jacinto-college-south-2": {
+    "hash": "63137bb7820550690587b3b09462ee600e454f06",
+    "seq": 0
+  },
+  "akron-2027-03-06-alabama-state-1": {
+    "hash": "198a9c2167b895fe269d70edbfcc470c2a727830",
+    "seq": 0
+  },
+  "south-carolina-2027-03-06-james-madison-1": {
+    "hash": "2db113b7d3e3c4b6e94781fbb0242d1280f80c27",
+    "seq": 0
+  },
+  "south-carolina-2027-03-06-stetson-1": {
+    "hash": "8863161da70086f1e6f4de2b58e4606caf4efd30",
+    "seq": 0
+  },
+  "akron-2027-03-07-northwestern-state-1": {
+    "hash": "786cb89b63588eec2fd2a23d945261624dd49bdc",
+    "seq": 0
+  },
+  "georgia-tech-2027-03-07-florida-atlantic-1": {
+    "hash": "ae801211157b7631730d6032433900bbf29492a1",
+    "seq": 0
+  },
+  "south-carolina-2027-03-07-stetson-1": {
+    "hash": "1963ae2483ed7f00adb7ccd3fe4c0e99931f5be8",
+    "seq": 0
+  },
+  "georgia-tech-2027-03-09-kennesaw-st-1": {
+    "hash": "5b4c39d8b61054bc96460931dbd5f74e6057e61c",
+    "seq": 0
+  },
+  "mclennan-2027-03-10-hill-college-1": {
+    "hash": "43001bf06a4921ca9dbf6d288de69cb7b43ccb0a",
+    "seq": 0
+  },
+  "mclennan-2027-03-10-hill-college-2": {
+    "hash": "5a0c76340539bab0142e8da49caf49572543e015",
+    "seq": 0
+  },
+  "south-carolina-2027-03-10-college-of-charleston-1": {
+    "hash": "4d4dcd401140d973ea21969dbb139f80874a7ca2",
+    "seq": 0
+  },
+  "south-carolina-2027-03-12-arkansas-1": {
+    "hash": "5fc17db3350ee26049074b0c445462f30d692e3f",
+    "seq": 0
+  },
+  "georgia-tech-2027-03-12-stanford-1": {
+    "hash": "3a610accf819f5aaef1c59a4f9a90d9c8d2cb25e",
+    "seq": 0
+  },
+  "akron-2027-03-12-missouri-1": {
+    "hash": "806a5a52f5cdc06cf0f9a1c0fc914ec8e759ba66",
+    "seq": 0
+  },
+  "mclennan-2027-03-13-hill-college-1": {
+    "hash": "f72b54f61f07fa2fe59f564c0cfae9bce7a2da63",
+    "seq": 0
+  },
+  "mclennan-2027-03-13-hill-college-2": {
+    "hash": "6c8bec3925f073a515d513a5588961af5d374775",
+    "seq": 0
+  },
+  "south-carolina-2027-03-13-arkansas-1": {
+    "hash": "666b1687ea672c609d9811e86c9a453a91654130",
+    "seq": 0
+  },
+  "georgia-tech-2027-03-13-stanford-1": {
+    "hash": "0d07be679a8b05455083c218de81fffc070f6f82",
+    "seq": 0
+  },
+  "akron-2027-03-13-missouri-1": {
+    "hash": "a5a2345a78e61aaf3265bc55598463eddfa907ea",
+    "seq": 0
+  },
+  "south-carolina-2027-03-14-arkansas-1": {
+    "hash": "abb006f3bb442d9807d80b8aaa3a49f229267d6f",
+    "seq": 0
+  },
+  "georgia-tech-2027-03-14-stanford-1": {
+    "hash": "d8ca3ddf56ac95b633894ce2ef5019a39bef0405",
+    "seq": 0
+  },
+  "akron-2027-03-14-missouri-1": {
+    "hash": "15df89f1650387a097b7d0b9d5b2881e06ce53c5",
+    "seq": 0
+  },
+  "mclennan-2027-03-15-san-jacinto-college-south-1": {
+    "hash": "e5652ba974dc7503d668b74b8a27417535b354fd",
+    "seq": 0
+  },
+  "mclennan-2027-03-15-san-jacinto-college-south-2": {
+    "hash": "b2a6976f73be2864e45645ae9c56535238fe0c66",
+    "seq": 0
+  },
+  "south-carolina-2027-03-17-troy-1": {
+    "hash": "b33a7b362e27381fef0c1f39a406833ca83b2869",
+    "seq": 0
+  },
+  "akron-2027-03-17-memphis-1": {
+    "hash": "59be17f936dd2eed24fc516f6e86505aea2c1830",
+    "seq": 0
+  },
+  "akron-2027-03-19-georgia-1": {
+    "hash": "95bda6f716a87c2146542e3de848bfce713bcdc1",
+    "seq": 0
+  },
+  "south-carolina-2027-03-19-north-florida-1": {
+    "hash": "c8e947c2256a3f39496342ba3c2d12bdd687389c",
+    "seq": 0
+  },
+  "georgia-tech-2027-03-19-nc-state-1": {
+    "hash": "18bd8f168a6ecf9b8b13d53557654af109f00cbe",
+    "seq": 0
+  },
+  "akron-2027-03-20-georgia-1": {
+    "hash": "899e06ca487392f220b77aa2a10dc4f86480966e",
+    "seq": 0
+  },
+  "south-carolina-2027-03-20-north-florida-1": {
+    "hash": "a61abae922b74f2ad5f8e31759c710606c916ea4",
+    "seq": 0
+  },
+  "georgia-tech-2027-03-20-nc-state-1": {
+    "hash": "2bdbbd4f04807060adfd41ebd6f8d2a77aa03664",
+    "seq": 0
+  },
+  "akron-2027-03-21-georgia-1": {
+    "hash": "e5f024f7a8df6b9fe2fffddc2e676b3b54e3d5da",
+    "seq": 0
+  },
+  "south-carolina-2027-03-21-north-florida-1": {
+    "hash": "17bbe38fcf5a7dc46ae97d54a76be3193bae47ea",
+    "seq": 0
+  },
+  "georgia-tech-2027-03-21-nc-state-1": {
+    "hash": "23af8435644c2dd4cffe4489a04805948b69cf23",
+    "seq": 0
+  },
+  "south-carolina-2027-03-23-clemson-1": {
+    "hash": "9f9fb073a66e62b950faf07daf5077a186e575d7",
+    "seq": 0
+  },
+  "akron-2027-03-23-southern-miss-1": {
+    "hash": "4cfdf3e9733f0dbabbf6ca271ef8ac609a81d531",
+    "seq": 0
+  },
+  "mclennan-2027-03-24-weatherford-college-1": {
+    "hash": "4fe0b4b0248d9441b2c46906ad5d4a625acdc60d",
+    "seq": 0
+  },
+  "mclennan-2027-03-24-weatherford-college-2": {
+    "hash": "969a8e3c71e78714aea87195f80c55b6ac9e1148",
+    "seq": 0
+  },
+  "georgia-tech-2027-03-25-north-carolina-1": {
+    "hash": "86188e6ca283d8d8077c291ccf65bacd025b3cc4",
+    "seq": 0
+  },
+  "akron-2027-03-25-southern-illinois-1": {
+    "hash": "0f91a2c54c16bfd1dfe08e08509fc6ffb1da4bc8",
+    "seq": 0
+  },
+  "south-carolina-2027-03-25-georgia-1": {
+    "hash": "a5708310515b9c7746533d59f0e61c4873e36bba",
+    "seq": 0
+  },
+  "mclennan-2027-03-26-weatherford-college-1": {
+    "hash": "037421c40871862903c414afc1b6525d2a1a2dce",
+    "seq": 0
+  },
+  "mclennan-2027-03-26-weatherford-college-2": {
+    "hash": "eb4ea654c636008d73e2b5c92ae1ec277c7b8423",
+    "seq": 0
+  },
+  "georgia-tech-2027-03-26-north-carolina-1": {
+    "hash": "51fa6ad1fec9e39ecb16c50ac6826758d0ad8132",
+    "seq": 0
+  },
+  "akron-2027-03-26-southern-illinois-1": {
+    "hash": "10c49dec7558a304859642fbcf2461220aa3b40d",
+    "seq": 0
+  },
+  "south-carolina-2027-03-26-georgia-1": {
+    "hash": "ffd71a0a7981b00cffa9acab95ade95cd64d11fa",
+    "seq": 0
+  },
+  "akron-2027-03-27-southern-illinois-1": {
+    "hash": "2959753e4bf4998fab63d89ff66fc6392b52dea7",
+    "seq": 0
+  },
+  "georgia-tech-2027-03-27-north-carolina-1": {
+    "hash": "116352864bbabd759e392902392e8abb2024b77a",
+    "seq": 0
+  },
+  "south-carolina-2027-03-27-georgia-1": {
+    "hash": "65a7cde48a3967039333bb9f9b9ac3913d7e3b61",
+    "seq": 0
+  },
+  "georgia-tech-2027-03-30-georgia-1": {
+    "hash": "af9d49714bfad2c873965a43473d974bd0f87ff1",
+    "seq": 0
+  },
+  "mclennan-2027-03-31-vernon-college-1": {
+    "hash": "042866657d8c31044fdeed324c158460b83d4299",
+    "seq": 0
+  },
+  "mclennan-2027-03-31-vernon-college-2": {
+    "hash": "f283d820b61d966a637f1f4f4be4c8fc9f56838f",
+    "seq": 0
+  },
+  "akron-2027-03-31-kennesaw-state-1": {
+    "hash": "be822dde4865a6947f7a49272b735ecbf8e3e37e",
+    "seq": 0
+  },
+  "south-carolina-2027-03-31-furman-1": {
+    "hash": "2f4b11ffe20054ffbe5d12d409cf7079a523825b",
+    "seq": 0
+  },
+  "georgia-tech-2027-04-02-clemson-1": {
+    "hash": "f26e21af6d242680ea649acb41ec2acc9d57fac0",
+    "seq": 0
+  },
+  "south-carolina-2027-04-02-mississippi-state-1": {
+    "hash": "c026513d680889231ff4d0021f459fde3d66ab41",
+    "seq": 0
+  },
+  "akron-2027-04-02-south-carolina-1": {
+    "hash": "4bb0f0de0e2f747516e341e3e83101c35771790e",
+    "seq": 0
+  },
+  "mclennan-2027-04-03-vernon-college-1": {
+    "hash": "a27afdd6fe5e95ee1f252a945fce9ac2ac35ee35",
+    "seq": 0
+  },
+  "mclennan-2027-04-03-vernon-college-2": {
+    "hash": "cee6eb2e597d75e5f2ddf45ed52721b994d9ed4e",
+    "seq": 0
+  },
+  "georgia-tech-2027-04-03-clemson-1": {
+    "hash": "ba313aae0397ec167e6b6632f4cffa90619b6932",
+    "seq": 0
+  },
+  "south-carolina-2027-04-03-mississippi-state-1": {
+    "hash": "95136953e7fd6e42a78bdca792bbb5018e8a7858",
+    "seq": 0
+  },
+  "akron-2027-04-03-south-carolina-1": {
+    "hash": "e93fc07a94455cbace976a817ee5e898aab7f684",
+    "seq": 0
+  },
+  "georgia-tech-2027-04-04-clemson-1": {
+    "hash": "eb6bd37ea099a1b95e6facac12a1bca793a32dcc",
+    "seq": 0
+  },
+  "south-carolina-2027-04-04-mississippi-state-1": {
+    "hash": "ed4661445b26435ab43e8eef472345ab7ee98278",
+    "seq": 0
+  },
+  "akron-2027-04-04-south-carolina-1": {
+    "hash": "408bdf1e4708677e91a1ba35dd1a23aa68adb7fd",
+    "seq": 0
+  },
+  "georgia-tech-2027-04-06-georgia-southern-1": {
+    "hash": "dcad8a1b7e2f59333eda348e296ebcc6bfec7e9b",
+    "seq": 0
+  },
+  "mclennan-2027-04-07-north-central-texas-college-1": {
+    "hash": "a7eb8857ed5c556dd1685023c42aaede3216087d",
+    "seq": 0
+  },
+  "mclennan-2027-04-07-north-central-texas-college-2": {
+    "hash": "f9dac9d7882ab6a61a64c00e292da83bcaf44a35",
+    "seq": 0
+  },
+  "akron-2027-04-09-alabama-1": {
+    "hash": "e271fd9b231128854108779ce0645bcd70454255",
+    "seq": 0
+  },
+  "south-carolina-2027-04-09-kentucky-1": {
+    "hash": "96a5adba48e9a2c2ca3868ac839a2764d4d5cd67",
+    "seq": 0
+  },
+  "georgia-tech-2027-04-09-notre-dame-1": {
+    "hash": "25dff64fe38919fbe265ce9e448f90981fb23bd3",
+    "seq": 0
+  },
+  "mclennan-2027-04-10-north-central-texas-college-1": {
+    "hash": "a588c0f23d23680b8810b6ada1b0058841b8bbfb",
+    "seq": 0
+  },
+  "mclennan-2027-04-10-north-central-texas-college-2": {
+    "hash": "204c42b9703e8fe22892c4a48888b84d97192de8",
+    "seq": 0
+  },
+  "akron-2027-04-10-alabama-1": {
+    "hash": "fb0a2e55db5d16fdb540505f350c2aebf86a026b",
+    "seq": 0
+  },
+  "south-carolina-2027-04-10-kentucky-1": {
+    "hash": "ebd9b00d7fa765feb4c77574954ae40e884f0ffc",
+    "seq": 0
+  },
+  "georgia-tech-2027-04-10-notre-dame-1": {
+    "hash": "395b15183a9cba48a3b2361ed73699ef587c183c",
+    "seq": 0
+  },
+  "akron-2027-04-11-alabama-1": {
+    "hash": "d836fba9ad1f367b80a52016608ea047354944ee",
+    "seq": 0
+  },
+  "south-carolina-2027-04-11-kentucky-1": {
+    "hash": "54069339626dce71768ea80aea1175ef84f70497",
+    "seq": 0
+  },
+  "georgia-tech-2027-04-11-notre-dame-1": {
+    "hash": "a3abe4b859a25aa2bc720b0250201149f5471357",
+    "seq": 0
+  },
+  "mclennan-2027-04-14-temple-college-1": {
+    "hash": "ba0b7dd7f46000118898b38a60ce80e161e6a87b",
+    "seq": 0
+  },
+  "mclennan-2027-04-14-temple-college-2": {
+    "hash": "96388c9d073e1176f60a448a2f8233b1ef9013fe",
+    "seq": 0
+  },
+  "south-carolina-2027-04-14-clemson-1": {
+    "hash": "771f94d33337b9eca650b794c51646fa6f9a1990",
+    "seq": 0
+  },
+  "akron-2027-04-16-oklahoma-1": {
+    "hash": "3a02c641bdb2657b3f1cb7ed699b7f5befe18336",
+    "seq": 0
+  },
+  "south-carolina-2027-04-16-auburn-1": {
+    "hash": "c7b4c8ca0c57ceebab8a44ec48868128f09e86ed",
+    "seq": 0
+  },
+  "georgia-tech-2027-04-16-florida-state-1": {
+    "hash": "0c83410702982317271dedc110d509e3c7c49c6d",
+    "seq": 0
+  },
+  "mclennan-2027-04-17-temple-college-1": {
+    "hash": "15ddbc76506e8d816f209d0d3a24d4eca28b31a3",
+    "seq": 0
+  },
+  "akron-2027-04-17-oklahoma-1": {
+    "hash": "d938f95884d3b65b72ed74a5ec92bc4d7401bec6",
+    "seq": 0
+  },
+  "mclennan-2027-04-17-temple-college-2": {
+    "hash": "2aa1d9ef00c1bc9f4b9cb988b5cd6779f84616b4",
+    "seq": 0
+  },
+  "south-carolina-2027-04-17-auburn-1": {
+    "hash": "45f1232dc598fa70079af2accb2325d10756dd97",
+    "seq": 0
+  },
+  "georgia-tech-2027-04-17-florida-state-1": {
+    "hash": "5b8afd56538e93fdef75d1e1a08fec0eb53b0a29",
+    "seq": 0
+  },
+  "akron-2027-04-18-oklahoma-1": {
+    "hash": "dd6e4d0fe9a996d6829adda73255588b559f03a5",
+    "seq": 0
+  },
+  "south-carolina-2027-04-18-auburn-1": {
+    "hash": "b773f3eb4d5313060cd3a3417b801f47c7463269",
+    "seq": 0
+  },
+  "georgia-tech-2027-04-18-florida-state-1": {
+    "hash": "63ec215623d87f7ff950f43d8258f5c519262f2d",
+    "seq": 0
+  },
+  "georgia-tech-2027-04-20-jacksonville-st-1": {
+    "hash": "4a8f68651a00e106b92b93373db93daadd13a454",
+    "seq": 0
+  },
+  "south-carolina-2027-04-20-south-carolina-state-1": {
+    "hash": "ca2b443d560cb5a7576200d2443acccab80b9cba",
+    "seq": 0
+  },
+  "mclennan-2027-04-21-cisco-college-1": {
+    "hash": "5b21377b391bd21c8ceee3ad34defe5b72cbd18d",
+    "seq": 0
+  },
+  "mclennan-2027-04-21-cisco-college-2": {
+    "hash": "2d3c4103db3f31289eda4db7e588e0222d7bc18a",
+    "seq": 0
+  },
+  "georgia-tech-2027-04-23-virginia-1": {
+    "hash": "3ab6a54c3b856a8f509738d1780e34b352791134",
+    "seq": 0
+  },
+  "south-carolina-2027-04-23-ole-miss-1": {
+    "hash": "b268f6a9fd83e1c10b4c04b3b61db34d3c515267",
+    "seq": 0
+  },
+  "akron-2027-04-23-auburn-1": {
+    "hash": "46090797c4ba3e0096585a100ff451cee512349b",
+    "seq": 0
+  },
+  "mclennan-2027-04-24-cisco-college-1": {
+    "hash": "9be430c1b1548d47786d5beafea7d18c1fbd7f72",
+    "seq": 0
+  },
+  "mclennan-2027-04-24-cisco-college-2": {
+    "hash": "ab2e721909ae8895eea6744c28aff6c99c75bddf",
+    "seq": 0
+  },
+  "georgia-tech-2027-04-24-virginia-1": {
+    "hash": "1c049411de20028f638a04643b15384efef00254",
+    "seq": 0
+  },
+  "south-carolina-2027-04-24-ole-miss-1": {
+    "hash": "f1f1373091329a6d5d2ee87a04601c66ce5e9e61",
+    "seq": 0
+  },
+  "akron-2027-04-24-auburn-1": {
+    "hash": "0cf9df97c2cb6286887bcb04641ee882fa234fa8",
+    "seq": 0
+  },
+  "georgia-tech-2027-04-25-virginia-1": {
+    "hash": "a8d956c080263f5affd943c39f463ef2c40e174d",
+    "seq": 0
+  },
+  "south-carolina-2027-04-25-ole-miss-1": {
+    "hash": "eadf7fefaa3fd63528ef7d44b7d269f58376a542",
+    "seq": 0
+  },
+  "akron-2027-04-25-auburn-1": {
+    "hash": "42030d279ff5dc4342ee2c9dd82dae211de122dd",
+    "seq": 0
+  },
+  "mclennan-2027-04-28-grayson-college-1": {
+    "hash": "f8e0d2794407d648907d7ed164933229287193b0",
+    "seq": 0
+  },
+  "mclennan-2027-04-28-grayson-college-2": {
+    "hash": "c7e75019e75947ccb27f0035a1c4893eda2ea5f8",
+    "seq": 0
+  },
+  "georgia-tech-2027-04-30-cal-1": {
+    "hash": "e115f71d79a0179a0b4d651039b04dd3316e8f29",
+    "seq": 0
+  },
+  "south-carolina-2027-04-30-oklahoma-1": {
+    "hash": "e9173e8cef3a4bbe17080c909728b61471e137b5",
+    "seq": 0
+  },
+  "akron-2027-04-30-texas-1": {
+    "hash": "6a6a95a9cd260cb6fdd899159a1c686a609281ae",
+    "seq": 0
+  },
+  "mclennan-2027-05-01-grayson-college-1": {
+    "hash": "934758470804b0831e74167ae16b035fbd2beb2c",
+    "seq": 0
+  },
+  "mclennan-2027-05-01-grayson-college-2": {
+    "hash": "77980f745a5180d880a7e29fa9ed6831684ee71b",
+    "seq": 0
+  },
+  "georgia-tech-2027-05-01-cal-1": {
+    "hash": "a27d90e21bf8262dcb0af0639170fcc9c10bbd8f",
+    "seq": 0
+  },
+  "south-carolina-2027-05-01-oklahoma-1": {
+    "hash": "3ecb9f094eb0417adf82ea6209f3e3f6aec67fc7",
+    "seq": 0
+  },
+  "akron-2027-05-01-texas-1": {
+    "hash": "022a1a6c77102cbfdaa49216caecd10e0766a70e",
+    "seq": 0
+  },
+  "georgia-tech-2027-05-02-cal-1": {
+    "hash": "416c4907af86fb8686a917c4dac59dce254e3b7f",
+    "seq": 0
+  },
+  "south-carolina-2027-05-02-oklahoma-1": {
+    "hash": "a44c1c167078ee48372ee0e90520c904e7400597",
+    "seq": 0
+  },
+  "akron-2027-05-02-texas-1": {
+    "hash": "b22e42432ce7ae3d5e88f6f4d8eca01f66ba734e",
+    "seq": 0
+  },
+  "mclennan-2027-05-05-ranger-college-1": {
+    "hash": "c732a4f0cfed094f6b0951e3f806faef309d252d",
+    "seq": 0
+  },
+  "mclennan-2027-05-05-ranger-college-2": {
+    "hash": "8000ae67df8065b1c7307d78f666b5ac11beda9f",
+    "seq": 0
+  },
+  "akron-2027-05-06-kentucky-1": {
+    "hash": "5eb2ceb8e5071f7b56a97e63c27998d8a3b8f576",
+    "seq": 0
+  },
+  "south-carolina-2027-05-06-texas-a-m-1": {
+    "hash": "0079ca05056ed15dfe69d053f32cb5d4d74edf77",
+    "seq": 0
+  },
+  "akron-2027-05-07-kentucky-1": {
+    "hash": "ee547b482077d307d5bccd80813bb0ba9dd94f02",
+    "seq": 0
+  },
+  "south-carolina-2027-05-07-texas-a-m-1": {
+    "hash": "3e5b1fd578ef97cbf1e058b41889a43db6dec5b7",
+    "seq": 0
+  },
+  "georgia-tech-2027-05-07-belmont-1": {
+    "hash": "a40b64499b5aa75b611f945a04130b6482661d19",
+    "seq": 0
+  },
+  "mclennan-2027-05-08-ranger-college-1": {
+    "hash": "a60f2f5be31ebb4caa490ffdc7eece1515895362",
+    "seq": 0
+  },
+  "mclennan-2027-05-08-ranger-college-2": {
+    "hash": "f89f3ff3c57b60365faaaed3f089e9be4501e0ae",
+    "seq": 0
+  },
+  "akron-2027-05-08-kentucky-1": {
+    "hash": "21f11a9837389f003c76c2fe6f25553910fde317",
+    "seq": 0
+  },
+  "south-carolina-2027-05-08-texas-a-m-1": {
+    "hash": "48c74b34acdcfac4367bd74a0298996954ce6217",
+    "seq": 0
+  },
+  "georgia-tech-2027-05-08-belmont-1": {
+    "hash": "1942703724959e77fd289a9e65a4545396cb24ff",
+    "seq": 0
+  },
+  "south-carolina-2027-05-11-sec-tournament-1": {
+    "hash": "280ba7e6566bcc5415f300875d650ff0c4d4acb3",
+    "seq": 0
+  },
+  "akron-2027-05-11-sec-tournament-1": {
+    "hash": "93adb0e92fe6950643ae55caa9a5e380a780e786",
+    "seq": 0
+  }
+}
