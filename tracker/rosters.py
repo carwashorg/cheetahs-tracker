@@ -131,8 +131,20 @@ def match_player(names: list[str], roster: RosterResult) -> Match:
     if roster.error and not roster.entries:
         return Match("error")
     wanted = {normalize_name(n) for n in names}
+
+    def forms(entry: RosterEntry) -> set[str]:
+        n = normalize_name(entry.name)
+        out = {n}
+        if "," in entry.name:  # "Choi, Karina"
+            last, _, first = entry.name.partition(",")
+            out.add(normalize_name(f"{first} {last}"))
+        words = n.split()
+        if len(words) == 2:
+            out.add(f"{words[1]} {words[0]}")
+        return out
+
     for entry in roster.entries:
-        if normalize_name(entry.name) in wanted:
+        if forms(entry) & wanted:
             return Match("found", entry)
 
     candidates = []
@@ -140,7 +152,9 @@ def match_player(names: list[str], roster: RosterResult) -> Match:
         got = normalize_name(entry.name).split()
         for want in wanted:
             w = want.split()
-            same_last = got and w and got[-1] == w[-1]
+            same_last = bool(got and w and w[-1] in got) or (
+                bool(w) and w[-1] in normalize_name(entry.url.rsplit("/roster/", 1)[-1])
+            )
             close = difflib.SequenceMatcher(None, " ".join(got), want).ratio() >= 0.8
             if same_last or close:
                 candidates.append(entry)
@@ -189,7 +203,12 @@ def _headshot(soup: BeautifulSoup, page_url: str, names: list[str]) -> str | Non
     if og and og.get("content") and mentions_player(og["content"]):
         return urljoin(page_url, og["content"])
     for img in soup.find_all("img"):
-        src = img.get("data-src") or img.get("src") or ""
+        src = ""
+        for attr in ("data-src", "data-lazy-src", "src", "data-srcset", "srcset"):
+            val = (img.get(attr) or "").strip()
+            if val and not val.startswith("data:"):
+                src = val.split(",")[0].split()[0]
+                break
         if src and (mentions_player(img.get("alt", "")) or mentions_player(src)):
             return urljoin(page_url, src)
     return None
@@ -214,3 +233,22 @@ def read_bio(url: str, names: list[str], row_text: str = "") -> dict:
         info["jersey"] = info["jersey"].lstrip("#").strip()
     info["headshot_url"] = _headshot(soup, page.url, names)
     return info
+
+
+def debug_bio(url: str, names: list[str]) -> str:
+    """Short description of a bio page's structure, for fixing the parser."""
+    try:
+        page = fetch.get(url)
+    except fetch.FetchError as exc:
+        return f"error: {exc}"
+    soup = BeautifulSoup(page.text, "html.parser")
+    lines = []
+    for el in soup.find_all(string=re.compile(r"^\s*(Position|Class|Academic Year|Year|Jersey|Number|Hometown|Pos\.?|Cl\.?|No\.?)\s*:?\s*$", re.I)):
+        parent = el.parent.parent if el.parent is not None else None
+        if parent is not None:
+            lines.append("LABEL: " + re.sub(r"\s+", " ", str(parent))[:400])
+    for img in soup.find_all("img")[:40]:
+        lines.append("IMG: " + re.sub(r"\s+", " ", str(img))[:300])
+    og = soup.find("meta", property="og:image")
+    lines.append(f"OG: {og.get('content') if og else None}")
+    return "\n".join(lines[:80])

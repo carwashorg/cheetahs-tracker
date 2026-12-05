@@ -107,11 +107,18 @@ def get(url: str, *, use_cache: bool = True) -> Page:
     if not _robots_allows(url):
         raise FetchError(f"robots.txt on {domain} asks robots not to read {url}")
 
-    _wait_turn(domain)
-    try:
-        resp = _session.get(url, timeout=TIMEOUT_SECONDS)
-    except requests.RequestException as exc:
-        raise FetchError(f"could not reach {domain}: {exc.__class__.__name__}") from exc
+    resp = None
+    for attempt in range(3):  # retry slow or flaky sites, with growing waits
+        _wait_turn(domain)
+        try:
+            resp = _session.get(url, timeout=TIMEOUT_SECONDS * (attempt + 1))
+            break
+        except requests.RequestException as exc:
+            if attempt == 2:
+                raise FetchError(
+                    f"could not reach {domain} after 3 tries: {exc.__class__.__name__}"
+                ) from exc
+            time.sleep(5 * (attempt + 1))
 
     if resp.status_code in (401, 403, 429):
         raise FetchError(f"{domain} refused the request (HTTP {resp.status_code})")

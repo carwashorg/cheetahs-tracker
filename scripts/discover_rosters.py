@@ -11,6 +11,7 @@ Run:  python scripts/discover_rosters.py
 from __future__ import annotations
 
 import json
+import os
 import sys
 from datetime import datetime, timezone
 from pathlib import Path
@@ -128,6 +129,18 @@ def main() -> int:
             f"{len(r.entries)} players, season {r.season_label or 'not shown'}")
         lines.append(f"- {url} ({state})")
     REPORT.write_text("\n".join(lines) + "\n")
+
+    if os.environ.get("ROSTER_DEBUG"):
+        dbg = []
+        for p, status, out, detail in rows:
+            if status == "found" and detail:
+                dbg.append(f"## {p['name']} {out['roster_url']}\n" +
+                           rosters.debug_bio(out["roster_url"], [p["name"]]))
+            if status == "not_found":
+                r = roster_cache.get(out["roster_page"])
+                dbg.append(f"## {p['name']} roster entries\n" + "\n".join(
+                    f"{e.name} | {e.url}" for e in (r.entries if r else [])))
+        (REPORT.parent / "roster-debug.txt").write_text("\n\n".join(dbg) + "\n")
 
     print(REPORT.read_text())
     return 0
