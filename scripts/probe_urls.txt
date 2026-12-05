@@ -1,9 +1,7 @@
-https://mclennanathletics.com/sports/sball/2025-26/teams
-https://mclennanathletics.com/sports/sball/2025-26/players
-https://rvcsports.com/sports/softball/roster
-https://rvcsports.com/sports/softball/roster/kylee--sisco/4595
-https://rvcsports.com/sports/softball/schedule/2026
-https://rvcsports.com/sports/softball/schedule/2027
-https://rvcsports.com/sports/softball/stats/2026
-https://rvcsports.com/sports/softball
-https://uicflames.com/sports/softball/schedule/2027
+https://region4sports.com/sports/sball/2025-26/teams/rockvalleycollege
+https://region4sports.com/sports/sball/2025-26/teams/rockvalleycollege?view=lineup
+https://njcaa.org/sports/sball/2025-26/teams/rockvalleycollege
+https://njcaa.org/sports/sball/2025-26/teams/mclennancommunitycollege
+https://njcaa.org/sports/sball/2025-26/teams/mclennan
+https://mclennanathletics.com/sports/sball/2025-26/teams/mclennancommunitycollege
+https://rvcsports.com/sports/softball/schedule/2026?print=true
