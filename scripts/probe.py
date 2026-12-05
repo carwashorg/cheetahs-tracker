@@ -27,6 +27,31 @@ def nuxt_inventory(text, pattern):
                 break
     return out or ["NUXT no match"]
 
+def nuxt_paths(text, pattern):
+    from tracker import nuxt
+    data = nuxt.page_data(text)
+    if data is None:
+        return ["NUXT none"]
+    rx = re.compile(pattern, re.I)
+    out, seen, stack = [], set(), [(data, "")]
+    while stack and len(out) < 40:
+        cur, path = stack.pop()
+        if id(cur) in seen:
+            continue
+        seen.add(id(cur))
+        if isinstance(cur, dict):
+            if any(rx.search(str(k)) for k in cur):
+                out.append(f"PATH {path} name={cur.get('playerName') or cur.get('title') or cur.get('name')}")
+                continue
+            for k, v in cur.items():
+                if isinstance(v, (dict, list)):
+                    stack.append((v, f"{path}.{k}"))
+        elif isinstance(cur, list):
+            for i, v in enumerate(cur[:60]):
+                if isinstance(v, (dict, list)):
+                    stack.append((v, f"{path}[{i}]"))
+    return out
+
 def describe(url):
     pattern = None
     if "#nuxt=" in url:
@@ -37,8 +62,14 @@ def describe(url):
     except fetch.FetchError as e:
         return lines + [f"ERROR {e}"]
     lines.append(f"FINAL {p.url} len={len(p.text)}")
-    if pattern:
+    if pattern and pattern.startswith("PATH:"):
+        lines += nuxt_paths(p.text, pattern[5:])
+    elif pattern:
         lines += nuxt_inventory(p.text, pattern)
+    if "#options" in url or "ncaa.com" in url:
+        s0 = BeautifulSoup(p.text, "html.parser")
+        for o in s0.find_all("option")[:60]:
+            lines.append(f"OPTION {o.get('value')} :: {o.get_text(strip=True)}")
     if p.text.lstrip().startswith("<?xml") or "<rss" in p.text[:500]:
         return lines + ["XML", p.text[:6000]]
     if p.text.lstrip().startswith("BEGIN:VCALENDAR"):

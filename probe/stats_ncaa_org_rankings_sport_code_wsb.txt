@@ -1,2 +1,0 @@
-URL https://stats.ncaa.org/rankings?sport_code=WSB
-ERROR stats.ncaa.org refused the request (HTTP 403)

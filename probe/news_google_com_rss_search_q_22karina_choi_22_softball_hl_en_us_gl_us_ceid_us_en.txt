@@ -1,2 +1,0 @@
-URL https://news.google.com/rss/search?q=%22Karina+Choi%22+softball&hl=en-US&gl=US&ceid=US:en
-ERROR robots.txt on news.google.com asks robots not to read https://news.google.com/rss/search?q=%22Karina+Choi%22+softball&hl=en-US&gl=US&ceid=US:en

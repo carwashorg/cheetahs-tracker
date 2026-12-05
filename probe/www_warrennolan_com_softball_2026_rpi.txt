@@ -1,2 +1,0 @@
-URL https://www.warrennolan.com/softball/2026/rpi
-ERROR https://www.warrennolan.com/softball/2026/rpi returned HTTP 404

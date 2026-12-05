@@ -1,3 +1,0 @@
-URL https://gopoly.com/rss.aspx?path=softball
-FINAL https://gopoly.com/rss.aspx?path=softball len=0
-TITLE 
