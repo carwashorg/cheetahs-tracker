@@ -35,10 +35,14 @@
     </div>
     {% if c.hot %}<span class="badge badge--hot" title="Strong week">🔥 Hot week</span>{% endif %}
   </div>
-  {% if c.no_stats_source and not c.freshman %}
+  {% if c.stats_blocked and not c.freshman %}
   <div class="debut debut--juco">
-    <p class="debut__title">{{ c.school_info.division or 'Junior college' }}</p>
-    <p class="debut__count">Game-by-game stats aren't available here: junior-college stats sites block automated readers. Her team's schedule and results are below.</p>
+    <p class="debut__count">School currently blocking this application from webpages. Will continue to retry.</p>
+    {% if c.hometown %}<p class="debut__home">From {{ c.hometown }}</p>{% endif %}
+  </div>
+  {% elif c.no_stats_source and not c.freshman %}
+  <div class="debut debut--juco">
+    <p class="debut__count">Stats aren't posted on the school's site yet. Will keep checking.</p>
     {% if c.hometown %}<p class="debut__home">From {{ c.hometown }}</p>{% endif %}
   </div>
   {% elif c.freshman %}
@@ -55,7 +59,7 @@
   </dl>
   {% endif %}
   <div class="pcard__team">
-    <span>{{ c.record.overall }}{% if c.record.conference %} ({{ c.record.conference }} conf){% endif %}</span>
+    {% if c.record.games_played %}<span>{{ c.record.overall }}{% if c.record.conference %} ({{ c.record.conference }} conf){% endif %}</span>{% endif %}
     {% if c.last %}<span>Last: {{ c.last.score }} {{ c.last.vs }} {{ c.last.opponent }}</span>{% endif %}
     {% if c.next and not c.freshman %}<span>Next: {{ c.next.day }} {{ c.next.vs }} {{ c.next.opponent }}, {{ c.next.time_ct }}</span>{% endif %}
   </div>
