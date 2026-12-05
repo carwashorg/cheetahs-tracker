@@ -215,31 +215,46 @@ def _labeled_values(soup: BeautifulSoup) -> dict[str, str]:
 
 
 def _headshot(soup: BeautifulSoup, page_url: str, names: list[str]) -> str | None:
-    lasts = {normalize_name(n).split()[-1] for n in names}
+    """Pick the most likely roster headshot for this player on her bio page."""
+    name_sets = [normalize_name(n).split() for n in names]
 
-    def mentions_player(text: str) -> bool:
-        return any(last in normalize_name(unquote(text)) for last in lasts)
+    def score(url: str, alt: str = "") -> int:
+        text = normalize_name(unquote(unquote(url)))
+        alt_n = normalize_name(alt)
+        pts = 0
+        for words in name_sets:
+            if words and words[-1] in text:
+                pts = max(pts, 3 if words[0] in text else 1)
+        if alt_n and any(w[-1] in alt_n for w in name_sets if w):
+            pts += 1
+        if re.search(r"crop|headshot|roster", url, re.I):
+            pts += 1
+        return pts
 
+    candidates: list[tuple[int, str]] = []
     og = soup.find("meta", property="og:image")
-    if og and og.get("content") and mentions_player(og["content"]):
-        return urljoin(page_url, og["content"])
+    if og and og.get("content") and score(og["content"]) >= 3:
+        candidates.append((score(og["content"]), og["content"]))
     for img in soup.find_all("img"):
-        if not mentions_player(img.get("alt", "")):
-            continue
-        for source in (img.parent.find_all("source") if img.parent else []):
-            val = (source.get("srcset") or source.get("data-srcset") or "").strip()
-            if val and not val.startswith("data:"):
-                return urljoin(page_url, val.split(",")[0].split()[0])
-    for img in soup.find_all("img"):
-        src = ""
-        for attr in ("data-src", "data-lazy-src", "src", "data-srcset", "srcset"):
+        alt = img.get("alt", "")
+        urls = []
+        for attr in ("url", "data-src", "data-lazy-src", "src", "data-srcset", "srcset"):
             val = (img.get(attr) or "").strip()
             if val and not val.startswith("data:"):
-                src = val.split(",")[0].split()[0]
-                break
-        if src and (mentions_player(img.get("alt", "")) or mentions_player(src)):
-            return urljoin(page_url, src)
-    return None
+                urls.append(val.split(",")[0].split()[0])
+        if img.parent is not None and img.parent.name == "picture":
+            for source in img.parent.find_all("source"):
+                val = (source.get("srcset") or source.get("data-srcset") or "").strip()
+                if val and not val.startswith("data:"):
+                    urls.append(val.split(",")[0].split()[0])
+        for u in urls:
+            sc = score(u, alt)
+            if sc >= 2:
+                candidates.append((sc, u))
+    if not candidates:
+        return None
+    best = max(candidates, key=lambda c: c[0])[1]
+    return urljoin(page_url, best)
 
 
 def read_bio(url: str, names: list[str], row_text: str = "") -> dict:
@@ -253,7 +268,8 @@ def read_bio(url: str, names: list[str], row_text: str = "") -> dict:
     info.update(_labeled_values(soup))
     if "jersey" not in info:
         for el in soup.find_all(class_=re.compile(r"jersey|number", re.I)):
-            m = re.fullmatch(r"#?\s*(\d{1,2})", el.get_text(" ", strip=True))
+            text = re.sub(r"jersey\s*(number|no\.?)?", "", el.get_text(" ", strip=True), flags=re.I)
+            m = re.fullmatch(r"#?\s*(\d{1,2})", text.strip())
             if m:
                 info["jersey"] = m.group(1)
                 break
@@ -263,6 +279,10 @@ def read_bio(url: str, names: list[str], row_text: str = "") -> dict:
         )
         if m:
             info["jersey"] = m.group(1)
+    if "position" not in info:
+        m = re.search(r"\b(RHP|LHP|P|C|1B|2B|3B|SS|INF|IF|OF|UTL|UT|DP)(?:\s*/\s*[A-Z0-9]{1,3})*\b", row_text)
+        if m:
+            info["position"] = m.group(0)
     if "jersey" in info:
         info["jersey"] = info["jersey"].lstrip("#").strip()
     info["headshot_url"] = _headshot(soup, page.url, names)
