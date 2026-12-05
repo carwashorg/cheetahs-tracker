@@ -114,6 +114,8 @@ def refresh_rpi(players, schools, season, sched, log) -> dict:
     tracked = {}
     for p in players:
         school = schools.get(p["school"], {})
+        if school.get("rpi") is False:  # junior colleges aren't in the NCAA RPI
+            continue
         games = sched["teams"].get(school.get("slug"), {}).get("games", [])
         tracked[p["school"]] = {"rpi_name": school.get("rpi_name", p["school"]),
                                 "games_played": schedule.record(games)["games_played"]}

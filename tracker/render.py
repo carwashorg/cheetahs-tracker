@@ -298,7 +298,13 @@ def render(season: int, settings: dict, log: list[str]) -> None:
 
     all_games = sorted((g for t in teams_in_use for g in games_for(t)), key=lambda g: (g["start_utc"] or g["date"] + "T99"))
     mon, sun, last_mon, last_sun = sch.week_bounds(as_of)
-    view = lambda g: game_view(g, tracked_opponents, rpi_ranks, team_names)
+    juco = {s["slug"] for s in schools.values() if s.get("junior_college") and "slug" in s}
+
+    def view(g):
+        v = game_view(g, tracked_opponents, rpi_ranks, team_names)
+        if g["team"] in juco:
+            v["opp_rank"] = None  # NCAA RPI ranks don't apply to junior-college schedules
+        return v
 
     # Season state
     dates = sorted(g["date"] for g in all_games)
@@ -343,7 +349,10 @@ def render(season: int, settings: dict, log: list[str]) -> None:
             **p, "school_info": school, "colors": school.get("colors", ["#333", "#999"]),
             "role": role, "stats_season": shown_season if role else None, "rec": rec,
             "headline": headline(rec, role) if role else [], "qualified": qualified,
-            "freshman": not role, "week": week, "hot": hot, "tiny_tyson": reasons,
+            "freshman": not role and not (school.get("junior_college") and not school.get("stats_url")
+                                          and not str(p.get("class_year", "")).lower().startswith("fr")),
+            "no_stats_source": not role and school.get("junior_college") and not school.get("stats_url"),
+            "week": week, "hot": hot, "tiny_tyson": reasons,
             "record": sch.record(games), "next": view(nxt) if nxt else None, "last": view(last) if last else None,
             "opener": opener, "days_to_opener": (opener - as_of).days if opener else None, "state": state,
             "initials": "".join(w[0] for w in p["name"].split()[:2]).upper(),
@@ -359,7 +368,9 @@ def render(season: int, settings: dict, log: list[str]) -> None:
     shown = season if any_current else season - 1
     rows = [c for c in board_rows if c["stats_season"] == shown]
 
-    def board(title, key, kind, pick, qualify_key, low_best=False, fmt=fmt_avg):
+    def board(title, key, kind, qualify_key=None, low_best=False, fmt=fmt_avg, sort_key=None, data_kind="avg"):
+        """Top 3. Rate stats (AVG, SLG, OBP, ERA, WHIP) only rank players who meet the
+        qualifying minimum; counting stats (HR, SB, IP, K) rank everyone above zero."""
         items = []
         for c in rows:
             src = (c["rec"] or {}).get(kind) or {}
@@ -368,17 +379,30 @@ def render(season: int, settings: dict, log: list[str]) -> None:
             if kind == "pitching" and not (src.get("outs") or 0):
                 continue
             v = src.get(key)
-            if v is None or (key == "HR" and not v):  # a board of zeros isn't a leaderboard
+            if v is None or (not qualify_key and not v):  # a board of zeros isn't a leaderboard
                 continue
-            items.append({"card": c, "value": v, "display": fmt(v),
-                          "qualified": c["qualified"].get(qualify_key, True) if qualify_key else True})
-        items.sort(key=lambda x: (not x["qualified"], x["value"] if low_best else -x["value"]))
-        return {"title": title, "rows": items[:5], "low_best": low_best}
+            q = c["qualified"].get(qualify_key, True) if qualify_key else True
+            items.append({"card": c, "value": v, "display": fmt(v), "qualified": q,
+                          "sort": src.get(sort_key) if sort_key else v})
+        if any(i["qualified"] for i in items):
+            items = [i for i in items if i["qualified"]]  # once anyone qualifies, only qualifiers lead
+        items.sort(key=lambda x: (not x["qualified"], x["sort"] if low_best else -x["sort"]))
+        return {"title": title, "rows": items[:3], "low_best": low_best, "kind": data_kind}
 
-    boards = [board("Batting average", "BA", "hitting", None, "ba"),
-              board("Home runs", "HR", "hitting", None, None, fmt=fmt_int),
-              board("ERA", "ERA", "pitching", None, "era", low_best=True, fmt=fmt_era),
-              board("WHIP", "WHIP", "pitching", None, "era", low_best=True, fmt=fmt_era)]
+    fmt_ip = lambda v: "—" if v is None else f"{v:.1f}"
+    offense = [board("Batting average", "BA", "hitting", "ba"),
+               board("Home runs", "HR", "hitting", fmt=fmt_int, data_kind="int"),
+               board("Slugging", "SLG", "hitting", "ba"),
+               board("On-base %", "OBP", "hitting", "ba"),
+               board("Stolen bases", "SB", "hitting", fmt=fmt_int, data_kind="int")]
+    pitching = [board("Innings pitched", "IP", "pitching", fmt=fmt_ip, sort_key="outs", data_kind="ip"),
+                board("ERA", "ERA", "pitching", "era", low_best=True, fmt=fmt_era, data_kind="era"),
+                board("WHIP", "WHIP", "pitching", "era", low_best=True, fmt=fmt_era, data_kind="era"),
+                board("Strikeouts", "SO", "pitching", fmt=fmt_int, data_kind="int")]
+    # Categories with no data yet are left out rather than shown empty.
+    board_groups = [g for g in [{"title": "Offense", "boards": [b for b in offense if b["rows"]]},
+                                {"title": "Pitching", "boards": [b for b in pitching if b["rows"]]}] if g["boards"]]
+    boards = [b for g in board_groups for b in g["boards"]]
 
     # Team cards
     team_cards = []
@@ -422,7 +446,7 @@ def render(season: int, settings: dict, log: list[str]) -> None:
     ctx = {
         "settings": settings, "season": season, "as_of": as_of, "state": state, "opener": opener,
         "updated": now_ct.strftime("%a %b %-d, %Y · %-I:%M %p CT"), "stats_season": shown,
-        "cards": cards, "boards": boards, "boards_count": len(rows), "team_cards": team_cards,
+        "cards": cards, "boards": boards, "board_groups": board_groups, "boards_count": len(rows), "team_cards": team_cards,
         "this_week": strip, "week_label": f"{mon.strftime('%b %-d')} – {sun.strftime('%b %-d')}",
         "news": news_data["items"][: settings.get("news_max_items", 50)],
         "players_by_slug": {c["slug"]: c for c in cards}, "rpi": rpi_data, "tt_pick": tt_pick,

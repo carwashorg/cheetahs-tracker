@@ -38,7 +38,8 @@ STATUS_TEXT = {
 
 def main() -> int:
     players = json.loads(PLAYERS.read_text())
-    schools = json.loads(SCHOOLS.read_text())
+    from tracker.util import expand_season_urls
+    schools = expand_season_urls(json.loads(SCHOOLS.read_text()))
     previous = {}
     if RESOLVED.exists():
         previous = {p["name"]: p for p in json.loads(RESOLVED.read_text())["players"]}

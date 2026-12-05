@@ -28,6 +28,8 @@ from . import fetch
 from .rosters import normalize_name
 
 ARTICLE_RX = re.compile(r"/news/(20\d\d)/(\d{1,2})/(\d{1,2})/[^/?#]+")
+# PrestoSports (junior colleges): /sports/sball/2025-26/releases/20250602nof4qp
+PRESTO_RX = re.compile(r"/sports/sball/20\d\d-\d\d/releases/(20\d\d)(\d\d)(\d\d)[a-z0-9]+$")
 CONF_RSS = {
     "Big West": "https://bigwest.org/rss.aspx?path=softball",
     "MAC": "https://getsomemaction.com/rss.aspx?path=softball",
@@ -35,6 +37,7 @@ CONF_RSS = {
     "Ivy League": "https://ivyleague.com/rss.aspx?path=softball",
     "ACC": "https://theacc.com/rss.aspx?path=softball",
     "Big Ten": "https://bigten.org/rss.aspx?path=softball",
+    "MVC": "https://mvc-sports.com/rss.aspx?path=softball",
 }
 HONOR_RX = re.compile(
     r"player of the (week|year)|pitcher of the (week|year)|freshman of the (week|year)|"
@@ -78,7 +81,8 @@ def listing_items(url: str) -> list[dict]:
     items, seen = [], set()
     for a in soup.find_all("a", href=True):
         full = urljoin(page.url, a["href"]).split("#")[0]
-        m = ARTICLE_RX.search(urlparse(full).path)
+        path = urlparse(full).path
+        m = ARTICLE_RX.search(path) or PRESTO_RX.search(path)
         if not m or full in seen:
             continue
         seen.add(full)

@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import json
+import os
 import re
 from datetime import date, datetime
 from pathlib import Path
@@ -92,3 +93,25 @@ def split_pair(value) -> tuple[float | None, float | None]:
 
 def today_central() -> date:
     return datetime.now(CENTRAL).date()
+
+
+def current_season(today: date | None = None) -> int:
+    """The season the roster and news pages are on now: SEASON if set, else the
+    spring that is under way or coming next (August starts the next one)."""
+    if os.environ.get("SEASON"):
+        return int(os.environ["SEASON"])
+    today = today or today_central()
+    return today.year if today.month <= 7 else today.year + 1
+
+
+def expand_season_urls(schools: dict, season: int | None = None) -> dict:
+    """Fill {season} / {season_span} in roster and news page URLs (junior-college
+    sites put the season in the path, e.g. /sports/sball/2026-27/roster)."""
+    s = season or current_season()
+    fmt = {"season": s, "season_minus_1": s - 1, "season_span": f"{s - 1}-{str(s)[2:]}"}
+    for school in schools.values():
+        if isinstance(school.get("roster_url"), str):
+            school["roster_url"] = school["roster_url"].format(**fmt)
+        if school.get("news_pages"):
+            school["news_pages"] = [u.format(**fmt) for u in school["news_pages"]]
+    return schools

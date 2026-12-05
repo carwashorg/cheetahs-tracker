@@ -22,28 +22,30 @@
 
 <section class="boards" aria-labelledby="boards-h">
   <h2 id="boards-h" class="section-h">Leaderboards <span>{{ stats_season }}{% if stats_season != season %} final{% endif %}</span></h2>
+  {% for grp in board_groups %}
+  <h3 class="boards__group">{{ grp.title }}</h3>
   <div class="boards__grid">
-  {% for b in boards %}
+  {% for b in grp.boards %}
     <div class="board">
       <h3>{{ b.title }}</h3>
-      {% if b.rows %}
       <ol>
         {% for it in b.rows %}
         <li class="board__row{% if not it.qualified %} board__row--nq{% endif %} place-{{ loop.index }}">
           <span class="board__place">{{ loop.index }}</span>
           <span class="board__avatar" style="--c1: {{ it.card.colors[0] }}">{{ it.card.initials }}{% if it.card.headshot_url %}<img src="{{ it.card.headshot_url }}" alt="" loading="lazy" onerror="this.remove()">{% endif %}</span>
           <span class="board__who"><a href="players/{{ it.card.slug }}.html">{{ it.card.name }}</a><small>{{ it.card.school }}</small></span>
-          <span class="board__val" data-count="{{ it.value }}" data-kind="{{ 'avg' if b.title == 'Batting average' else ('int' if b.title == 'Home runs' else 'era') }}">{{ it.display }}</span>
+          <span class="board__val" data-count="{{ it.value }}" data-kind="{{ b.kind }}">{{ it.display }}</span>
           {% if not it.qualified %}<span class="nq">not yet qualified</span>{% endif %}
         </li>
         {% endfor %}
       </ol>
-      {% else %}<p class="empty">No one on this board yet.</p>{% endif %}
     </div>
   {% endfor %}
   </div>
+  {% else %}<p class="empty">No stats yet. The boards fill in once games start.</p>
+  {% endfor %}
   {% if boards_count < 6 %}<p class="note">More players join the boards as the season starts.</p>{% endif %}
-  <p class="note">Qualifying: batting average needs 2 plate appearances per team game; ERA and WHIP need 1 inning pitched per team game.</p>
+  <p class="note">Top 3 in each category. Qualifying for the rate stats: batting average, slugging and on-base need 2 plate appearances per team game; ERA and WHIP need 1 inning pitched per team game.</p>
 </section>
 
 <section id="players" aria-labelledby="players-h">
@@ -67,7 +69,7 @@
         {{ logo(t.school, t.colors, 44) }}
         <div><h3><a href="teams/{{ t.slug }}.html">{{ t.name }}</a></h3>
         <p class="tcard__players">{% for p in t.players %}<a href="players/{{ p.slug }}.html">{{ p.name }}</a>{% if not loop.last %}, {% endif %}{% endfor %}</p></div>
-        {% if t.rpi and t.rpi.rank %}<span class="rpi-chip">RPI #{{ t.rpi.rank }}</span>{% endif %}
+        {% if t.rpi and t.rpi.rank %}<span class="rpi-chip">RPI #{{ t.rpi.rank }}</span>{% elif t.school.junior_college %}<span class="rpi-chip" title="Junior college: not part of the NCAA RPI">{{ t.school.division }}</span>{% endif %}
       </header>
       <dl class="rec">
         <div><dt>Overall</dt><dd>{{ t.record.overall }}</dd></div>

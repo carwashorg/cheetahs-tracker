@@ -212,5 +212,84 @@
     "conference_sidearm": true,
     "rpi_name": "Akron",
     "home_city": "Akron"
+  },
+  "UIC": {
+    "slug": "uic",
+    "nickname": "Flames",
+    "conference": "MVC",
+    "division": "NCAA D1",
+    "athletics_site": "https://uicflames.com",
+    "roster_url": "https://uicflames.com/sports/softball/roster",
+    "platform": "sidearm-classic",
+    "tz": "America/Chicago",
+    "colors": [
+      "#001E62",
+      "#D50032"
+    ],
+    "ncaa_logo": "illinois-chicago",
+    "schedule_url": "https://uicflames.com/sports/softball/schedule/{season}?print=true",
+    "stats_url": "https://uicflames.com/sports/softball/stats/{season}",
+    "news_pages": [
+      "https://uicflames.com/sports/softball",
+      "https://uicflames.com/sports/softball/archives"
+    ],
+    "rss": [
+      "https://uicflames.com/rss?path=softball"
+    ],
+    "conference_site": "https://mvc-sports.com",
+    "conference_sidearm": true,
+    "rpi_name": "UIC",
+    "home_city": "Chicago"
+  },
+  "McLennan": {
+    "slug": "mclennan",
+    "nickname": "Highlanders",
+    "conference": "",
+    "division": "NJCAA D1",
+    "junior_college": true,
+    "athletics_site": "https://mclennanathletics.com",
+    "roster_url": "https://mclennanathletics.com/sports/sball/{season_span}/roster",
+    "platform": "presto",
+    "tz": "America/Chicago",
+    "colors": [
+      "#002952",
+      "#8A8D8F"
+    ],
+    "ncaa_logo": "",
+    "schedule_url": "https://mclennanathletics.com/sports/sball/{season_span}/schedule",
+    "stats_url": "",
+    "news_pages": [
+      "https://mclennanathletics.com/sports/sball/{season_span}/releases"
+    ],
+    "rss": [],
+    "rpi": false,
+    "home_city": "Waco"
+  },
+  "Rock Valley": {
+    "slug": "rock-valley",
+    "nickname": "Golden Eagles",
+    "conference": "",
+    "division": "NJCAA",
+    "junior_college": true,
+    "athletics_site": "https://rvcsports.com",
+    "roster_url": "https://rvcsports.com/sports/softball/roster",
+    "platform": "sidearm-classic",
+    "tz": "America/Chicago",
+    "colors": [
+      "#2A2B2C",
+      "#EE7623"
+    ],
+    "ncaa_logo": "",
+    "schedule_url": "https://rvcsports.com/sports/softball/schedule/{season}?print=true",
+    "stats_url": "",
+    "news_pages": [
+      "https://rvcsports.com/sports/softball",
+      "https://rvcsports.com/sports/softball/archives"
+    ],
+    "rss": [
+      "https://rvcsports.com/rss?path=softball"
+    ],
+    "rpi": false,
+    "home_city": "Rockford"
   }
 }

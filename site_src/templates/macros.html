@@ -35,7 +35,13 @@
     </div>
     {% if c.hot %}<span class="badge badge--hot" title="Strong week">🔥 Hot week</span>{% endif %}
   </div>
-  {% if c.freshman %}
+  {% if c.no_stats_source and not c.freshman %}
+  <div class="debut debut--juco">
+    <p class="debut__title">{{ c.school_info.division or 'Junior college' }}</p>
+    <p class="debut__count">Game-by-game stats aren't available here: junior-college stats sites block automated readers. Her team's schedule and results are below.</p>
+    {% if c.hometown %}<p class="debut__home">From {{ c.hometown }}</p>{% endif %}
+  </div>
+  {% elif c.freshman %}
   <div class="debut">
     <p class="debut__title">College debut coming</p>
     {% if c.next %}<p class="debut__next">First up: {{ c.next.day }} {{ c.next.vs }} {{ c.next.opponent }}</p>{% endif %}

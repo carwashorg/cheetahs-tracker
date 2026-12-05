@@ -11,7 +11,7 @@
   }
   function countUp(el) {
     var target = parseFloat(el.getAttribute("data-count")), kind = el.getAttribute("data-kind");
-    if (isNaN(target) || reduce) return;
+    if (isNaN(target) || reduce || kind === "ip") return;  // innings use thirds (45.1, 45.2): no count-up
     var start = null, dur = 900, from = kind === "era" ? target * 2 + 1 : 0;
     function step(t) {
       if (!start) start = t;
