@@ -1,0 +1,58 @@
+{
+  "South Carolina": {
+    "slug": "south-carolina",
+    "nickname": "Gamecocks",
+    "conference": "SEC",
+    "athletics_site": "https://gamecocksonline.com",
+    "roster_url": "https://gamecocksonline.com/sports/softball/roster/"
+  },
+  "Georgia Tech": {
+    "slug": "georgia-tech",
+    "nickname": "Yellow Jackets",
+    "conference": "ACC",
+    "athletics_site": "https://ramblinwreck.com",
+    "roster_url": "https://ramblinwreck.com/sports/w-softbl/roster/"
+  },
+  "Northwestern": {
+    "slug": "northwestern",
+    "nickname": "Wildcats",
+    "conference": "Big Ten",
+    "athletics_site": "https://nusports.com",
+    "roster_url": "https://nusports.com/sports/softball/roster"
+  },
+  "Creighton": {
+    "slug": "creighton",
+    "nickname": "Bluejays",
+    "conference": "Big East",
+    "athletics_site": "https://gocreighton.com",
+    "roster_url": "https://gocreighton.com/sports/softball/roster"
+  },
+  "Cal Poly": {
+    "slug": "cal-poly",
+    "nickname": "Mustangs",
+    "conference": "Big West",
+    "athletics_site": "https://gopoly.com",
+    "roster_url": "https://gopoly.com/sports/softball/roster"
+  },
+  "Toledo": {
+    "slug": "toledo",
+    "nickname": "Rockets",
+    "conference": "MAC",
+    "athletics_site": "https://utrockets.com",
+    "roster_url": "https://utrockets.com/sports/softball/roster"
+  },
+  "Penn": {
+    "slug": "penn",
+    "nickname": "Quakers",
+    "conference": "Ivy League",
+    "athletics_site": "https://pennathletics.com",
+    "roster_url": "https://pennathletics.com/sports/softball/roster"
+  },
+  "Akron": {
+    "slug": "akron",
+    "nickname": "Zips",
+    "conference": "MAC",
+    "athletics_site": "https://gozips.com",
+    "roster_url": "https://gozips.com/sports/softball/roster"
+  }
+}
