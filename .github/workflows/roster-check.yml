@@ -33,13 +33,11 @@ jobs:
       - run: pip install -r requirements.txt
       - name: Check rosters
         run: python scripts/discover_rosters.py | tee -a "$GITHUB_STEP_SUMMARY"
-        env:
-          ROSTER_DEBUG: "1"
       - name: Save results
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/players.resolved.json reports/
+          git add data/players.resolved.json reports/roster-check.md
           if git diff --cached --quiet; then
             echo "No changes to save."
           else
