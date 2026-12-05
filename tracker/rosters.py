@@ -66,6 +66,15 @@ def _row_text(a: Tag) -> str:
     return " ".join(node.get_text(" ", strip=True).split())[:300]
 
 
+def _name_from_url(url: str) -> str | None:
+    """'/roster/chiqui-vazquez/9140' -> 'Chiqui Vazquez'."""
+    m = re.search(r"/roster/(?:player/)?([a-z'-]+)(?:/\d+)?/?$", url.split("?")[0], re.I)
+    if not m:
+        return None
+    words = [w for w in m.group(1).split("-") if w]
+    return " ".join(w.capitalize() for w in words) if 2 <= len(words) <= 4 else None
+
+
 def read_roster(roster_url: str) -> RosterResult:
     result = RosterResult(roster_url=roster_url)
     try:
@@ -104,15 +113,24 @@ def read_roster(roster_url: str) -> RosterResult:
         label = (
             a.get_text(" ", strip=True) or a.get("aria-label", "") or a.get("title", "")
         )
-        label = re.sub(r"^(view )?(full )?bio( for)?\s*", "", label, flags=re.I).strip()
-        words = normalize_name(label).split()
-        if not 2 <= len(words) <= 4:
-            continue
+        label = re.sub(r"^(view )?(full )?bio( for)?\s*", "", label, flags=re.I)
+        label = re.sub(r"\s*-\s*view (full )?(profile|bio)$", "", label, flags=re.I).strip()
         url = urljoin(page.url, href)
+        looks_like_name = (
+            2 <= len(normalize_name(label).split()) <= 4
+            and not re.search(r"\d|jersey|number|profile|bio\b", label, re.I)
+        )
+        if not looks_like_name:
+            label = _name_from_url(url) or ""
+            if not label:
+                continue
         if url not in seen:
             seen[url] = RosterEntry(label, url, _row_text(a))
-        elif not seen[url].row_text:
-            seen[url].row_text = _row_text(a)
+        else:
+            if looks_like_name and seen[url].name == _name_from_url(url):
+                seen[url].name = label  # prefer the name as the page writes it
+            if not seen[url].row_text:
+                seen[url].row_text = _row_text(a)
 
     result.entries = list(seen.values())
     if not result.entries:
@@ -138,6 +156,9 @@ def match_player(names: list[str], roster: RosterResult) -> Match:
         if "," in entry.name:  # "Choi, Karina"
             last, _, first = entry.name.partition(",")
             out.add(normalize_name(f"{first} {last}"))
+        slug = _name_from_url(entry.url)
+        if slug:
+            out.add(normalize_name(slug))
         words = n.split()
         if len(words) == 2:
             out.add(f"{words[1]} {words[0]}")
@@ -176,7 +197,7 @@ _LABELS = {
 def _labeled_values(soup: BeautifulSoup) -> dict[str, str]:
     found: dict[str, str] = {}
     lookup = {lab: key for key, labs in _LABELS.items() for lab in labs}
-    for el in soup.find_all(["dt", "th", "span", "div", "strong", "b", "li", "p"]):
+    for el in soup.find_all(["dt", "th", "span", "small", "div", "strong", "b", "li", "p"]):
         own = el.get_text(" ", strip=True)
         if not own or len(own) > 60:
             continue
@@ -203,6 +224,13 @@ def _headshot(soup: BeautifulSoup, page_url: str, names: list[str]) -> str | Non
     if og and og.get("content") and mentions_player(og["content"]):
         return urljoin(page_url, og["content"])
     for img in soup.find_all("img"):
+        if not mentions_player(img.get("alt", "")):
+            continue
+        for source in (img.parent.find_all("source") if img.parent else []):
+            val = (source.get("srcset") or source.get("data-srcset") or "").strip()
+            if val and not val.startswith("data:"):
+                return urljoin(page_url, val.split(",")[0].split()[0])
+    for img in soup.find_all("img"):
         src = ""
         for attr in ("data-src", "data-lazy-src", "src", "data-srcset", "srcset"):
             val = (img.get(attr) or "").strip()
@@ -223,6 +251,12 @@ def read_bio(url: str, names: list[str], row_text: str = "") -> dict:
         return info
     soup = BeautifulSoup(page.text, "html.parser")
     info.update(_labeled_values(soup))
+    if "jersey" not in info:
+        for el in soup.find_all(class_=re.compile(r"jersey|number", re.I)):
+            m = re.fullmatch(r"#?\s*(\d{1,2})", el.get_text(" ", strip=True))
+            if m:
+                info["jersey"] = m.group(1)
+                break
     if "jersey" not in info:
         m = re.search(r"#\s?(\d{1,2})\b", row_text) or re.search(
             r"^\s*(\d{1,2})\b", row_text
@@ -248,7 +282,10 @@ def debug_bio(url: str, names: list[str]) -> str:
         if parent is not None:
             lines.append("LABEL: " + re.sub(r"\s+", " ", str(parent))[:400])
     for img in soup.find_all("img")[:40]:
-        lines.append("IMG: " + re.sub(r"\s+", " ", str(img))[:300])
+        if any(n.split()[-1].lower() in (img.get("alt") or "").lower() for n in names):
+            lines.append("IMG: " + re.sub(r"\s+", " ", str(img.parent))[:2500])
+    for el in soup.find_all(class_=re.compile(r"jersey|number", re.I))[:5]:
+        lines.append("NUM: " + re.sub(r"\s+", " ", str(el))[:300])
     og = soup.find("meta", property="og:image")
     lines.append(f"OG: {og.get('content') if og else None}")
     return "\n".join(lines[:80])
