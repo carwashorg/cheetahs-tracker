@@ -1,0 +1,27 @@
+{% if ticker %}
+{% macro ticker_items() -%}
+  {% for it in ticker %}
+  <li class="tk tk--{{ it.kind }}"><a href="{{ root }}teams/{{ it.slug }}.html">
+    {% if it.kind == 'final' %}
+      <span class="tk__team{% if it.result == 'W' %} tk__win{% endif %}">{{ it.team }} {{ it.us }}</span>
+      <span class="tk__team{% if it.result == 'L' %} tk__win{% endif %}">{{ it.opp }} {{ it.them }}</span>
+      <span class="tk__meta">{{ it.note }} · {{ it.day }}</span>
+    {% elif it.kind == 'next' %}
+      <span class="tk__team">{{ it.team }}</span> <span class="tk__sep">{{ it.sep }}</span> <span class="tk__team">{{ it.opp }}</span>
+      <span class="tk__meta">{{ it.day }} · {{ it.time }}</span>
+    {% else %}
+      <span class="tk__team">{{ it.team }}</span> <span class="tk__meta">Schedule TBA</span>
+    {% endif %}
+  </a></li>
+  {% endfor %}
+{%- endmacro %}
+<div class="ticker" role="region" aria-label="Latest scores and next games">
+  <span class="ticker__label">Scores</span>
+  <div class="ticker__viewport">
+    <div class="ticker__track" style="--dur: {{ [ticker|length * 5, 30]|max }}s">
+      <ul class="ticker__list">{{ ticker_items() }}</ul>
+      <ul class="ticker__list" aria-hidden="true">{{ ticker_items() }}</ul>
+    </div>
+  </div>
+</div>
+{% endif %}

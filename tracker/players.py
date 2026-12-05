@@ -2,11 +2,11 @@
 
 from __future__ import annotations
 
-from .util import DATA, load_json, slugify
+from .util import DATA, expand_season_urls, load_json, slugify
 
 
 def load_players() -> tuple[list[dict], dict]:
-    schools = load_json(DATA / "schools.json", {})
+    schools = expand_season_urls(load_json(DATA / "schools.json", {}))
     resolved = load_json(DATA / "players.resolved.json", {}).get("players", [])
     by_name = {p["name"]: p for p in resolved}
     players = []

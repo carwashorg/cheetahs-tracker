@@ -113,6 +113,8 @@ def make_game(school: dict, team_slug: str, *, day: date, t: time | None, tz_nam
         conference = True  # schools mark conference games with an asterisk
     opponent = re.sub(r"\*", "", opponent)
     opponent = re.sub(r"^(no\.\s*\d+|#\s*\d+|\(\d+\))\s+", "", opponent.strip(), flags=re.I)  # rankings
+    opponent = re.sub(r"^\d{1,2}\s+(?=[A-Z])", "", opponent)  # tournament seeds: "4 LSU"
+    opponent = re.sub(r"^free admission\s+", "", opponent, flags=re.I)
     opponent = " ".join(opponent.split())
     m = CONF_TAG_RX.search(opponent)  # WMT sites tag conference games: "Texas (SEC)"
     if m:
@@ -219,6 +221,69 @@ _COLS = {"date": "date", "time": "time", "at": "at", "prefix": "at", "opponent":
          "links": "links", "media": "links"}
 
 
+def parse_presto(html: str, school: dict, team_slug: str, season: int, base_url: str) -> list[dict] | None:
+    """PrestoSports schedule (most junior colleges): one table per month, rows tr.event-row
+    with classes home/away/neutral, and "exhibition" for games that don't count."""
+    soup = BeautifulSoup(html, "lxml")
+    months = soup.select("div.section-event-month")
+    if not months:
+        return None
+    games = []
+    for sec in months:
+        title = sec.select_one(".month-title")
+        mname = (title.get_text(strip=True) if title else "").lower()[:3]
+        if mname not in MONTHS:
+            continue
+        month = MONTHS[mname]
+        year = season if month <= 7 else season - 1
+        day_num = None
+        for tr in sec.select("tr.event-row"):
+            cls = tr.get("class", [])
+            dtxt = tr.select_one("td.date")
+            m = re.search(r"(\d{1,2})", dtxt.get_text(" ", strip=True) if dtxt else "")
+            if m:
+                day_num = int(m.group(1))
+            if not day_num:
+                continue
+            try:
+                day = date(year, month, day_num)
+            except ValueError:
+                continue
+            name = tr.select_one(".team-name")
+            opponent = name.get_text(" ", strip=True) if name else ""
+            if not opponent:
+                continue
+            home_away = "home" if "home" in cls else "away" if "away" in cls else "neutral"
+            status_td = tr.select_one("td.status")
+            status_txt = status_td.get_text(" ", strip=True) if status_td else ""
+            result_td = tr.select_one("td.result")
+            res = parse_result(result_td.get_text(" ", strip=True) if result_td else "")
+            if res.get("score_us") is not None and (  # Presto lists the winner's score first
+                    (res["result"] == "L" and res["score_us"] > res["score_them"]) or
+                    (res["result"] == "W" and res["score_us"] < res["score_them"])):
+                res["score_us"], res["score_them"] = res["score_them"], res["score_us"]
+            if not res.get("status") and re.search(r"postpon|cancel", status_txt, re.I):
+                res = parse_result(status_txt)
+            t_, tz_name = parse_time(status_txt)
+            notes_td = tr.select_one("td.notes")
+            notes = notes_td.get_text(" ", strip=True) if notes_td else ""
+            box = ""
+            for a in tr.select("td a[href]"):
+                if "boxscore" in a["href"]:
+                    box = urljoin(base_url, a["href"])
+                    break
+            exhibition = "exhibition" in cls or "do not count" in status_txt.lower()
+            g = make_game(school, team_slug, day=day, t=t_, tz_name=tz_name, home_away=home_away,
+                          opponent=opponent, location="", tournament=notes, boxscore_url=box,
+                          conference=True if "conference" in status_txt.lower() else None, **res)
+            if exhibition:
+                g["exhibition"] = True
+                g["note"] = (g.get("note") + "; " if g.get("note") else "") + "Exhibition"
+            games.append(g)
+    games = [g for g in games if in_season(date.fromisoformat(g["date"]), season)]
+    return games or None
+
+
 def parse_table(html: str, school: dict, team_slug: str, season: int, base_url: str) -> list[dict] | None:
     soup = BeautifulSoup(html, "html.parser")
     games = []
@@ -282,6 +347,8 @@ def season_fmt(season: int) -> dict:
 def schedule_urls(school: dict, season: int) -> list[tuple[str, str]]:
     main = school["schedule_url"].format(**season_fmt(season))
     urls = [("School athletics schedule page", main)]
+    if school.get("schedule_url_alt"):  # e.g. a site that labels seasons "2027" some years, "2026-27" others
+        urls.append(("School schedule page (other season label)", school["schedule_url_alt"].format(**season_fmt(season))))
     if school.get("platform") == "sidearm-nextgen":
         urls.append(("School text-only schedule", main.rstrip("/").rsplit("/", 1)[0] + f"/text/{season}"))
     elif school.get("platform") == "sidearm-classic":
@@ -312,6 +379,7 @@ def team_schedule(school_name: str, school: dict, season: int, log: list[str]) -
             log.append(f"schedule {school_name} {season}: {label} failed: {exc}")
             continue
         games = parse_nextgen(page.text, school, slug, season, page.url) \
+            or parse_presto(page.text, school, slug, season, page.url) \
             or parse_table(page.text, school, slug, season, page.url)
         wrong = _wrong_season(page.text, games, season) if games else None
         if games and wrong:
@@ -327,7 +395,8 @@ def team_schedule(school_name: str, school: dict, season: int, log: list[str]) -
 # --- records -------------------------------------------------------------
 
 def record(games: list[dict]) -> dict:
-    final = [g for g in games if g["status"] == "final" and g["result"] in ("W", "L", "T")]
+    final = [g for g in games if g["status"] == "final" and g["result"] in ("W", "L", "T")
+             and not g.get("exhibition")]  # junior-college exhibitions don't count
 
     def wl(gs):
         w = sum(g["result"] == "W" for g in gs)

@@ -217,6 +217,8 @@ def parse_tables(html: str, base_url: str) -> list[dict] | None:
 # --- sources --------------------------------------------------------------
 
 def school_site(school: dict, season: int) -> tuple[list[dict] | None, str]:
+    if not school.get("stats_url"):
+        raise fetch.FetchError("no public stats page for this school (junior-college stats sites block automated readers)")
     url = school["stats_url"].format(season=season, season_minus_1=season - 1,
                                      season_span=f"{season - 1}-{str(season)[2:]}")
     page = fetch.get(url)

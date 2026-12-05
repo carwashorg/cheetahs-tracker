@@ -105,5 +105,65 @@
       "Quakers"
     ],
     "active": true
+  },
+  {
+    "name": "Alyssa Shimanski",
+    "school": "UIC",
+    "division": "D1",
+    "roster_url": "",
+    "aliases": [],
+    "news_keywords": [
+      "UIC softball",
+      "Flames"
+    ],
+    "active": true
+  },
+  {
+    "name": "Ashley Ellevog",
+    "school": "UIC",
+    "division": "D1",
+    "roster_url": "",
+    "aliases": [],
+    "news_keywords": [
+      "UIC softball",
+      "Flames"
+    ],
+    "active": true
+  },
+  {
+    "name": "Ava Potempa",
+    "school": "McLennan",
+    "division": "NJCAA D1",
+    "roster_url": "",
+    "aliases": [],
+    "news_keywords": [
+      "McLennan softball",
+      "Highlanders"
+    ],
+    "active": true
+  },
+  {
+    "name": "Aubrey Mazza",
+    "school": "McLennan",
+    "division": "NJCAA D1",
+    "roster_url": "",
+    "aliases": [],
+    "news_keywords": [
+      "McLennan softball",
+      "Highlanders"
+    ],
+    "active": true
+  },
+  {
+    "name": "Kylee Sisco",
+    "school": "Rock Valley",
+    "division": "NJCAA",
+    "roster_url": "",
+    "aliases": [],
+    "news_keywords": [
+      "Rock Valley softball",
+      "Golden Eagles"
+    ],
+    "active": true
   }
 ]

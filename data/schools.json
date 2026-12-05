@@ -20,7 +20,8 @@
     "conference_site": "https://www.secsports.com",
     "conference_sidearm": false,
     "rpi_name": "South Carolina",
-    "home_city": "Columbia"
+    "home_city": "Columbia",
+    "abbr": "SC"
   },
   "Georgia Tech": {
     "slug": "georgia-tech",
@@ -43,7 +44,8 @@
     "conference_site": "https://theacc.com",
     "conference_sidearm": true,
     "rpi_name": "Georgia Tech",
-    "home_city": "Atlanta"
+    "home_city": "Atlanta",
+    "abbr": "GT"
   },
   "Northwestern": {
     "slug": "northwestern",
@@ -73,7 +75,8 @@
     "home_venues": [
       "Rosemont"
     ],
-    "home_venues_note": "2026 home series were played at The Ballpark at Rosemont"
+    "home_venues_note": "2026 home series were played at The Ballpark at Rosemont",
+    "abbr": "NU"
   },
   "Creighton": {
     "slug": "creighton",
@@ -100,7 +103,8 @@
     "conference_site": "https://www.bigeast.com",
     "conference_sidearm": true,
     "rpi_name": "Creighton",
-    "home_city": "Omaha"
+    "home_city": "Omaha",
+    "abbr": "CREI"
   },
   "Cal Poly": {
     "slug": "cal-poly",
@@ -127,7 +131,8 @@
     "conference_site": "https://bigwest.org",
     "conference_sidearm": true,
     "rpi_name": "Cal Poly",
-    "home_city": "San Luis Obispo"
+    "home_city": "San Luis Obispo",
+    "abbr": "CP"
   },
   "Toledo": {
     "slug": "toledo",
@@ -154,7 +159,8 @@
     "conference_site": "https://getsomemaction.com",
     "conference_sidearm": true,
     "rpi_name": "Toledo",
-    "home_city": "Toledo"
+    "home_city": "Toledo",
+    "abbr": "TOL"
   },
   "Penn": {
     "slug": "penn",
@@ -184,7 +190,8 @@
     "home_city": "Philadelphia",
     "home_venues": [
       "Penn Park"
-    ]
+    ],
+    "abbr": "PENN"
   },
   "Akron": {
     "slug": "akron",
@@ -211,6 +218,90 @@
     "conference_site": "https://getsomemaction.com",
     "conference_sidearm": true,
     "rpi_name": "Akron",
-    "home_city": "Akron"
+    "home_city": "Akron",
+    "abbr": "AKR"
+  },
+  "UIC": {
+    "slug": "uic",
+    "nickname": "Flames",
+    "conference": "MVC",
+    "division": "NCAA D1",
+    "athletics_site": "https://uicflames.com",
+    "roster_url": "https://uicflames.com/sports/softball/roster",
+    "platform": "sidearm-classic",
+    "tz": "America/Chicago",
+    "colors": [
+      "#001E62",
+      "#D50032"
+    ],
+    "ncaa_logo": "illinois-chicago",
+    "schedule_url": "https://uicflames.com/sports/softball/schedule/{season}?print=true",
+    "stats_url": "https://uicflames.com/sports/softball/stats/{season}",
+    "news_pages": [
+      "https://uicflames.com/sports/softball",
+      "https://uicflames.com/sports/softball/archives"
+    ],
+    "rss": [
+      "https://uicflames.com/rss?path=softball"
+    ],
+    "conference_site": "https://mvc-sports.com",
+    "conference_sidearm": true,
+    "rpi_name": "UIC",
+    "home_city": "Chicago",
+    "abbr": "UIC"
+  },
+  "McLennan": {
+    "slug": "mclennan",
+    "nickname": "Highlanders",
+    "conference": "",
+    "division": "NJCAA D1",
+    "junior_college": true,
+    "athletics_site": "https://mclennanathletics.com",
+    "roster_url": "https://mclennanathletics.com/sports/sball/{season_span}/roster",
+    "platform": "presto",
+    "tz": "America/Chicago",
+    "colors": [
+      "#002952",
+      "#8A8D8F"
+    ],
+    "ncaa_logo": "",
+    "schedule_url": "https://mclennanathletics.com/sports/sball/{season_span}/schedule",
+    "stats_url": "",
+    "news_pages": [
+      "https://mclennanathletics.com/sports/sball/{season_span}/releases"
+    ],
+    "rss": [],
+    "rpi": false,
+    "home_city": "Waco",
+    "abbr": "MCC"
+  },
+  "Rock Valley": {
+    "slug": "rock-valley",
+    "nickname": "Golden Eagles",
+    "conference": "",
+    "division": "NJCAA",
+    "junior_college": true,
+    "athletics_site": "https://rvcsports.com",
+    "roster_url": "https://rvcsports.com/sports/softball/roster",
+    "platform": "sidearm-classic",
+    "tz": "America/Chicago",
+    "colors": [
+      "#2A2B2C",
+      "#EE7623"
+    ],
+    "ncaa_logo": "",
+    "schedule_url": "https://rvcsports.com/sports/softball/schedule/{season_span}?print=true",
+    "stats_url": "",
+    "news_pages": [
+      "https://rvcsports.com/sports/softball",
+      "https://rvcsports.com/sports/softball/archives"
+    ],
+    "rss": [
+      "https://rvcsports.com/rss?path=softball"
+    ],
+    "rpi": false,
+    "home_city": "Rockford",
+    "abbr": "RVC",
+    "schedule_url_alt": "https://rvcsports.com/sports/softball/schedule/{season}?print=true"
   }
 }
