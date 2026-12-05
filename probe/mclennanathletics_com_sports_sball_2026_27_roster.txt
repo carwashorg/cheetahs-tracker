@@ -1,35 +1,29 @@
 URL https://mclennanathletics.com/sports/sball/2026-27/roster
-FINAL https://mclennanathletics.com/sports/sball/2026-27/roster len=290573
-TITLE 2026-27 McLennan Softball Roster -  McLennan Athletics
-TABLE 0 id=None class=['table', 'table-bordered', 'table-hover', 'small', 'w-100'] caption=Roster
-  HDR No. | Name | Pos. | B/T | Cl. | Ht. | Hometown | Committed
-  ROW 00 | Tayen
-										 
-															Allen Tayen
-										 
-															Allen | Pos.: Infielder | B/T: R/R | Cl.: So. | Ht.: 5-5 | Hometown: Coweta, Oklahoma | Committed:
-  LINK /sports/sball/2026-27/bios/allen_tayen_jq1n
-  ROW 2 | Rylie
-										 
-															Marquart Rylie
-										 
-															Marquart | Pos.: Utility | B/T: R/R | Cl.: So. | Ht.: 5-3 | Hometown: Cypress, Texas | Committed:
-  LINK /sports/sball/2026-27/bios/marquart_rylie_hkxg
-  ROW 3 | KaeLee
-										 
-															Kolden KaeLee
-										 
-															Kolden | Pos.: Utility | B/T: L/R | Cl.: Fr. | Ht.: 5-9 | Hometown: Hauser, Idaho | Committed:
-  LINK /sports/sball/2026-27/bios/kolden_kaelee_uf50
-A /sports/bsb/2026-27/schedule :: Schedule
-A /sports/mbkb/2026-27/schedule :: Schedule
-A /sports/mgolf/2026-27/schedule :: Schedule
-A /sports/wbkb/2026-27/schedule :: Schedule
-A /sports/dance/2026-27/schedule :: Schedule
-A /sports/wgolf/2026-27/Schedule :: Schedule
-A /sports/sball/2026-27/schedule :: Schedule
-A /sports/wvball/2026-27/schedule :: Schedule
-A  /sports/sball/2026-27/schedule  :: Schedule/Results
-SCRIPT type=application/ld+json id=None len=3518 :: 
-    {"@context":"https://schema.org","@type":"SportsTeam","name":"McLennan Athletics Softball","url":"https://mclennanathletics.com/sports/sball/2026-27/roster","sport":"Softball","parentOrganization":{"@type":"SportsOrganization","name":"McLennan Athletics","url":"https://mclennanathletics.com/"},
-     "athlete":[ {"@type":"Person","name":"Tayen Allen","url":"https://mclennanathletics.com/sports
+RAW status=405 headers={'Server': 'CloudFront', 'Date': 'Sat, 05 Dec 2026 21:29:15 GMT', 'Content-Length': '2131', 'Connection': 'keep-alive', 'x-amzn-waf-action': 'captcha', 'Cache-Control': 'no-store, max-age=0', 'Content-Type': 'text/html; charset=UTF-8', 'Access-Control-Allow-Origin': '*', 'Access-Control-Max-Age': '86400', 'Access-Control-Allow-Methods': 'OPTIONS,GET,POST', 'Access-Control-Expose-Headers': 'x-amzn-waf-action', 'X-Cache': 'Error from cloudfront', 'Via': '1.1 69323cc81a35966f2e018b11a9d4a8e6.cloudfront.net (CloudFront)', 'X-Amz-Cf-Pop': 'IAD61-P1', 'X-Amz-Cf-Id': '95mjS3SWPaZGs-OlkLsLkyB9l7W0NKAycVRX0UyLZqSLbxEmahiqbQ=='}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Human Verification</title>
+    <style>
+        body {
+            font-family: "Arial";
+        }
+    </style>
+    <script type="text/javascript">
+    window.awsWafCookieDomainList = [];
+    window.gokuProps = {
+"key":"AQIDAHjcYu/GjX+QlghicBgQ/7bFaQZ+m5FKCMDnO+vTbNg96AGsOChZNo6OzZDAZU50nDrpAAAAfjB8BgkqhkiG9w0BBwagbzBtAgEAMGgGCSqGSIb3DQEHATAeBglghkgBZQMEAS4wEQQMGY7tuLUKHlnnFNhbAgEQgDtMRn/yWB3PMNxq4hqLrZp1uhaW0O3rNFaXyzvTwZxs4mry4j2M3bN2rb6XwrfBRAVlEP2wQsOKD+Fd6g==",
+          "iv":"EkQeKAB2OwAAHva6",
+          "context":"cDZOKO59Dvctj6WQL3cj3rkElEGP7uDu3TdW0M0FRz0qJjjbhjOqjngaxmXLVExf7JYqi8svlb+PMTW99l5ao+Rd7ti9hk6QYejW3ZGxsikVwnFGGu25PTPx6I7XKKTQG93Ged1Mtg0/+cCbW4FiQHmEWwtL2/F0lcSLeLtaWdF+olRrjWllykWEka5kUZdnQPyqZoY1qd481qpGiSD4ThZS1FnLHEYfnWZoTzFySG+Bze/W6+8A5+03SSojZdLSAwdo/v6dsa1otMgHNwzsWUFNzPEu4znmh6KMkhETx1rlDfULCKUo1BQ6WlLzi4Mr2HzU6ajdBGQJHATNB4qwLEdIp1PsDVrjULRKELyBCtEtxohr0h2SjptFsjkHU1dkvuIz+RZPCkfV/83lJjvW"
+};
+    </script>
+    <script src="https://e51644f80c28.afec585e.us-east-2.token.awswaf.com/e51644f80c28/f442efc8ad32/83eff43d59af/challenge.js"></script>
+    <script src="https://e51644f80c28.afec585e.us-east-2.captcha.awswaf.com/e51644f80c28/f442efc8ad32/83eff43d59af/captcha.js"></script>
+</head>
+<body>
+    <div id="captcha-container"></div>
+    <script type="text/javascript">
+        AwsWafIntegration.saveReferr
+ERROR https://mclennanathletics.com/sports/sball/2026-27/roster returned HTTP 405
