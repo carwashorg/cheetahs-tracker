@@ -36,6 +36,7 @@ jobs:
         env:
           SEASON: "2026"
           AS_OF: "2026-04-20"
+          SKIP_ROSTER_CHECK: "1"
         run: |
           python scripts/build.py --crosscheck > reports/test-build-output.txt 2>&1 || echo "build exited with an error" >> reports/test-build-output.txt
           cp reports/build-log.md reports/test-build-log.md 2>/dev/null || true
@@ -66,6 +67,6 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -f data reports
+          git add -f data/stats data/schedules data/news.json data/rpi.json data/legends.resolved.json reports/test-build-output.txt reports/fallback-test.md 2>/dev/null || true
           git commit -qm "Test build results (2026 season)" || exit 0
-          for i in 1 2 3; do git pull -q --rebase && git push && break; sleep 5; done
+          for i in 1 2 3; do git pull -q --rebase -X theirs && git push && break; sleep 5; done

@@ -127,6 +127,22 @@ def refresh_rpi(players, schools, season, sched, log) -> dict:
     return out
 
 
+def refresh_legends(log) -> None:
+    """Photo and bio details for the legend cards (e.g. the Cheetahs coach)."""
+    from tracker import rosters
+    out = load_json(DATA / "legends.resolved.json", {})
+    for lg in load_json(DATA / "legends.json", []):
+        if not lg.get("roster_url"):
+            continue
+        info = rosters.read_bio(lg["roster_url"], [lg["name"]])
+        if info.get("bio_error"):
+            log.append(f"legend {lg['name']}: bio page not read ({info['bio_error']}); kept last good copy")
+            continue
+        out[lg["name"]] = {k: info.get(k) for k in ("headshot_url", "position", "hometown", "high_school")}
+        log.append(f"legend {lg['name']}: photo {'found' if info.get('headshot_url') else 'not found'}")
+    save_json(DATA / "legends.resolved.json", out)
+
+
 def snapshot(season: int, stats_data: dict) -> None:
     """Save this run's stats so next week's build can show a weekly line."""
     day = today_central().isoformat()
@@ -181,6 +197,7 @@ def main() -> int:
             stage("last season stats", refresh_stats, players, schools, season - 1, log)
         if not (DATA / "schedules" / f"{season - 1}.json").exists():
             stage("last season schedules", refresh_schedules, players, schools, season - 1, log)
+        stage("legends", refresh_legends, log)
         stage("news", refresh_news, players, schools, settings, log)
         stage("rpi", refresh_rpi, players, schools, season, sched, log)
 

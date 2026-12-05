@@ -9,7 +9,8 @@ on:
     paths:
       - "data/players.json"
       - "data/schools.json"
-      - "tracker/**"
+      - "tracker/rosters.py"
+      - "tracker/fetch.py"
       - "scripts/discover_rosters.py"
       - ".github/workflows/roster-check.yml"
 

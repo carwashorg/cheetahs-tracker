@@ -137,6 +137,33 @@ def honors(rec: dict | None, qualified: dict, week: dict | None, news_items: lis
     return reasons, hot
 
 
+def legend_cards() -> list[dict]:
+    import csv
+    cards = []
+    resolved = load_json(DATA / "legends.resolved.json", {})
+    for lg in load_json(DATA / "legends.json", []):
+        def rows(path):
+            if not path or not (ROOT / path).exists():
+                return []
+            with open(ROOT / path, newline="") as f:
+                return list(csv.DictReader(f))
+        hit, pit = rows(lg.get("hitting_csv")), rows(lg.get("pitching_csv"))
+        career_h = next((r for r in hit if r.get("Year") == "Career"), None)
+        career_p = next((r for r in pit if r.get("Year") == "Career"), None)
+        headline = []
+        if career_h:
+            headline += [{"label": "AVG", "value": career_h["AVG"]}, {"label": "HR", "value": career_h["HR"]},
+                         {"label": "RBI", "value": career_h["RBI"]}]
+        if career_p:
+            headline += [{"label": "W-L", "value": career_p["W-L"]}, {"label": "ERA", "value": career_p["ERA"]},
+                         {"label": "K", "value": career_p["SO"]}]
+        cards.append({**lg, **resolved.get(lg["name"], {}), "slug": slugify(lg["name"]),
+                      "initials": "".join(w[0] for w in lg["name"].split()[:2]).upper(),
+                      "hitting": hit, "pitching": pit, "headline": headline,
+                      "school_info": {"ncaa_logo": lg.get("ncaa_logo"), "nickname": lg["school"]}})
+    return cards
+
+
 def next_and_last(games: list[dict], as_of: date):
     today = as_of.isoformat()
     upcoming = [g for g in games if g["date"] >= today and g["status"] in ("scheduled", "postponed")]
@@ -396,6 +423,7 @@ def render(season: int, settings: dict, log: list[str]) -> None:
         "news": news_data["items"][: settings.get("news_max_items", 50)],
         "players_by_slug": {c["slug"]: c for c in cards}, "rpi": rpi_data, "tt_pick": tt_pick,
         "site_url": settings.get("site_url", ""), "fmt_avg": fmt_avg, "fmt_era": fmt_era, "fmt_int": fmt_int,
+        "legends": legend_cards(),
         "test_mode": bool(os.environ.get("AS_OF") or os.environ.get("SEASON")),
     }
 
@@ -417,6 +445,10 @@ def render(season: int, settings: dict, log: list[str]) -> None:
         (SITE / "teams").mkdir(exist_ok=True)
         (SITE / "teams" / f"{t['slug']}.html").write_text(
             env.get_template("team.html").render(**ctx, team=t, page="team", root="../"))
+    for lg in ctx["legends"]:
+        (SITE / "players").mkdir(exist_ok=True)
+        (SITE / "players" / f"{lg['slug']}.html").write_text(
+            env.get_template("legend.html").render(**ctx, lg=lg, page="player", root="../"))
     for c in cards:
         (SITE / "players").mkdir(exist_ok=True)
         (SITE / "players" / f"{c['slug']}.html").write_text(

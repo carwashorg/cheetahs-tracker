@@ -57,3 +57,26 @@
   {% if c.rec and c.rec.source %}<p class="source">Source: <a href="{{ c.rec.url }}">{{ c.rec.source }}</a>{% if c.rec.stale %} · as of {{ c.rec.as_of[:10] }}{% endif %}</p>{% endif %}
 </article>
 {%- endmacro %}
+
+
+{% macro legend_card(lg, root) -%}
+<article class="pcard pcard--legend" id="p-{{ lg.slug }}" style="--c1: {{ lg.colors[0] }}; --c2: {{ lg.colors[1] }}">
+  <div class="pcard__band"></div>
+  <span class="badge badge--legend">Coach · Cheetahs legend</span>
+  <div class="pcard__top">
+    <a class="pcard__photo" href="{{ lg.roster_url }}" title="Photo from the {{ lg.school }} roster">
+      <span class="initials">{{ lg.initials }}</span>{% if lg.headshot_url %}<img src="{{ lg.headshot_url }}" alt="{{ lg.name }}" loading="lazy" onerror="this.remove()">{% endif %}
+    </a>
+    <div class="pcard__id">
+      <h3 class="pcard__name"><a href="{{ root }}players/{{ lg.slug }}.html">{{ lg.name }}</a></h3>
+      <p class="pcard__school">{{ logo(lg.school_info, lg.colors, 22) }} {{ lg.school }} · {{ lg.years }}</p>
+      <p class="pcard__meta"><span>{{ lg.title }}</span></p>
+    </div>
+  </div>
+  <p class="pcard__season">College career</p>
+  <dl class="statline">
+    {% for s in lg.headline %}<div><dt>{{ s.label }}</dt><dd>{{ s.value }}</dd></div>{% endfor %}
+  </dl>
+  <a class="pcard__more" href="{{ root }}players/{{ lg.slug }}.html">Season by season →</a>
+</article>
+{%- endmacro %}

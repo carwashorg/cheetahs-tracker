@@ -213,3 +213,9 @@ details { margin-top: 10px; } summary { cursor: pointer; color: var(--gold-2); f
   .top25 { columns: 1; }
 }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }
+
+/* Legend (coach) card */
+.pcard--legend { border-color: color-mix(in srgb, var(--gold) 55%, var(--line)); background: linear-gradient(160deg, rgba(242,183,5,.10), var(--panel) 45%); }
+.badge--legend { position: absolute; top: 18px; right: 12px; font-size: .7rem; font-weight: 700; background: var(--gold); color: #111; padding: 3px 8px; border-radius: 999px; }
+.pcard--legend .pcard__top { margin-top: 18px; }
+.stats tr.career td { font-weight: 700; color: var(--gold-2); border-top: 2px solid var(--line); }
