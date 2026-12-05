@@ -114,7 +114,7 @@ Known limits:
 
 ## Which season is shown
 
-[`data/settings.json`](data/settings.json) has `"season": "auto"`. From August on, the site shows the upcoming season. Nothing needs to be cleared when a new season starts. Leaderboards show last season's final stats until the first refresh that finds new-season stats, then switch to the new season. Each returning player's card shows her last-season final line, labeled "final", until she plays her first game of the new season. Old seasons stay saved in `data/stats/`. Freshmen get a "College debut coming" card until their first game. To pin a season, change `"auto"` to a year like `2027`.
+[`data/settings.json`](data/settings.json) has `"season": "auto"`. From August on, the site shows the upcoming season. Nothing needs to be cleared when a new season starts. Leaderboards show last season's final stats until the first refresh that finds new-season stats, then switch to the new season. Each returning player's card shows her last-season final line, labeled "final", until she plays her first game of the new season. Old seasons stay saved in `data/stats/`. Freshmen never show a "last season" line, because some schools (UIC, for one) post fall exhibition stats under the previous year, and those don't count. Freshmen get a "College debut coming" card until their first game. To pin a season, change `"auto"` to a year like `2027`.
 
 ## Publishing (one-time setup)
 

@@ -330,9 +330,11 @@ def render(season: int, settings: dict, log: list[str]) -> None:
         school = schools.get(p["school"], {})
         rec = cur_stats["players"].get(p["slug"])
         shown_season = season
-        if not role_of(rec):
+        if not role_of(rec) and not str(p.get("class_year", "")).lower().startswith("fr"):
             # Not played yet this season: show last season's final line (labeled "final").
             # Leaderboards switch to this season as soon as anyone has played in it.
+            # Freshmen have no last season: a school's "last season" page can hold fall
+            # exhibition stats (UIC does this), which don't count.
             rec = prev_stats["players"].get(p["slug"])
             shown_season = season - 1
         role = role_of(rec)
