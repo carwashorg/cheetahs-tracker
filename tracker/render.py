@@ -374,8 +374,8 @@ def render(season: int, settings: dict, log: list[str]) -> None:
     rows = [c for c in board_rows if c["stats_season"] == shown]
 
     def board(title, key, kind, qualify_key=None, low_best=False, fmt=fmt_avg, sort_key=None, data_kind="avg"):
-        """Top 3. Rate stats (AVG, SLG, OBP, ERA, WHIP) only rank players who meet the
-        qualifying minimum; counting stats (HR, SB, IP, K) rank everyone above zero."""
+        """Top 3. Everyone with stats counts (no qualifying minimums); a counting stat
+        (HR, SB, IP, K) leaves out players at zero."""
         items = []
         for c in rows:
             src = (c["rec"] or {}).get(kind) or {}
@@ -386,11 +386,9 @@ def render(season: int, settings: dict, log: list[str]) -> None:
             v = src.get(key)
             if v is None or (not qualify_key and not v):  # a board of zeros isn't a leaderboard
                 continue
-            q = c["qualified"].get(qualify_key, True) if qualify_key else True
+            q = True  # Eric: no qualifying minimums; everyone with stats counts
             items.append({"card": c, "value": v, "display": fmt(v), "qualified": q,
                           "sort": src.get(sort_key) if sort_key else v})
-        if any(i["qualified"] for i in items):
-            items = [i for i in items if i["qualified"]]  # once anyone qualifies, only qualifiers lead
         items.sort(key=lambda x: (not x["qualified"], x["sort"] if low_best else -x["sort"]))
         return {"title": title, "rows": items[:3], "low_best": low_best, "kind": data_kind}
 

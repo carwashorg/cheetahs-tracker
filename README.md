@@ -110,7 +110,7 @@ Known limits:
   - **News:** a headline naming an honor (Player, Pitcher or Freshman of the Week or Year; All-American; All-Conference; no-hitter; perfect game; walk-off; grand slam; record).
   - Hover over or tap him to see why he showed up. There's also a tiny Tiny Tyson hiding in the page footer.
 - **Leaderboards** show the top 3 in each category. Offense: batting average, home runs, slugging, on-base percentage and stolen bases. Pitching: innings pitched, ERA, WHIP and strikeouts. A category with no numbers yet is hidden.
-- **Leaderboard qualifying:** batting average, slugging and on-base need 2 plate appearances per team game. ERA and WHIP need 1 inning pitched per team game. Once anyone qualifies, only qualified players lead those boards. Before that, players show in a lighter "not yet qualified" style. Counting stats (home runs, steals, innings, strikeouts) have no minimum.
+- **No qualifying minimums:** everyone with stats counts on every board.
 - **Player cards** are in alphabetical order by last name.
 
 ## Which season is shown
