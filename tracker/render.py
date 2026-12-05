@@ -373,6 +373,8 @@ def render(season: int, settings: dict, log: list[str]) -> None:
             "record": sch.record(games), "next": view(nxt) if nxt else None, "last": view(last) if last else None,
             "opener": opener, "days_to_opener": (opener - as_of).days if opener else None, "state": state,
             "initials": "".join(w[0] for w in p["name"].split()[:2]).upper(),
+            # Official roster photo first; a photo kept in the repo ("photo" in players.json) otherwise.
+            "headshot_url": p.get("headshot_url") or p.get("photo"),
             "news": news_by_player.get(p["slug"], [])[:5],
         }
         cards.append(card)
@@ -497,7 +499,10 @@ def render(season: int, settings: dict, log: list[str]) -> None:
         shutil.rmtree(SITE)
     (SITE / "static").mkdir(parents=True)
     for f in (SRC / "static").iterdir():
-        shutil.copy(f, SITE / "static" / f.name)
+        if f.is_dir():
+            shutil.copytree(f, SITE / "static" / f.name)
+        else:
+            shutil.copy(f, SITE / "static" / f.name)
 
     env = Environment(loader=FileSystemLoader(SRC / "templates"), autoescape=select_autoescape(["html"]))
     # Cache-busting: browsers keep site.css/site.js for a while, so a new build that

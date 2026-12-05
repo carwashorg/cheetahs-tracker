@@ -26,7 +26,7 @@
   <div class="pcard__band"></div>
   <div class="pcard__top">
     <a class="pcard__photo" href="{{ c.roster_url or '#' }}" title="Photo from the {{ c.school }} roster">
-      <span class="initials">{{ c.initials }}</span>{% if c.headshot_url %}<img src="{{ c.headshot_url }}" alt="{{ c.name }}" loading="lazy" onerror="this.remove()">{% endif %}
+      <span class="initials">{{ c.initials }}</span>{% if c.headshot_url %}<img src="{{ c.headshot_url if c.headshot_url.startswith('http') else root ~ c.headshot_url }}" alt="{{ c.name }}" loading="lazy" onerror="this.remove()">{% endif %}
     </a>
     <div class="pcard__id">
       <h3 class="pcard__name"><a href="{{ root }}players/{{ c.slug }}.html">{{ c.name }}</a></h3>

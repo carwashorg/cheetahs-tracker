@@ -32,7 +32,7 @@
         {% for it in b.rows %}
         <li class="board__row{% if not it.qualified %} board__row--nq{% endif %} place-{{ loop.index }}">
           <span class="board__place">{{ loop.index }}</span>
-          <span class="board__avatar" style="--c1: {{ it.card.colors[0] }}">{{ it.card.initials }}{% if it.card.headshot_url %}<img src="{{ it.card.headshot_url }}" alt="" loading="lazy" onerror="this.remove()">{% endif %}</span>
+          <span class="board__avatar" style="--c1: {{ it.card.colors[0] }}">{{ it.card.initials }}{% if it.card.headshot_url %}<img src="{{ it.card.headshot_url if it.card.headshot_url.startswith('http') else root ~ it.card.headshot_url }}" alt="" loading="lazy" onerror="this.remove()">{% endif %}</span>
           <span class="board__who"><a href="players/{{ it.card.slug }}.html">{{ it.card.name }}</a><small>{{ it.card.school }}</small></span>
           <span class="board__val" data-count="{{ it.value }}" data-kind="{{ b.kind }}">{{ it.display }}</span>
           {% if not it.qualified %}<span class="nq">not yet qualified</span>{% endif %}

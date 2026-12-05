@@ -176,6 +176,8 @@
       "Parkside softball",
       "Rangers"
     ],
-    "active": true
+    "active": true,
+    "photo": "static/photos/makayla-van-dinther.jpg",
+    "photo_note": "Photo from Eric; the official roster photo replaces it once Parkside posts one."
   }
 ]
