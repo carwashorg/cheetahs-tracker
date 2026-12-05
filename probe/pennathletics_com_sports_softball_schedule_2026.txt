@@ -1,0 +1,147 @@
+URL https://pennathletics.com/sports/softball/schedule/2026
+FINAL https://pennathletics.com/sports/softball/schedule/2026 len=1016952
+TITLE 2026 Softball Schedule - University of Pennsylvania Athletics
+TABLE 0 id=None class=['sidearm-table'] caption=Score By Period
+  HDR Team | Period | F
+  ROW Winner: |  | Away Team Final Score
+  ROW Winner: |  | Home Team Final Score
+TABLE 1 id=None class=['sidearm-table'] caption=Score By Period
+  HDR Team | Period | F
+  ROW Winner: |  | Away Team Final Score
+  ROW Winner: |  | Home Team Final Score
+A /sports/baseball/schedule :: Baseball: Schedule
+A /sports/mens-basketball/schedule :: Basketball: Schedule
+A /sports/mens-cross-country/schedule :: Cross Country: Schedule
+A /sports/mens-fencing/schedule :: Fencing: Schedule
+A /sports/football/schedule :: Football: Schedule
+A /sports/sprint-football/schedule :: Sprint Football: Schedule
+A /sports/mens-golf/schedule :: Golf: Schedule
+A /sports/mens-lacrosse/schedule :: Lacrosse: Schedule
+A /sports/mens-rowing/schedule :: Rowing (Heavy): Schedule
+A /sports/mens-crew/schedule :: Rowing (Light): Schedule
+A /sports/mens-soccer/schedule :: Soccer: Schedule
+A /sports/mens-squash/schedule :: Squash: Schedule
+A /sports/mens-swimming-and-diving/schedule :: Swimming & Diving: Schedule
+A /sports/mens-tennis/schedule :: Tennis: Schedule
+A /sports/mens-track-and-field/schedule :: Track & Field: Schedule
+A /sports/wrestling/schedule :: Wrestling: Schedule
+A /sports/womens-basketball/schedule :: Basketball: Schedule
+A /sports/womens-cross-country/schedule :: Cross Country: Schedule
+A /sports/womens-fencing/schedule :: Fencing: Schedule
+A /sports/field-hockey/schedule :: Field Hockey: Schedule
+A /sports/womens-golf/schedule :: Golf: Schedule
+A /sports/womens-gymnastics/schedule :: Gymnastics: Schedule
+A /sports/womens-lacrosse/schedule :: Lacrosse: Schedule
+A /sports/womens-rowing/schedule :: Rowing: Schedule
+A /sports/womens-soccer/schedule :: Soccer: Schedule
+A /sports/softball/schedule :: Softball: Schedule
+A /sports/womens-squash/schedule :: Squash: Schedule
+A /sports/womens-swimming-and-diving/schedule :: Swimming & Diving: Schedule
+A /sports/womens-tennis/schedule :: Tennis: Schedule
+A /sports/womens-track-and-field/schedule :: Track & Field: Schedule
+A /sports/womens-volleyball/schedule :: Volleyball: Schedule
+A https://pennathletics.evenue.net/signin?uf=ST&continue=%2fcgi-bin%2fncommerce3%2fSEGetGroupList%3flinkID%3dupenn&groupCode=&RSRC=&shopperContext=ST&_Field&_Field&RDAT=_schedule_Softball :: Student & Student Guest Tickets
+A /calendar :: All-Sport Calendar
+A /sports/2017/8/31/calendar-schedules.aspx :: Athletic Facility Schedules
+A https://pennathletics.com/sports/softball/stats/2026 :: Stats (XML)
+A https://pennathletics.com/sports/softball/schedule/2026?print=true :: Print
+A /sports/softball/schedule/2026?grid=true :: Grid
+A /services/schedule_txt.ashx?schedule=3122 :: Text
+A /sports/softball/stats/2026/western-carolina/boxscore/30027 :: Box Score
+A /sports/softball/stats/2026/massachusetts/boxscore/30028 :: Box Score
+A /sports/softball/stats/2026/sacred-heart/boxscore/30029 :: Box Score
+A /sports/softball/stats/2026/charleston-southern/boxscore/30030 :: Box Score
+A /sports/softball/stats/2026/charleston/boxscore/30031 :: Box Score
+A /sports/softball/stats/2026/youngstown-state/boxscore/30032 :: Box Score
+A /sports/softball/stats/2026/hampton/boxscore/30033 :: Box Score
+A /sports/softball/stats/2026/longwood/boxscore/30034 :: Box Score
+A /sports/softball/stats/2026/mount-st-mary-s/boxscore/30035 :: Box Score
+A /sports/softball/stats/2026/youngstown-state/boxscore/30036 :: Box Score
+A /sports/softball/stats/2026/ohio/boxscore/30037 :: Box Score
+A /sports/softball/stats/2026/western-carolina/boxscore/30038 :: Box Score
+A /sports/softball/stats/2026/ohio/boxscore/30039 :: Box Score
+A /sports/softball/stats/2026/robert-morris/boxscore/30040 :: Box Score
+A /sports/softball/stats/2026/western-carolina/boxscore/30041 :: Box Score
+A /sports/softball/stats/2026/north-dakota/boxscore/30042 :: Box Score
+A /sports/softball/stats/2026/saint-peter-s/boxscore/30043 :: Box Score
+A /sports/softball/stats/2026/saint-peter-s/boxscore/30044 :: Box Score
+A /sports/softball/stats/2026/saint-peter-s/boxscore/30045 :: Box Score
+A /sports/softball/stats/2026/lehigh/boxscore/30046 :: Box Score
+A /sports/softball/stats/2026/dartmouth/boxscore/30047 :: Box Score
+A /sports/softball/stats/2026/dartmouth/boxscore/30048 :: Box Score
+A /sports/softball/stats/2026/dartmouth/boxscore/30049 :: Box Score
+A /sports/softball/stats/2026/cornell/boxscore/30050 :: Box Score
+A /sports/softball/stats/2026/cornell/boxscore/30051 :: Box Score
+A /sports/softball/stats/2026/cornell/boxscore/30052 :: Box Score
+A /sports/softball/stats/2026/rider/boxscore/30053 :: Box Score
+A /sports/softball/stats/2026/yale/boxscore/30054 :: Box Score
+A /sports/softball/stats/2026/yale/boxscore/30055 :: Box Score
+A /sports/softball/stats/2026/yale/boxscore/30056 :: Box Score
+A /sports/softball/stats/2026/monmouth/boxscore/30057 :: Box Score
+A /sports/softball/stats/2026/princeton/boxscore/30058 :: Box Score
+SCRIPT type=text/javascript id=None len=2170 :: 
+  window.__gpp_addFrame=function(e){if(!window.frames[e]){if(document.body){var t=document.createElement('iframe');t.style.cssText='display:none',t.name=e,document.body.appendChild(t)}else window.setTimeout(window.__gppaddFrame,10,e)}},window.__gpp_stub=function(){var e=arguments;if(__gpp.queue=__gpp.queue||[],!e.length)return __gpp.queue;var t=e[0],a=e.length>1?e[1]:null,n=e.length>2?e[2]:null;
+SCRIPT type=application/ld+json id=None len=35321 :: [{"@context":"https://schema.org/","name":"University of Pennsylvania Vs Western Carolina","url":null,"homeTeam":{"@type":"SportsTeam","sameAs":null,"name":"University of Pennsylvania"},"awayTeam":{"@type":"SportsTeam","sameAs":null,"name":"Western Carolina"},"startDate":"2026-02-13T10:00:00","endDate":"2026-02-13T10:00:00","eventStatus":null,"location":{"sameAs":null,"image":null,"@type":"Place",
+SCRIPT type=None id=None len=2438 ::  
+                Date.prototype.to_iso_with_offset = function() {
+                    var time_zone_offset = -this.getTimezoneOffset(),
+                        time_zone_diff = time_zone_offset >= 0 ? '+' : '-',
+                        pad = function(num) {
+                            var norm = Math.floor(Math.abs(num));
+                            return (norm < 10 ? '0' : '') + norm;
+  
+SCRIPT type=None id=None len=33652 :: 
+    var obj = {"start":0,"count":10,"name":"slider","sport_id":null,"count_breakpoints":null,"css_class":"","pinned_id":"","extra":{"school_name":"University of Pennsylvania"},"context":null,"dummy":false,"type":"events","id":"dd56d5b9-a105-4ff3-b3a4-81dec1ddc88d","data":[{"id":30062,"game_pregame_story_id":null,"game_postgame_story_id":null,"date":"2026-04-18T12:30:00","end_date":null,"date_utc
+SCRIPT type=None id=None len=344496 :: 
+    var obj = {"start":0,"count":10,"name":"main-nav","sport_id":null,"count_breakpoints":null,"css_class":"","pinned_id":"","extra":{"watch_badge":false},"context":null,"dummy":false,"type":"main-navigation","id":"9c846684-f949-4f53-8e50-32e243c1e368","data":[{"id":2,"title":"Teams","rank":1,"url":"","open_in_new_window":false,"include_social_media":true,"include_schedule_roster_news":true,"inc
+SCRIPT type=None id=None len=33650 :: 
+    var obj = {"start":0,"count":10,"name":"list","sport_id":null,"count_breakpoints":null,"css_class":"","pinned_id":"","extra":{"school_name":"University of Pennsylvania"},"context":null,"dummy":false,"type":"events","id":"490c2462-eeb2-46ab-88a6-5f18880182f8","data":[{"id":30062,"game_pregame_story_id":null,"game_postgame_story_id":null,"date":"2026-04-18T12:30:00","end_date":null,"date_utc":
+SCRIPT type=None id=None len=11210 :: 
+    var obj = {"start":0,"count":10,"name":"sports-nav","sport_id":null,"count_breakpoints":null,"css_class":"","pinned_id":"","extra":{"sport":{"id":17,"title":"Softball","abbreviation":"SOFT","shortname":"softball","short_title":"SOFT","global_sport_id":null,"non_sport":false,"show_at_vs":false,"global_sport_shortname":"softball","gender":null,"youtube":"","facebook":"https://www.facebook.com/
+SCRIPT type=None id=None len=13907 :: 
+
+        var sport_id = 17;
+        var sport_short_name = "softball";
+        var schedule_id = 3122;
+        if (location.search.indexOf('?grid=true') >= 0) {
+            if (schedule_id !== 0)
+                $('.sidearm-schedule-select-schedule select').val('/sports/softball/schedule/2026?grid=true');
+            else
+                $('.sidearm-schedule-select-schedule select').find
+SCRIPT type=None id=None len=2327 :: 
+          function setPoliteIndexCookie(id) {
+              let date = new Date();
+              date.setDate(date.getDate() + 30);
+              document.cookie = 'c-polite-popup--index-' + id + '=true; expires=' + date.toUTCString()
+
+          }
+
+          function newIndexVisit(id) {
+              if (document.cookie.split(';').filter((item) => item.trim().startsWith('c-polite-popup--
+SCRIPT type=text/html id=template-search len=2883 :: <div class="component c-search c-search--overlay" role="search" data-bind="
+    focusTrapWithin: '.c-search__overlay', 
+    css:{ 
+        'is-open': toggled() 
+    }">
+    <button tabindex="0" class="c-search__toggle" aria-label="Toggle search form" data-bind=" 
+    click: toggleSearch,
+    attr: { 
+        'aria-expanded': toggled() ? 'true' : 'false',
+    }, 
+    css: { 
+        'is-
+SCRIPT type=None id=None len=2405 :: 
+                document.addEventListener('click', function(e) {
+                    if (e.target && e.target.classList.contains('sidearm-accessible-slick-pause-all')) {
+                        var button = e.target,
+                            paused = button.classList.contains('sidearm-paused'),
+                            slickSliders = document.querySelectorAll('.slick-initialized'),
+  
+GAME Scheduled Games Lowcountry Classic Feb 13 (Fri) 10:00 AM vs Western Carolina Box Score Recap Box Score (PDF) Charleston, S.C. L, 3-13 Box Score Recap Box Score (PDF) History Hide/Show Additional Information For Western Carolina - February 13, 2026 Feb 13 (Fri) 12:30 PM vs Massachusetts Box Score Recap Box Score (PDF) Charleston, S.C. W, 7-5 Box Score Recap Box Score (PDF) History Hide/Show Additio
+GAMEHTML <section aria-labelledby="heading_scheduled_games" class="sidearm-schedule-games" data-bind="stopBindings: true"> <h3 class="a11y-hide" id="heading_scheduled_games">Scheduled Games</h3> <ul class="sidearm-schedule-games-container"> <li> <div class="sidearm-schedule-tournament" style="border-color: #990000; "> <p style="background-color: #990000"> Lowcountry Classic </p> <ul> <li "="" aria-live="polite" aria-relevant="additions" class="sidearm-schedule-game sidearm-schedule-neutral-game tourney upcoming-game L sidearm-schedule-game-completed" data-bind="click: toggleGame" data-game-id="30027" data-game-opponent-id="194" data-sport-id="17"> <div class="sidearm-schedule-game-row flex flex-wrap flex-align-center row"> <div class="sidearm-schedule-game-opponent flex flex-align-center x-large-5 medium-8 x-small-12 full columns"> <div class="sidearm-schedule-game-opponent-logo noprint"> <img alt="Western Carolina University Logo" class="lazyload" data-src="/images/logos/Western_Carolina_PNG.png?width=80&amp;height=80&amp;mode=max"/> </div> <div class="sidearm-schedule-game-opponent-details flex-item-1"> <div class="flex flex-justify-between"> <div class="sidearm-schedule-game-opponent-date flex-item-1"> <span>Feb 13 (Fri)</span> <span>10:00 AM</span> </div> <div class="sidearm-schedule-game-conference-conference flex flex-inline noprint"> </div> </div> <div class="sidearm-schedule-game-opponent-text"> <span class="sidearm-schedule-game-conference-vs flex flex-inline"> <span class="s
+GAME Lowcountry Classic Feb 13 (Fri) 10:00 AM vs Western Carolina Box Score Recap Box Score (PDF) Charleston, S.C. L, 3-13 Box Score Recap Box Score (PDF) History Hide/Show Additional Information For Western Carolina - February 13, 2026 Feb 13 (Fri) 12:30 PM vs Massachusetts Box Score Recap Box Score (PDF) Charleston, S.C. W, 7-5 Box Score Recap Box Score (PDF) History Hide/Show Additional Information 
+GAMEHTML <ul class="sidearm-schedule-games-container"> <li> <div class="sidearm-schedule-tournament" style="border-color: #990000; "> <p style="background-color: #990000"> Lowcountry Classic </p> <ul> <li "="" aria-live="polite" aria-relevant="additions" class="sidearm-schedule-game sidearm-schedule-neutral-game tourney upcoming-game L sidearm-schedule-game-completed" data-bind="click: toggleGame" data-game-id="30027" data-game-opponent-id="194" data-sport-id="17"> <div class="sidearm-schedule-game-row flex flex-wrap flex-align-center row"> <div class="sidearm-schedule-game-opponent flex flex-align-center x-large-5 medium-8 x-small-12 full columns"> <div class="sidearm-schedule-game-opponent-logo noprint"> <img alt="Western Carolina University Logo" class="lazyload" data-src="/images/logos/Western_Carolina_PNG.png?width=80&amp;height=80&amp;mode=max"/> </div> <div class="sidearm-schedule-game-opponent-details flex-item-1"> <div class="flex flex-justify-between"> <div class="sidearm-schedule-game-opponent-date flex-item-1"> <span>Feb 13 (Fri)</span> <span>10:00 AM</span> </div> <div class="sidearm-schedule-game-conference-conference flex flex-inline noprint"> </div> </div> <div class="sidearm-schedule-game-opponent-text"> <span class="sidearm-schedule-game-conference-vs flex flex-inline"> <span class="sidearm-schedule-game-away">vs</span> </span> <div class="sidearm-schedule-game-opponent-name"> <a aria-label="Western Carolina on February 13 10:00 AM" href="http://www.catamountsports.c
+GAME Feb 13 (Fri) 10:00 AM vs Western Carolina Box Score Recap Box Score (PDF) Charleston, S.C. L, 3-13 Box Score Recap Box Score (PDF) History Hide/Show Additional Information For Western Carolina - February 13, 2026
+GAMEHTML <li "="" aria-live="polite" aria-relevant="additions" class="sidearm-schedule-game sidearm-schedule-neutral-game tourney upcoming-game L sidearm-schedule-game-completed" data-bind="click: toggleGame" data-game-id="30027" data-game-opponent-id="194" data-sport-id="17"> <div class="sidearm-schedule-game-row flex flex-wrap flex-align-center row"> <div class="sidearm-schedule-game-opponent flex flex-align-center x-large-5 medium-8 x-small-12 full columns"> <div class="sidearm-schedule-game-opponent-logo noprint"> <img alt="Western Carolina University Logo" class="lazyload" data-src="/images/logos/Western_Carolina_PNG.png?width=80&amp;height=80&amp;mode=max"/> </div> <div class="sidearm-schedule-game-opponent-details flex-item-1"> <div class="flex flex-justify-between"> <div class="sidearm-schedule-game-opponent-date flex-item-1"> <span>Feb 13 (Fri)</span> <span>10:00 AM</span> </div> <div class="sidearm-schedule-game-conference-conference flex flex-inline noprint"> </div> </div> <div class="sidearm-schedule-game-opponent-text"> <span class="sidearm-schedule-game-conference-vs flex flex-inline"> <span class="sidearm-schedule-game-away">vs</span> </span> <div class="sidearm-schedule-game-opponent-name"> <a aria-label="Western Carolina on February 13 10:00 AM" href="http://www.catamountsports.com" target="_blank">Western Carolina</a> </div> </div> <div class="sidearm-schedule-game-links show-on-medium-only"> <ul class="noprint"> <li class="sidearm-schedule-game-links-boxscore"><a ar
+GAME Feb 13 (Fri) 10:00 AM vs Western Carolina Box Score Recap Box Score (PDF) Charleston, S.C. L, 3-13 Box Score Recap Box Score (PDF) History
+GAMEHTML <div class="sidearm-schedule-game-row flex flex-wrap flex-align-center row"> <div class="sidearm-schedule-game-opponent flex flex-align-center x-large-5 medium-8 x-small-12 full columns"> <div class="sidearm-schedule-game-opponent-logo noprint"> <img alt="Western Carolina University Logo" class="lazyload" data-src="/images/logos/Western_Carolina_PNG.png?width=80&amp;height=80&amp;mode=max"/> </div> <div class="sidearm-schedule-game-opponent-details flex-item-1"> <div class="flex flex-justify-between"> <div class="sidearm-schedule-game-opponent-date flex-item-1"> <span>Feb 13 (Fri)</span> <span>10:00 AM</span> </div> <div class="sidearm-schedule-game-conference-conference flex flex-inline noprint"> </div> </div> <div class="sidearm-schedule-game-opponent-text"> <span class="sidearm-schedule-game-conference-vs flex flex-inline"> <span class="sidearm-schedule-game-away">vs</span> </span> <div class="sidearm-schedule-game-opponent-name"> <a aria-label="Western Carolina on February 13 10:00 AM" href="http://www.catamountsports.com" target="_blank">Western Carolina</a> </div> </div> <div class="sidearm-schedule-game-links show-on-medium-only"> <ul class="noprint"> <li class="sidearm-schedule-game-links-boxscore"><a aria-label="Box score of Softball vs Western Carolina on February 13, 2026 at 10:00 AM" href="/sports/softball/stats/2026/western-carolina/boxscore/30027">Box Score</a></li> <li class="sidearm-schedule-game-links-recap"><a aria-label="Recap for Softball vs Western Caroli

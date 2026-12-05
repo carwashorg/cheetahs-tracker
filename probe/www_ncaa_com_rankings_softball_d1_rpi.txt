@@ -1,0 +1,2 @@
+URL https://www.ncaa.com/rankings/softball/d1/rpi
+ERROR https://www.ncaa.com/rankings/softball/d1/rpi returned HTTP 404

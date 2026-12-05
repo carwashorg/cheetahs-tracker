@@ -1,0 +1,103 @@
+URL https://www.bigeast.com/stats.aspx?path=softball&year=2026
+FINAL https://www.bigeast.com/stats.aspx?path=softball&year=2026 len=1072631
+TITLE 2026 Softball - Overall Statistics - Big East Conference
+TABLE 0 id=None class=['sidearm-table', 'highlight-column-hover'] caption=Overall Batting Stats
+  HDR Index | Team | AVG | G | AB | R | H | 2B | 3B | HR | RBI | TB | SLG% | BB | HBP | SO | GDP | OB% | SF | SH | SB-ATT | PO | A | E | FLD%
+  ROW  | Creighton | .314 | 58 | 1550 | 360 | 487 | 99 | 16 | 50 | 331 | 768 | .495 | 173 | 29 | 183 | 6 | 0.389 | 21 | 33 | 122-147 | 1138 | 394 | 42 | .973
+  LINK /teamstats.aspx?path=softball&year=2026&school=creighton
+  ROW  | St. John's | .307 | 55 | 1549 | 273 | 476 | 46 | 14 | 14 | 238 | 592 | .382 | 165 | 43 | 174 | 8 | 0.386 | 13 | 20 | 52-60 | 1101 | 320 | 66 | .956
+  LINK /teamstats.aspx?path=softball&year=2026&school=sju
+  ROW  | Butler | .299 | 46 | 1240 | 269 | 371 | 62 | 6 | 25 | 255 | 520 | .419 | 207 | 19 | 179 | 0 | 0.402 | 20 | 36 | 60-69 | 906 | 392 | 55 | .959
+  LINK /teamstats.aspx?path=softball&year=2026&school=butler
+TABLE 1 id=None class=['sidearm-table', 'highlight-column-hover'] caption=Overall Pitching Stats
+  HDR Index | Team | ERA | W-L | G | SHO | SV | IP | H | R | ER | BB | SO | 2B | 3B | HR | AB | B/AVG | WP | HBP | BK | SFA | SHA
+  ROW  | St. John's | 3.40 | 32-23 | 55 | 6 | 5 | 367.0 | 362 | 235 | 178 | 183 | 402-57 | 55 | 12 | 32 | 1454 | .249 | 14 | 39 | 0 | 14 | 19
+  LINK /teamstats.aspx?path=softball&year=2026&school=sju
+  ROW  | UConn | 4.45 | 32-27 | 59 | 6 | 12 | 376.1 | 425 | 276 | 239 | 179 | 266-53 | 78 | 12 | 39 | 1513 | .281 | 37 | 46 | 0 | 24 | 16
+  LINK /teamstats.aspx?path=softball&year=2026&school=uconn
+  ROW  | Providence | 4.47 | 29-20 | 49 | 6 | 6 | 313.1 | 353 | 251 | 200 | 166 | 226-48 | 56 | 9 | 37 | 1253 | .282 | 26 | 36 | 0 | 21 | 22
+  LINK /teamstats.aspx?path=softball&year=2026&school=providence
+TABLE 2 id=None class=['sidearm-table', 'highlight-column-hover'] caption=Overall Field Stats
+  HDR Index | Team | C | PO | A | E | FLD% | DP | SBA | CSB | SBA% | PB | CI
+  ROW  | Creighton | 1574 | 1138 | 394 | 42 | .973 | 21 | 31 | 11 | .738 | 7 | 0
+  LINK /teamstats.aspx?path=softball&year=2026&school=creighton
+  ROW  | UConn | 1546 | 1129 | 363 | 54 | .965 | 16 | 46 | 7 | .868 | 13 | 0
+  LINK /teamstats.aspx?path=softball&year=2026&school=uconn
+  ROW  | Villanova | 1420 | 995 | 370 | 55 | .961 | 11 | 53 | 12 | .815 | 4 | 0
+  LINK /teamstats.aspx?path=softball&year=2026&school=nova
+TABLE 3 id=None class=['sidearm-table', 'highlight-column-hover'] caption=Individual Hitting Stats
+  HDR Index | Player | AVG | OPS | GP-GS | AB | R | H | 2B | 3B | HR | RBI | TB | SLG% | BB | HBP | SO | GDP | OB% | SF | SH | SB-ATT
+  ROW  | Makena Alexander (Butler) | .430 | 1.414 | 46-46 | 128 | 31 | 55 | 10 | 2 | 14 | 59 | 111 | .867 | 36 | 2 | 21 | 0 | 0.547 | 4 | 5 | 1-1
+  ROW  | Hailey Conger (Butler) | .410 | 1.083 | 46-46 | 139 | 55 | 57 | 11 | 1 | 2 | 42 | 76 | .547 | 37 | 2 | 14 | 0 | 0.536 | 1 | 2 | 13-13
+  ROW  | Jolie Adams (DePaul) | .403 | .968 | 44-44 | 134 | 31 | 54 | 8 | 3 | 1 | 19 | 71 | .530 | 9 | 0 | 18 | 0 | 0.438 | 1 | 4 | 6-7
+TABLE 4 id=None class=['sidearm-table', 'highlight-column-hover'] caption=Individual Pitching Stats
+  HDR Index | Player | ERA | W | L | GS | CG | SHO | SV | IP | H | R | ER | BB | SO | KL | 2B | 3B | HR | AB | B/AVG | WP | HBP | BK
+  ROW  | Ana Serafink (St. John's) | 2.72 | 17 | 12 | 25 | 21 | 2-0 | 5 | 195.1 | 171 | 100 | 76 | 107 | 279 | 43 | 20 | 7 | 14 | 755 | .226 | 9 | 12 | 0
+  ROW  | Walter, Jess (UConn) | 3.47 | 9 | 8 | 20 | 3 | 0-1 | 9 | 131.0 | 134 | 74 | 65 | 35 | 79 | 14 | 26 | 1 | 16 | 521 | .257 | 9 | 10 | 0
+  ROW  | Emily Collins (Georgetown) | 3.54 | 3 | 6 | 10 | 2 | 1-0 | 0 | 59.1 | 68 | 36 | 30 | 34 | 47 | 11 | 11 | 3 | 3 | 241 | .282 | 3 | 3 | 0
+TABLE 5 id=None class=['sidearm-table', 'highlight-column-hover'] caption=Individual Fielding Stats
+  HDR Index | Player | C | PO | A | E | FLD% | DP | SBA | CSB | SBA% | PB | CI
+  ROW  | Ella Dalton (Creighton) | 133 | 128 | 5 | 0 | 1.000 | 1 | 0 | 0 | .000 | 0 | 0
+  ROW  | Avery Barnard (Creighton) | 114 | 109 | 5 | 0 | 1.000 | 1 | 0 | 0 | .000 | 0 | 0
+  ROW  | Mahnken, Ava (Villanova) | 110 | 94 | 16 | 0 | 1.000 | 0 | 26 | 7 | .788 | 2 | 0
+TABLE 6 id=None class=['sidearm-table', 'sidearm-table-caption-as-thead'] caption=Batting Average
+  HDR  | Makena Alexander (BUTLER) | .430
+  ROW  | Hailey Conger (BUTLER) | .410
+  ROW  | Jolie Adams (DPU) | .403
+  ROW  | Dunn, Cameron (PC) | .403
+TABLE 7 id=None class=['sidearm-table', 'sidearm-table-caption-as-thead'] caption=Slugging Percentage
+  HDR  | Makena Alexander (BUTLER) | .867
+  ROW  | Dayanara Campos (GU) | .825
+  ROW  | Petteys, Cat (CONN) | .817
+  ROW  | Dunn, Cameron (PC) | .813
+TABLE 8 id=None class=['sidearm-table', 'sidearm-table-caption-as-thead'] caption=On Base Percentage
+  HDR  | Makena Alexander (BUTLER) | 0.547
+  ROW  | Hailey Conger (BUTLER) | 0.536
+  ROW  | Dayanara Campos (GU) | 0.534
+  ROW  | Dunn, Cameron (PC) | 0.519
+TABLE 9 id=None class=['sidearm-table', 'sidearm-table-caption-as-thead'] caption=On Base + Slugging PCT (OPS)
+  HDR  | Makena Alexander (BUTLER) | 1.414
+  ROW  | Dayanara Campos (GU) | 1.359
+  ROW  | Dunn, Cameron (PC) | 1.332
+  ROW  | Petteys, Cat (CONN) | 1.262
+TABLE 10 id=None class=['sidearm-table', 'sidearm-table-caption-as-thead'] caption=Runs Scored
+  HDR  | Petteys, Cat (CONN) | 62
+  ROW  | Hailey Conger (BUTLER) | 55
+  ROW  | Ring, Savann (CONN) | 49
+  ROW  | Kibling, Kai (CONN) | 46
+TABLE 11 id=None class=['sidearm-table', 'sidearm-table-caption-as-thead'] caption=Hits
+  HDR  | Jess Bianco (STJOHNSN) | 75
+  ROW  | Petteys, Cat (CONN) | 74
+  ROW  | Ring, Savann (CONN) | 72
+  ROW  | Slade, London (STJOHNSN) | 68
+TABLE 12 id=None class=['sidearm-table', 'sidearm-table-caption-as-thead'] caption=Runs Batted In
+  HDR  | Petteys, Cat (CONN) | 61
+  ROW  | Breslin, Kai (CONN) | 59
+  ROW  | Makena Alexander (BUTLER) | 59
+  ROW  | Tara Vandewater (CU) | 58
+TABLE 13 id=None class=['sidearm-table', 'sidearm-table-caption-as-thead'] caption=Doubles
+  HDR  | Zoey Greenwood (CU) | 18
+  ROW  | Petteys, Cat (CONN) | 15
+  ROW  | Morgan Rogers (DPU) | 15
+  ROW  | Ring, Savann (CONN) | 14
+A /stats.aspx?path=softball&year=2026&conf=true :: Conference Only Stats
+A /teamstats.aspx?path=softball&year=2026&school=creighton :: Creighton
+A /teamstats.aspx?path=softball&year=2026&school=sju :: St. John's
+A /teamstats.aspx?path=softball&year=2026&school=butler :: Butler
+A /teamstats.aspx?path=softball&year=2026&school=providence :: Providence
+A /teamstats.aspx?path=softball&year=2026&school=uconn :: UConn
+A /teamstats.aspx?path=softball&year=2026&school=depaul :: DePaul
+A /teamstats.aspx?path=softball&year=2026&school=g-town :: Georgetown
+A /teamstats.aspx?path=softball&year=2026&school=shu :: Seton Hall
+A /teamstats.aspx?path=softball&year=2026&school=nova :: Villanova
+SCRIPT type=text/javascript id=None len=2170 :: 
+  window.__gpp_addFrame=function(e){if(!window.frames[e]){if(document.body){var t=document.createElement('iframe');t.style.cssText='display:none',t.name=e,document.body.appendChild(t)}else window.setTimeout(window.__gppaddFrame,10,e)}},window.__gpp_stub=function(){var e=arguments;if(__gpp.queue=__gpp.queue||[],!e.length)return __gpp.queue;var t=e[0],a=e.length>1?e[1]:null,n=e.length>2?e[2]:null;
+SCRIPT type=None id=None len=80524 :: 
+
+    var component = {"type":"main-navigation","id":"d3d89b69-9044-4266-8d2e-6c9a50e56587","data":[{"title":"Sports","rank":1,"url":"","open_in_new_window":false,"class_name":null,"include_schedule_standings_stats_news":true,"items":[{"id":3415,"title":"Men's Sports","rank":1,"column":1,"url":"","separator":true,"has_stats_link":false,"stats_link":null,"sport":{"id":0,"title":null,"abbreviation
+SCRIPT type=None id=None len=5901 :: 
+
+    var component = {"type":"sport-navigation","id":"9be06672-8a60-4487-a1d4-b7157b159597","data":[{"id":0,"title":"Softball","rank":0,"column":0,"url":"/index.aspx?path=softball","separator":false,"has_stats_link":false,"stats_link":null,"sport":null,"open_in_new_window":false,"class_name":"sport-home","social_media_links":null,"schedule_standings_stats_news":null,"items":null},{"id":135,"tit
+SCRIPT type=None id=None len=9061 :: 
+
+    var component = {"type":"members","id":"79f0bf87-0c0a-4d65-84fd-281d799da8cc","data":[{"id":1,"title":"Butler University","short_display":"Butler","schedule_display":"Butler","abbreviation":"BUTLER","shortname":"butler","mascot":null,"facebook_page":null,"twitter_username":null,"instagram_username":null,"snapchat_username":null,"edu_website":"https://www.butler.edu/","athletics_website":"h

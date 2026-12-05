@@ -1,0 +1,80 @@
+URL https://gocreighton.com/sports/softball/schedule/2026
+FINAL https://gocreighton.com/sports/softball/schedule/2026 len=1352614
+TITLE 2026 Softball Schedule - Creighton University Athletics
+A /calendar :: Creighton Calendar
+A /sports/softball/schedule :: Schedule
+A /sports/2015/10/24/SB_stats :: Stats
+A /sports/softball/schedule/text/2026 :: Text Only
+A /sports/softball/stats/2026/central-arkansas/boxscore/16639 :: Box Score
+A /sports/softball/stats/2026/sam-houston/boxscore/16641 :: Box Score
+A /sports/softball/stats/2026/central-arkansas/boxscore/16642 :: Box Score
+A /sports/softball/stats/2026/sam-houston/boxscore/16643 :: Box Score
+A /sports/softball/stats/2026/south-dakota/boxscore/16644 :: Box Score
+A /sports/softball/stats/2026/coastal-carolina/boxscore/16646 :: Box Score
+A /sports/softball/stats/2026/utah-valley/boxscore/16645 :: Box Score
+A /sports/softball/stats/2026/drake/boxscore/16647 :: Box Score
+A /sports/softball/stats/2026/utah-valley/boxscore/16648 :: Box Score
+A /sports/softball/stats/2026/-17-arizona/boxscore/16649 :: Box Score
+A /sports/softball/stats/2026/south-dakota/boxscore/16650 :: Box Score
+A /sports/softball/stats/2026/ut-arlington/boxscore/16651 :: Box Score
+A /sports/softball/stats/2026/wichita-state/boxscore/16652 :: Box Score
+A /sports/softball/stats/2026/wichita-state/boxscore/16653 :: Box Score
+A /sports/softball/stats/2026/ut-arlington/boxscore/16654 :: Box Score
+A /sports/softball/stats/2026/northern-colorado/boxscore/16655 :: Box Score
+A /sports/softball/stats/2026/northern-colorado/boxscore/16656 :: Box Score
+A /sports/softball/stats/2026/northern-colorado/boxscore/16657 :: Box Score
+A /sports/softball/stats/2026/colorado-state/boxscore/16658 :: Box Score
+A /sports/softball/stats/2026/colorado-state/boxscore/16659 :: Box Score
+A /sports/softball/stats/2026/seton-hall/boxscore/16660 :: Box Score
+A /sports/softball/stats/2026/seton-hall/boxscore/16661 :: Box Score
+A /sports/softball/stats/2026/seton-hall/boxscore/16662 :: Box Score
+A /sports/softball/stats/2026/kansas-city/boxscore/16787 :: Box Score
+A /sports/softball/stats/2026/kansas-city/boxscore/16663 :: Box Score
+A /sports/softball/stats/2026/providence/boxscore/16640 :: Box Score
+A /sports/softball/stats/2026/providence/boxscore/16664 :: Box Score
+A /sports/softball/stats/2026/providence/boxscore/16665 :: Box Score
+A /sports/softball/stats/2026/iowa-state/boxscore/16666 :: Box Score
+A /sports/softball/stats/2026/villanova/boxscore/16667 :: Box Score
+A /sports/softball/stats/2026/villanova/boxscore/16668 :: Box Score
+A /sports/softball/stats/2026/villanova/boxscore/16669 :: Box Score
+A /sports/softball/stats/2026/omaha/boxscore/16670 :: Box Score
+A /sports/softball/stats/2026/seattle/boxscore/16796 :: Box Score
+A /sports/softball/stats/2026/seattle/boxscore/16797 :: Box Score
+A /sports/softball/stats/2026/seattle/boxscore/16798 :: Box Score
+A /sports/softball/stats/2026/nebraska/boxscore/16671 :: Box Score
+A /sports/softball/stats/2026/butler/boxscore/16672 :: Box Score
+A /sports/softball/stats/2026/butler/boxscore/16674 :: Box Score
+A /sports/softball/stats/2026/butler/boxscore/16673 :: Box Score
+A /sports/softball/stats/2026/drake/boxscore/16676 :: Box Score
+A /sports/softball/stats/2026/georgetown/boxscore/16677 :: Box Score
+A /sports/softball/stats/2026/georgetown/boxscore/16678 :: Box Score
+A /sports/softball/stats/2026/georgetown/boxscore/16679 :: Box Score
+A /sports/softball/stats/2026/st-john-s/boxscore/16680 :: Box Score
+A /sports/softball/stats/2026/st-john-s/boxscore/16681 :: Box Score
+A /sports/softball/stats/2026/st-john-s/boxscore/16682 :: Box Score
+A /sports/softball/stats/2026/connecticut/boxscore/16683 :: Box Score
+A /sports/softball/stats/2026/connecticut/boxscore/16684 :: Box Score
+A /sports/softball/stats/2026/connecticut/boxscore/16685 :: Box Score
+A /sports/softball/stats/2026/omaha/boxscore/16686 :: Box Score
+A /sports/softball/stats/2026/depaul/boxscore/16687 :: Box Score
+A /sports/softball/stats/2026/depaul/boxscore/16688 :: Box Score
+A /sports/softball/stats/2026/depaul/boxscore/16689 :: Box Score
+A /sports/softball/stats/2026/-2-connecticut/boxscore/16690 :: Box Score
+A /sports/softball/stats/2026/-1-providence/boxscore/16830 :: Box Score
+A /sports/softball/stats/2026/-4-butler/boxscore/16831 :: Box Score
+A /sports/softball/stats/2026/-2-uconn/boxscore/16832 :: Box Score
+A /sports/softball/stats/2026/-2-uconn/boxscore/16833 :: Box Score
+A /api/v2/promotions/20/click?redirect=%2ffacilities :: , Opens in new window
+A /api/v2/promotions/21/click?redirect=%2fsports%2f2015%2f10%2f25%2fMkt_1025155727.aspx%3fid%3d44 :: , Opens in new window
+A /api/v2/promotions/22/click?redirect=https%3a%2f%2fgetvozzi.com%2fopt-in%2fvxkdy :: , Opens in new window
+SCRIPT type=None id=airgap-GPP len=2164 :: window.__gpp_addFrame=function(e){if(!window.frames[e]){if(document.body){var t=document.createElement("iframe");t.style.cssText="display:none",t.name=e,document.body.appendChild(t)}else window.setTimeout(window.__gppaddFrame,10,e)}},window.__gpp_stub=function(){var e=arguments;if(__gpp.queue=__gpp.queue||[],!e.length)return __gpp.queue;var t=e[0],a=e.length>1?e[1]:null,n=e.length>2?e[2]:null;if("
+SCRIPT type=None id=None len=2080 :: window.__NUXT__={};window.__NUXT__.config={public:{siteConfig:{debug:false,proxied:["/watch","/galleries","/"],aws:{baseUrl:"https://dxbhsrqyrr690.cloudfront.net",bucket:"sidearm.nextgen.sites",folderPath:"creighton.sidearmsports.com"},bucket:"https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/creighton.sidearmsports.com",cdnPath:"https://godeacs.com/",imagesCdnPath:"https://images.sidearm
+SCRIPT type=application/json id=__NUXT_DATA__ len=344597 :: [["ShallowReactive",1],{"data":2,"state":4,"once":8,"_errors":9,"serverRendered":11,"path":12,"pinia":13},["ShallowReactive",3],{},["Reactive",5],{"$sviewportState":6,"$sviewType":7},"sm","list",["Set"],["ShallowReactive",10],{},true,"\u002Fsports\u002Fsoftball\u002Fschedule\u002F2026",["Reactive",14],{"site-config":15,"layout":160,"tracking-tags":161,"sports":163,"schedule":531,"ads-config":3179,
+GAME vs Central Arkansas Huntsville, Texas Bearkat Classic W, 5-4 Feb 6 (Fri) 1:30 PM Box Score Recap History Game Info
+GAMEHTML <div class="s-game-card s-game-card--standard bg-theme-background-light shadow-level-1 @container/s-game-card-standard w-full rounded-[10px]" compact="false" data-test-id="s-game-card-standard__root" data-v-4f34bf8f="" role="group"><div class="s-game-card__header border-theme-border-light w-full overflow-hidden border rounded-[10px]" data-v-4f34bf8f=""><div class="s-game-card__header-inner-top flex w-full flex-row" data-v-4f34bf8f=""><div class="s-game-card__header-inner-top-inner flex w-full flex-row items-center border-primary @[1024px]/s-game-card-standard:flex-nowrap flex-wrap @[704px]/s-game-card-standard:justify-start @[704px]/s-game-card-standard:border-t-0 @[704px]/s-game-card-standard:border-l-[10px] @[704px]/s-game-card-standard:p-[32px] justify-center border-t-[10px] px-[16px] py-[32px]" data-v-4f34bf8f=""><!-- --><div class="s-game-card__header__team flex items-center @[704px]/s-game-card-standard:mb-0 @[704px]/s-game-card-standard:w-auto @[704px]/s-game-card-standard:flex-nowrap @[704px]/s-game-card-standard:justify-start mb-[16px] w-full flex-wrap justify-center @[1024px]/s-game-card-standard:mr-[16px]" data-v-4f34bf8f=""><div class="s-game-card__header__team-logo relative h-[60px] w-[60px] @[704px]/s-game-card-standard:mb-0 @[704px]/s-game-card-standard:mr-[16px] mb-[16px] mr-0" data-test-id="s-game-card-standard__header-team-logo" data-v-4f34bf8f=""><!--[--><a aria-label="Central Arkansas Website" data-s-nav-link="" data-test-id="s-game-card-opponent-logo__lin
+GAME vs Central Arkansas Huntsville, Texas Bearkat Classic W, 5-4 Feb 6 (Fri) 1:30 PM Box Score Recap History Game Info
+GAMEHTML <div class="s-game-card__header border-theme-border-light w-full overflow-hidden border rounded-[10px]" data-v-4f34bf8f=""><div class="s-game-card__header-inner-top flex w-full flex-row" data-v-4f34bf8f=""><div class="s-game-card__header-inner-top-inner flex w-full flex-row items-center border-primary @[1024px]/s-game-card-standard:flex-nowrap flex-wrap @[704px]/s-game-card-standard:justify-start @[704px]/s-game-card-standard:border-t-0 @[704px]/s-game-card-standard:border-l-[10px] @[704px]/s-game-card-standard:p-[32px] justify-center border-t-[10px] px-[16px] py-[32px]" data-v-4f34bf8f=""><!-- --><div class="s-game-card__header__team flex items-center @[704px]/s-game-card-standard:mb-0 @[704px]/s-game-card-standard:w-auto @[704px]/s-game-card-standard:flex-nowrap @[704px]/s-game-card-standard:justify-start mb-[16px] w-full flex-wrap justify-center @[1024px]/s-game-card-standard:mr-[16px]" data-v-4f34bf8f=""><div class="s-game-card__header__team-logo relative h-[60px] w-[60px] @[704px]/s-game-card-standard:mb-0 @[704px]/s-game-card-standard:mr-[16px] mb-[16px] mr-0" data-test-id="s-game-card-standard__header-team-logo" data-v-4f34bf8f=""><!--[--><a aria-label="Central Arkansas Website" data-s-nav-link="" data-test-id="s-game-card-opponent-logo__link" href="http://www.ucasports.com/" rel="noopener noreferrer" target="_blank" title="Central Arkansas"><!--[--><picture data-test-id="s-image-resized__root"><!--[--><!--[--><!--[--><source data-test-id="s-image-resized__source-item-
+GAME vs Central Arkansas Huntsville, Texas Bearkat Classic W, 5-4 Feb 6 (Fri) 1:30 PM Box Score Recap History
+GAMEHTML <div class="s-game-card__header-inner-top flex w-full flex-row" data-v-4f34bf8f=""><div class="s-game-card__header-inner-top-inner flex w-full flex-row items-center border-primary @[1024px]/s-game-card-standard:flex-nowrap flex-wrap @[704px]/s-game-card-standard:justify-start @[704px]/s-game-card-standard:border-t-0 @[704px]/s-game-card-standard:border-l-[10px] @[704px]/s-game-card-standard:p-[32px] justify-center border-t-[10px] px-[16px] py-[32px]" data-v-4f34bf8f=""><!-- --><div class="s-game-card__header__team flex items-center @[704px]/s-game-card-standard:mb-0 @[704px]/s-game-card-standard:w-auto @[704px]/s-game-card-standard:flex-nowrap @[704px]/s-game-card-standard:justify-start mb-[16px] w-full flex-wrap justify-center @[1024px]/s-game-card-standard:mr-[16px]" data-v-4f34bf8f=""><div class="s-game-card__header__team-logo relative h-[60px] w-[60px] @[704px]/s-game-card-standard:mb-0 @[704px]/s-game-card-standard:mr-[16px] mb-[16px] mr-0" data-test-id="s-game-card-standard__header-team-logo" data-v-4f34bf8f=""><!--[--><a aria-label="Central Arkansas Website" data-s-nav-link="" data-test-id="s-game-card-opponent-logo__link" href="http://www.ucasports.com/" rel="noopener noreferrer" target="_blank" title="Central Arkansas"><!--[--><picture data-test-id="s-image-resized__root"><!--[--><!--[--><!--[--><source data-test-id="s-image-resized__source-item--webp" media="(min-width:0px)" srcset="https://images.sidearmdev.com/crop?url=https%3A%2F%2Fdxbhsrqyrr690.cloudfront.net%2F
+GAME vs Central Arkansas Huntsville, Texas Bearkat Classic W, 5-4 Feb 6 (Fri) 1:30 PM Box Score Recap History
+GAMEHTML <div class="s-game-card__header-inner-top-inner flex w-full flex-row items-center border-primary @[1024px]/s-game-card-standard:flex-nowrap flex-wrap @[704px]/s-game-card-standard:justify-start @[704px]/s-game-card-standard:border-t-0 @[704px]/s-game-card-standard:border-l-[10px] @[704px]/s-game-card-standard:p-[32px] justify-center border-t-[10px] px-[16px] py-[32px]" data-v-4f34bf8f=""><!-- --><div class="s-game-card__header__team flex items-center @[704px]/s-game-card-standard:mb-0 @[704px]/s-game-card-standard:w-auto @[704px]/s-game-card-standard:flex-nowrap @[704px]/s-game-card-standard:justify-start mb-[16px] w-full flex-wrap justify-center @[1024px]/s-game-card-standard:mr-[16px]" data-v-4f34bf8f=""><div class="s-game-card__header__team-logo relative h-[60px] w-[60px] @[704px]/s-game-card-standard:mb-0 @[704px]/s-game-card-standard:mr-[16px] mb-[16px] mr-0" data-test-id="s-game-card-standard__header-team-logo" data-v-4f34bf8f=""><!--[--><a aria-label="Central Arkansas Website" data-s-nav-link="" data-test-id="s-game-card-opponent-logo__link" href="http://www.ucasports.com/" rel="noopener noreferrer" target="_blank" title="Central Arkansas"><!--[--><picture data-test-id="s-image-resized__root"><!--[--><!--[--><!--[--><source data-test-id="s-image-resized__source-item--webp" media="(min-width:0px)" srcset="https://images.sidearmdev.com/crop?url=https%3A%2F%2Fdxbhsrqyrr690.cloudfront.net%2Fsidearm.nextgen.sites%2Fcreighton.sidearmsports.com%2Fimages%2Flogos%2Fv6.png&amp;w

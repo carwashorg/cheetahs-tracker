@@ -1,0 +1,2 @@
+URL https://www.ncaa.com/rankings/softball/d1/nfca-usa-softball
+ERROR https://www.ncaa.com/rankings/softball/d1/nfca-usa-softball returned HTTP 404

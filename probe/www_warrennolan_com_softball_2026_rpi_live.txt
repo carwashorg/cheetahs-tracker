@@ -1,0 +1,81 @@
+URL https://www.warrennolan.com/softball/2026/rpi-live
+FINAL https://www.warrennolan.com/softball/2026/rpi-live len=682808
+TITLE RPI (Live) 2026  College Softball | WarrenNolan.com
+TABLE 0 id=None class=['normal-grid', 'alternating-rows', 'stats-table'] caption=None
+  HDR RPI | Team | Record | SOS | NC Rec | NC RPI | NC SOS | Home | Road | Neutral | Q1 | Q2 | Q3 | Q4 | RPI Delta
+  ROW 1 | Oklahoma SEC (0-0) | 4-1 | 5 | 4-1 | 1 | 5 | 0-0 | 4-1 | 0-0 | 2-1 | 1-0 | 0-0 | 1-0 | +1
+  LINK /softball/2026/schedule/Oklahoma
+  ROW 2 | North Florida ASUN (0-0) | 3-0 | 19 | 3-0 | 2 | 20 | 3-0 | 0-0 | 0-0 | 1-0 | 2-0 | 0-0 | 0-0 | +33
+  LINK /softball/2026/schedule/North-Florida
+  ROW 3 | Mississippi State SEC (0-0) | 6-0 | 20 | 6-0 | 3 | 21 | 3-0 | 3-0 | 0-0 | 3-0 | 1-0 | 2-0 | 0-0 | +18
+  LINK /softball/2026/schedule/Mississippi-State
+A /softball/2026/rpi-live :: RPI
+A /softball/2026/sos-rpi :: Strength of Schedule
+A /softball/2026/stats :: Stats
+A /softball/2026/compare-rankings :: Ranking Comparison
+A /softball/2026/rpi-conference :: RPI - Conference Ranking
+A /softball/2026/rpi-nitty :: RPI - Nitty Gritty Report
+A /softball/2026/rpi-teamsheets :: RPI - Team Sheets
+A /softball/2026/rpi-predict :: Predicted RPI
+A /softball/2026/rpi-predict-nitty :: Predicted RPI - Nitty Gritty Report
+A /softball/2026/rpi-predict-teamsheets :: Predicted RPI - Team Sheets
+A /softball/2026/schedule/Oklahoma :: 
+A /softball/2026/schedule/North-Florida :: 
+A /softball/2026/schedule/Mississippi-State :: 
+A /softball/2026/schedule/Texas :: 
+A /softball/2026/schedule/Cal-State-Fullerton :: 
+A /softball/2026/schedule/Virginia :: 
+A /softball/2026/schedule/Radford :: 
+A /softball/2026/schedule/Texas-Tech :: 
+A /softball/2026/schedule/Washington :: 
+A /softball/2026/schedule/Omaha :: 
+A /softball/2026/schedule/Utah :: 
+A /softball/2026/schedule/Ole-Miss :: 
+A /softball/2026/schedule/Duke :: 
+A /softball/2026/schedule/Belmont :: 
+A /softball/2026/schedule/Florida :: 
+A /softball/2026/schedule/LSU :: 
+A /softball/2026/schedule/Arizona :: 
+A /softball/2026/schedule/Grand-Canyon :: 
+A /softball/2026/schedule/Long-Beach-State :: 
+A /softball/2026/schedule/Baylor :: 
+A /softball/2026/schedule/Arkansas :: 
+A /softball/2026/schedule/Appalachian-State :: 
+A /softball/2026/schedule/North-Carolina :: 
+A /softball/2026/schedule/Incarnate-Word :: 
+A /softball/2026/schedule/UC-Davis :: 
+A /softball/2026/schedule/Ohio-State :: 
+A /softball/2026/schedule/Oklahoma-State :: 
+A /softball/2026/schedule/Troy :: 
+A /softball/2026/schedule/Marshall :: 
+A /softball/2026/schedule/Delaware-State :: 
+A /softball/2026/schedule/Louisiana-Tech :: 
+A /softball/2026/schedule/FIU :: 
+A /softball/2026/schedule/Sacramento-State :: 
+A /softball/2026/schedule/Eastern-Illinois :: 
+A /softball/2026/schedule/Florida-State :: 
+A /softball/2026/schedule/Texas-AM :: 
+A /softball/2026/schedule/Alabama :: 
+A /softball/2026/schedule/Stetson :: 
+A /softball/2026/schedule/Columbia :: 
+A /softball/2026/schedule/Southern-Miss :: 
+A /softball/2026/schedule/Drexel :: 
+A /softball/2026/schedule/Georgia-State :: 
+A /softball/2026/schedule/FAU :: 
+A /softball/2026/schedule/San-Diego-State :: 
+A /softball/2026/schedule/Rutgers :: 
+A /softball/2026/schedule/Dayton :: 
+A /softball/2026/schedule/Penn-State :: 
+A /softball/2026/schedule/Tarleton-State :: 
+A /softball/2026/schedule/Tennessee :: 
+A /softball/2026/schedule/Virginia-Tech :: 
+A /softball/2026/schedule/McNeese :: 
+A /softball/2026/schedule/UCLA :: 
+A /softball/2026/schedule/Georgia :: 
+A /softball/2026/schedule/Coastal-Carolina :: 
+A /softball/2026/schedule/Northwestern :: 
+A /softball/2026/schedule/Arizona-State :: 
+A /softball/2026/schedule/Nebraska :: 
+A /softball/2026/schedule/Michigan :: 
+A /softball/2026/schedule/Buffalo :: 
+A /softball/2026/schedule/IU-Indianapolis :: 

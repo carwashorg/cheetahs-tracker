@@ -1,0 +1,179 @@
+URL https://bigwest.org/stats.aspx?path=softball&year=2026
+FINAL https://bigwest.org/stats.aspx?path=softball&year=2026 len=1591506
+TITLE 2026 Softball - Overall Statistics - The Big West
+TABLE 0 id=None class=['sidearm-table', 'highlight-column-hover'] caption=Overall Batting Stats
+  HDR Index | Team | AVG | G | AB | R | H | 2B | 3B | HR | RBI | TB | SLG% | BB | HBP | SO | GDP | OB% | SF | SH | SB-ATT | PO | A | E | FLD%
+  ROW  | Cal State Fullerton | .336 | 57 | 1508 | 332 | 507 | 78 | 6 | 49 | 293 | 744 | .493 | 131 | 29 | 177 | 6 | 0.395 | 20 | 41 | 104-134 | 1139 | 448 | 40 | .975
+  LINK /teamstats.aspx?path=softball&year=2026&school=csuf
+  ROW  | UC Santa Barbara | .326 | 57 | 1574 | 287 | 513 | 83 | 9 | 49 | 265 | 761 | .483 | 143 | 24 | 182 | 14 | 0.389 | 9 | 17 | 46-51 | 1104 | 391 | 66 | .958
+  LINK /teamstats.aspx?path=softball&year=2026&school=ucsb
+  ROW  | UC San Diego | .313 | 51 | 1350 | 276 | 423 | 61 | 12 | 41 | 263 | 631 | .467 | 120 | 37 | 180 | 10 | 0.381 | 17 | 27 | 30-44 | 969 | 378 | 49 | .965
+  LINK /teamstats.aspx?path=softball&year=2026&school=ucsd
+TABLE 1 id=None class=['sidearm-table', 'highlight-column-hover'] caption=Overall Pitching Stats
+  HDR Index | Team | ERA | W-L | G | SHO | SV | IP | H | R | ER | BB | SO | 2B | 3B | HR | AB | B/AVG | WP | HBP | BK | SFA | SHA
+  ROW  | Cal State Fullerton | 3.02 | 42-15 | 57 | 10 | 9 | 379.2 | 348 | 194 | 164 | 189 | 286-76 | 58 | 5 | 37 | 1442 | .241 | 18 | 35 | 0 | 14 | 13
+  LINK /teamstats.aspx?path=softball&year=2026&school=csuf
+  ROW  | Hawai'i | 3.25 | 30-20 | 50 | 12 | 0 | 327.0 | 337 | 182 | 152 | 97 | 186-49 | 68 | 10 | 35 | 1282 | .263 | 17 | 35 | 0 | 13 | 27
+  LINK /teamstats.aspx?path=softball&year=2026&school=hawaii
+  ROW  | UC Davis | 3.85 | 29-25 | 54 | 4 | 3 | 376.0 | 432 | 250 | 207 | 96 | 224-31 | 89 | 10 | 40 | 1507 | .287 | 22 | 36 | 0 | 16 | 38
+  LINK #
+TABLE 2 id=None class=['sidearm-table', 'highlight-column-hover'] caption=Overall Field Stats
+  HDR Index | Team | C | PO | A | E | FLD% | DP | SBA | CSB | SBA% | PB | CI
+  ROW  | Cal State Fullerton | 1627 | 1139 | 448 | 40 | .975 | 33 | 31 | 11 | .738 | 8 | 0
+  LINK /teamstats.aspx?path=softball&year=2026&school=csuf
+  ROW  | Hawai'i | 1350 | 981 | 332 | 37 | .973 | 15 | 32 | 7 | .821 | 4 | 0
+  LINK /teamstats.aspx?path=softball&year=2026&school=hawaii
+  ROW  | UC San Diego | 1396 | 969 | 378 | 49 | .965 | 21 | 59 | 12 | .831 | 13 | 1
+  LINK /teamstats.aspx?path=softball&year=2026&school=ucsd
+TABLE 3 id=None class=['sidearm-table', 'highlight-column-hover'] caption=Individual Hitting Stats
+  HDR Index | Player | AVG | OPS | GP-GS | AB | R | H | 2B | 3B | HR | RBI | TB | SLG% | BB | HBP | SO | GDP | OB% | SF | SH | SB-ATT
+  ROW  | Perez, Sarah (Cal State Fullerton) | .446 | .947 | 56-56 | 184 | 47 | 82 | 3 | 0 | 0 | 24 | 85 | .462 | 14 | 0 | 20 | 0 | 0.485 | 0 | 3 | 14-19
+  ROW  | Arbuckle, Tyla (UC San Diego) | .410 | .863 | 34-27 | 83 | 20 | 34 | 1 | 1 | 0 | 7 | 37 | .446 | 1 | 0 | 12 | 0 | 0.417 | 0 | 0 | 6-9
+  ROW  | McClinton, Colby (Cal State Fullerton) | .405 | 1.162 | 57-57 | 168 | 58 | 68 | 14 | 4 | 9 | 42 | 117 | .696 | 14 | 7 | 20 | 2 | 0.466 | 2 | 13 | 12-16
+TABLE 4 id=None class=['sidearm-table', 'highlight-column-hover'] caption=Individual Pitching Stats
+  HDR Index | Player | ERA | W | L | GS | CG | SHO | SV | IP | H | R | ER | BB | SO | KL | 2B | 3B | HR | AB | B/AVG | WP | HBP | BK
+  ROW  | Irimata, Taryn (Hawai'i) | 2.56 | 13 | 8 | 21 | 13 | 6-0 | 0 | 123.0 | 109 | 56 | 45 | 35 | 86 | 24 | 27 | 2 | 12 | 471 | .231 | 2 | 11 | 0
+  ROW  | Barnett, Kate (Long Beach State) | 2.59 | 7 | 5 | 6 | 0 | 0-1 | 2 | 56.2 | 55 | 27 | 21 | 17 | 27 | 5 | 7 | 0 | 4 | 214 | .257 | 2 | 0 | 0
+  ROW  | Garcia, Leanna (Cal State Fullerton) | 2.71 | 8 | 0 | 10 | 3 | 1-1 | 5 | 64.2 | 48 | 27 | 25 | 56 | 47 | 11 | 7 | 0 | 5 | 230 | .209 | 5 | 12 | 0
+TABLE 5 id=None class=['sidearm-table', 'highlight-column-hover'] caption=Individual Fielding Stats
+  HDR Index | Player | C | PO | A | E | FLD% | DP | SBA | CSB | SBA% | PB | CI
+  ROW  | Lopez, Alexia (Cal State Fullerton) | 313 | 284 | 29 | 0 | 1.000 | 1 | 30 | 11 | .732 | 8 | 0
+  ROW  | Delaina Ma'ae (UC Santa Barbara) | 214 | 187 | 27 | 0 | 1.000 | 2 | 32 | 17 | .653 | 1 | 0
+  ROW  | Gibbs, Maycen (Hawai'i) | 97 | 97 | 0 | 0 | 1.000 | 0 | 0 | 0 | .000 | 0 | 0
+TABLE 6 id=None class=['sidearm-table', 'sidearm-table-caption-as-thead'] caption=Batting Average
+  HDR  | Perez, Sarah (CSF) | .446
+  ROW  | Arbuckle, Tyla (UCSD) | .410
+  ROW  | McClinton, Colby (CSF) | .405
+  ROW  | Fidge, Millie (UH) | .400
+TABLE 7 id=None class=['sidearm-table', 'sidearm-table-caption-as-thead'] caption=Slugging Percentage
+  HDR  | Fidge, Millie (UH) | .800
+  ROW  | McGaughey, Jamie (UH) | .745
+  ROW  | Cherry, Maalia (UCSD) | .720
+  ROW  | McClinton, Colby (CSF) | .696
+TABLE 8 id=None class=['sidearm-table', 'sidearm-table-caption-as-thead'] caption=On Base Percentage
+  HDR  | McGaughey, Jamie (UH) | 0.486
+  ROW  | Perez, Sarah (CSF) | 0.485
+  ROW  | Cherry, Maalia (UCSD) | 0.482
+  ROW  | McClinton, Colby (CSF) | 0.466
+TABLE 9 id=None class=['sidearm-table', 'sidearm-table-caption-as-thead'] caption=On Base + Slugging PCT (OPS)
+  HDR  | Fidge, Millie (UH) | 1.243
+  ROW  | McGaughey, Jamie (UH) | 1.231
+  ROW  | Cherry, Maalia (UCSD) | 1.202
+  ROW  | McClinton, Colby (CSF) | 1.162
+TABLE 10 id=None class=['sidearm-table', 'sidearm-table-caption-as-thead'] caption=Runs Scored
+  HDR  | McClinton, Colby (CSF) | 58
+  ROW  | Perez, Sarah (CSF) | 47
+  ROW  | Garcia, Haley (UCSD) | 45
+  ROW  | Tehya Banks (UCSB) | 45
+TABLE 11 id=None class=['sidearm-table', 'sidearm-table-caption-as-thead'] caption=Hits
+  HDR  | Perez, Sarah (CSF) | 82
+  ROW  | Apodaca, Lina (LBSU) | 72
+  ROW  | Dani Rauscher (UCSB) | 70
+  ROW  | McClinton, Colby (CSF) | 68
+TABLE 12 id=None class=['sidearm-table', 'sidearm-table-caption-as-thead'] caption=Runs Batted In
+  HDR  | Cherry, Maalia (UCSD) | 50
+  ROW  | Lopez, Alexia (CSF) | 46
+  ROW  | Sepulveda, Nina (LBSU) | 45
+  ROW  | McGaughey, Jamie (UH) | 43
+TABLE 13 id=None class=['sidearm-table', 'sidearm-table-caption-as-thead'] caption=Doubles
+  HDR  | Apodaca, Lina (LBSU) | 21
+  ROW  | McClinton, Colby (CSF) | 14
+  ROW  | Lopez, Alexia (CSF) | 14
+  ROW  | Wasserman, Zara (UCSD) | 14
+A /stats.aspx?path=softball&year=2026&conf=true :: Conference Only Stats
+A /stats.aspx?path=softball&year=2026&postseason=true :: Postseason Stats
+A /teamstats.aspx?path=softball&year=2026&school=csuf :: Cal State Fullerton
+A /teamstats.aspx?path=softball&year=2026&school=ucsb :: UC Santa Barbara
+A /teamstats.aspx?path=softball&year=2026&school=ucsd :: UC San Diego
+A /teamstats.aspx?path=softball&year=2026&school=lb :: Long Beach State
+A /teamstats.aspx?path=softball&year=2026&school=hawaii :: Hawai'i
+A /teamstats.aspx?path=softball&year=2026&school=csun :: CSUN
+A /teamstats.aspx?path=softball&year=2026&school=calpoly :: Cal Poly
+A /teamstats.aspx?path=softball&year=2026&school=csub :: Cal State Bakersfield
+A /teamstats.aspx?path=softball&year=2026&school=riverside :: UC Riverside
+A boxscore.aspx?id=7Gx48kkB20iPlOppZhxXH%2fiBXm2FBHCj5DDmRj61ewHTZVxKGikU5o0Sm3n9EPBRI79nBVjEWYGcyqLCVWYZEzjFKAksCaAAn%2bPfOuIlwGejujbuYsMxwh5EIJwNdMc3LZbFifTM6qXG8oPhuzkE9fmZAPQdDFSZZT6Q9FpEEIU%3d&path=softball :: Cal State Fullerton 3 - 2 California Baptist
+A boxscore.aspx?id=7Gx48kkB20iPlOppZhxXH%2fiBXm2FBHCj5DDmRj61ewHTZVxKGikU5o0Sm3n9EPBRI79nBVjEWYGcyqLCVWYZEzjFKAksCaAAn%2bPfOuIlwGejujbuYsMxwh5EIJwNdMc30tDENGF5%2bMra%2flacnzI1gkbEeHv1E5EyPUZbo%2fNNkRs%3d&path=softball :: Cal State Fullerton 2 - 4 South Carolina
+A boxscore.aspx?id=7Gx48kkB20iPlOppZhxXH%2fiBXm2FBHCj5DDmRj61ewHTZVxKGikU5o0Sm3n9EPBRI79nBVjEWYGcyqLCVWYZEzjFKAksCaAAn%2bPfOuIlwGejujbuYsMxwh5EIJwNdMc3%2fTKnYJHJ0gS699QnA2gC4EtjgWwrnJvbeASpO0ip9jk%3d&path=softball :: Cal State Fullerton 4 - 7 South Carolina
+A boxscore.aspx?id=7ltyipP022aUJKmSgYVs3wXi7up73ghniwD5ElWyd07J7BNseBaMQePf0fY%2f3yUPUzJfwSUdzuefruXoThud2V6TFchYM6RGXPHEBwBX%2faLWVl%2bxyKmMvbUFidVy2z4OXsvTCo0ggTsgxhmGnxy3vMuE0SmBfXSEZxF9lB5FX%2bw%3d&path=softball :: Cal State Fullerton 1 - 0 UC Santa Barbara
+A boxscore.aspx?id=7Gx48kkB20iPlOppZhxXH%2fiBXm2FBHCj5DDmRj61ewHTZVxKGikU5o0Sm3n9EPBRI79nBVjEWYGcyqLCVWYZEzjFKAksCaAAn%2bPfOuIlwGejujbuYsMxwh5EIJwNdMc3YnHyiLmvBIwip1xfsgtGE9MatUnQAuN0%2fjN12d61zeY%3d&path=softball :: Cal State Fullerton 6 - 4 Hawai'i
+A boxscore.aspx?id=7ltyipP022aUJKmSgYVs3wXi7up73ghniwD5ElWyd07J7BNseBaMQePf0fY%2f3yUPUzJfwSUdzuefruXoThud2V6TFchYM6RGXPHEBwBX%2faLWVl%2bxyKmMvbUFidVy2z4OiN2ZqVuUMNg7QowC5xkMCcuICuHX0Sr3T6oIPsFVGxw%3d&path=softball :: Long Beach State 10 - 13 UC Santa Barbara
+A boxscore.aspx?id=7ltyipP022aUJKmSgYVs3wXi7up73ghniwD5ElWyd07J7BNseBaMQePf0fY%2f3yUPUzJfwSUdzuefruXoThud2V6TFchYM6RGXPHEBwBX%2faLWVl%2bxyKmMvbUFidVy2z4O1yXCn%2boMkMHhvPy3RobHWr07sxJoES7dUrEoZmX0Pa8%3d&path=softball :: UC Santa Barbara 8 - 6 Hawai'i
+A boxscore.aspx?id=7Gx48kkB20iPlOppZhxXH%2fiBXm2FBHCj5DDmRj61ewHTZVxKGikU5o0Sm3n9EPBRI79nBVjEWYGcyqLCVWYZEzjFKAksCaAAn%2bPfOuIlwGejujbuYsMxwh5EIJwNdMc3vVPa2cKHRkr%2fAT%2bImq2Ie%2bODpP3qtrGdMgtkfRuVt2o%3d&path=softball :: Cal State Fullerton 4 - 0 UC Davis
+A boxscore.aspx?id=7ltyipP022aUJKmSgYVs3wXi7up73ghniwD5ElWyd07J7BNseBaMQePf0fY%2f3yUPceG2Dd8x3%2fd8d2SQcoIJ%2f%2bXdnhOjBNXR5OR7jTtTSVOgsO44%2fPqqgFzSc%2b8S%2b9BxSkA45TjtUT2ioef78F8OnkGm7je2jcHqX7qBlkwRRhY%3d&path=softball :: Long Beach State 6 - 1 UC Davis
+A boxscore.aspx?id=7ltyipP022aUJKmSgYVs3wXi7up73ghniwD5ElWyd07J7BNseBaMQePf0fY%2f3yUPdMbF4kj%2fQeDWTOHI%2bCuagaqHlHG659aAQjjCyXnWW5ooMCKyxpv6InEhILDiLiqKW%2f%2f1j6nDUbRwUL0YijiFd6S06KBRkGMlgDFsqiTY7jc%3d&path=softball :: UC Santa Barbara 0 - 2 Hawai'i
+A boxscore.aspx?id=7ltyipP022aUJKmSgYVs3wXi7up73ghniwD5ElWyd07J7BNseBaMQePf0fY%2f3yUPUzJfwSUdzuefruXoThud2V6TFchYM6RGXPHEBwBX%2faLWVl%2bxyKmMvbUFidVy2z4OzpfaGUP6lRZI1dUPMyZyAsts%2bp3wkbLgyyHrORZyU0U%3d&path=softball :: UC San Diego 9 - 10 UC Santa Barbara
+A boxscore.aspx?id=7ltyipP022aUJKmSgYVs3wXi7up73ghniwD5ElWyd07J7BNseBaMQePf0fY%2f3yUP6EX5wFD%2ff89WBkukNQBqbKJTbKDvjbYJvD%2bAijjxp4Wap7ot1u73pIwrRczftFQYmpWqYUqQG5X22ffgfwTaizbchZCJBGyGUcp%2fT7kd50I%3d&path=softball :: UC San Diego 4 - 5 Long Beach State
+A boxscore.aspx?id=7ltyipP022aUJKmSgYVs3wXi7up73ghniwD5ElWyd07J7BNseBaMQePf0fY%2f3yUP02SrRD8Useo1H3XMcpiNOVLm8GiMQnF8DgVNSZR9jmrc445NEFbwXSkasgk%2bVSHg2xKnjGQhPaFnBdeujmWLfSifE4EISbXx2YBXh3mVgqU%3d&path=softball :: Long Beach State 3 - 5 UC Davis
+A boxscore.aspx?id=7ltyipP022aUJKmSgYVs3wXi7up73ghniwD5ElWyd07J7BNseBaMQePf0fY%2f3yUPiuEI9CLcXmpcj5%2fk4Z%2fP6hfwoFnpRtyNg3Swd93FDsOc5acyhNVVKdIx621UeBlQfTQh%2fuMq0xm2amw0AxM48Ed4DaFhSzPd6WH0%2frsitJK68WfLhn866I%2bwIyxeyjPpmxj7EHR4eFFfQ3xniv2h%2b%2b6Lk2%2f%2f2UvWp4K4tollRVY%3d&path=softball :: * Cal State Bakersfield 4 - 7 UC San Diego
+A boxscore.aspx?id=7ltyipP022aUJKmSgYVs3wXi7up73ghniwD5ElWyd07J7BNseBaMQePf0fY%2f3yUPiuEI9CLcXmpcj5%2fk4Z%2fP6hfwoFnpRtyNg3Swd93FDsOc5acyhNVVKdIx621UeBlQKyzrdGUfFVSeEHUP4KpR2Bb5F1slzE3vOv1hj3hYPpA1alC100Cuv06vJwae4zpOs966G1ePDCbLJ6611TOlGsCFIUWX14ldSKSQsBOZwHA%3d&path=softball :: * Cal State Bakersfield 2 - 7 UC San Diego
+A boxscore.aspx?id=7Gx48kkB20iPlOppZhxXH%2fiBXm2FBHCj5DDmRj61ewHTZVxKGikU5o0Sm3n9EPBRI79nBVjEWYGcyqLCVWYZEzjFKAksCaAAn%2bPfOuIlwGejujbuYsMxwh5EIJwNdMc3uPj8K54DL9pyV50XEELopSKlcDhafHQv38y3ww8jT4E%3d&path=softball :: * Cal State Fullerton 3 - 1 UC Santa Barbara
+A boxscore.aspx?id=7ltyipP022aUJKmSgYVs3wXi7up73ghniwD5ElWyd07J7BNseBaMQePf0fY%2f3yUPT4YuIN1H6SrMvdBqzqptmYSEJAc%2bJ1w6WFtlPQgws6IQguWgSdOsYLN3K5bOibz7IiM5rp1H9o04QOnLAZagEvHDZ6sM8Cz9U8XZRKgHsdE%3d&path=softball :: * CSUN 1 - 2 Long Beach State
+A boxscore.aspx?id=7ltyipP022aUJKmSgYVs3wXi7up73ghniwD5ElWyd07J7BNseBaMQePf0fY%2f3yUPT4YuIN1H6SrMvdBqzqptmYSEJAc%2bJ1w6WFtlPQgws6IQguWgSdOsYLN3K5bOibz7VIjqJuyQ1W6Ut6JFtXNuXfxVpTUQt0ChGh28OLEI3ak%3d&path=softball :: * CSUN 2 - 3 Long Beach State
+A boxscore.aspx?id=7ltyipP022aUJKmSgYVs3wXi7up73ghniwD5ElWyd07J7BNseBaMQePf0fY%2f3yUPYGSQZjTi3buHQpwTKLDghJKt75O3WXEf15GXtxWNafzUVLb5Myoin%2f2QHvvkYP851YgaeXoYrEuedJleCxZXvb%2bSudplSuwsbq4NnznQxg6y7r3mPTGHFdDjuEzOJlbT&path=softball :: * Cal Poly 3 - 4 UC Davis
+A boxscore.aspx?id=7ltyipP022aUJKmSgYVs3wXi7up73ghniwD5ElWyd07J7BNseBaMQePf0fY%2f3yUPdMbF4kj%2fQeDWTOHI%2bCuagaqHlHG659aAQjjCyXnWW5ooMCKyxpv6InEhILDiLiqKqUSmnwmDyhHAEhC3oCS5zekPIAkCQFjVJc4JAQF%2fZwo%3d&path=softball :: * Hawai'i 6 - 1 UC Riverside
+A boxscore.aspx?id=7ltyipP022aUJKmSgYVs3wXi7up73ghniwD5ElWyd07J7BNseBaMQePf0fY%2f3yUP6EX5wFD%2ff89WBkukNQBqbKJTbKDvjbYJvD%2bAijjxp4Wap7ot1u73pIwrRczftFQY9sfHAsG6%2bmA9iUk409%2bnnLRSQVovCkn9Qa%2fLUMUyUme0955SpOyjnmCNogWRkP5ZiK23Kfn5XpuZiy5Lj13CrQ%3d%3d&path=softball :: * Cal State Bakersfield 2 - 10 UC San Diego
+A boxscore.aspx?id=7ltyipP022aUJKmSgYVs3wXi7up73ghniwD5ElWyd07J7BNseBaMQePf0fY%2f3yUPUzJfwSUdzuefruXoThud2V6TFchYM6RGXPHEBwBX%2faLWVl%2bxyKmMvbUFidVy2z4OqiFpb%2bkTbrd7e1tgyLGMfRug6Jp%2fWJauAybv24OByPQ%3d&path=softball :: * Cal State Fullerton 0 - 8 UC Santa Barbara
+A boxscore.aspx?id=7Gx48kkB20iPlOppZhxXH%2fiBXm2FBHCj5DDmRj61ewHTZVxKGikU5o0Sm3n9EPBRI79nBVjEWYGcyqLCVWYZEzjFKAksCaAAn%2bPfOuIlwGejujbuYsMxwh5EIJwNdMc3sniRMG%2b24Hhjyxmom8kfHq3FOE6lbAYCu07cLeH4W7o%3d&path=softball :: * Cal State Fullerton 7 - 6 UC Santa Barbara
+A boxscore.aspx?id=7ltyipP022aUJKmSgYVs3wXi7up73ghniwD5ElWyd07J7BNseBaMQePf0fY%2f3yUPT4YuIN1H6SrMvdBqzqptmYSEJAc%2bJ1w6WFtlPQgws6IQguWgSdOsYLN3K5bOibz7OnInZy7jZh9eQw18eX5ZH0KxJYB%2b%2binIg6UDveP6oHR8VVY6IYTWKG8k%2bxYjPpMZLeuOaL%2f2BEMbeg%2fnhaU2xA%3d%3d&path=softball :: * CSUN 7 - 6 Long Beach State
+A boxscore.aspx?id=7ltyipP022aUJKmSgYVs3wXi7up73ghniwD5ElWyd07J7BNseBaMQePf0fY%2f3yUPceG2Dd8x3%2fd8d2SQcoIJ%2f%2bXdnhOjBNXR5OR7jTtTSVOgsO44%2fPqqgFzSc%2b8S%2b9BxPtDRnUB%2bRv%2bkgh%2f04U5Ox%2bdoA1EIRR0001YxVfEoiayDpQDiBVE%2bE7Im0J0t9eRjyxQzZ0sRkjjVkJqHtza6Dg%3d%3d&path=softball :: * Cal Poly 2 - 3 UC Davis
+A boxscore.aspx?id=7ltyipP022aUJKmSgYVs3wXi7up73ghniwD5ElWyd07J7BNseBaMQePf0fY%2f3yUPceG2Dd8x3%2fd8d2SQcoIJ%2f%2bXdnhOjBNXR5OR7jTtTSVOgsO44%2fPqqgFzSc%2b8S%2b9BxveTgcsk7bpepsucxlxUfdT0odWetXvVgn0Xy1OX877M3gCXCpy84929OrJt7S4R1zq6sY%2fNMwcjJ3CA4R9Qngw%3d%3d&path=softball :: * Cal Poly 12 - 4 UC Davis
+A boxscore.aspx?id=7ltyipP022aUJKmSgYVs3wXi7up73ghniwD5ElWyd07J7BNseBaMQePf0fY%2f3yUPdMbF4kj%2fQeDWTOHI%2bCuagaqHlHG659aAQjjCyXnWW5ooMCKyxpv6InEhILDiLiqKbs6SjkvvaKbzvrVpRUiayeAsm30BTZCVGAIca4EntaU%3d&path=softball :: * Hawai'i 5 - 1 UC Riverside
+A boxscore.aspx?id=7ltyipP022aUJKmSgYVs3wXi7up73ghniwD5ElWyd07J7BNseBaMQePf0fY%2f3yUPNNtRqOS34jDBKmQ7g1At79MAxDkNXBNeKWNwxpnSG%2bjjckwtg8m2y0J2l%2fWu%2bTOKyBu%2ff3ETbmY5xxFdVpk2GEvIxRhKI%2f0uWmFiyKuLrSszDVvlpMLjgtCtFwzK%2bMhr&path=softball :: * Hawai'i 6 - 1 UC Riverside
+A boxscore.aspx?id=7ltyipP022aUJKmSgYVs3wXi7up73ghniwD5ElWyd07J7BNseBaMQePf0fY%2f3yUPNNtRqOS34jDBKmQ7g1At79MAxDkNXBNeKWNwxpnSG%2bjjckwtg8m2y0J2l%2fWu%2bTOKv1Xwed6zbKyFGqdrum9RloNhUmuHOM3a2mVPb%2bnUPxY%3d&path=softball :: * Cal State Bakersfield 5 - 1 UC Riverside
+A boxscore.aspx?id=7ltyipP022aUJKmSgYVs3wXi7up73ghniwD5ElWyd07J7BNseBaMQePf0fY%2f3yUPUzJfwSUdzuefruXoThud2V6TFchYM6RGXPHEBwBX%2faLWVl%2bxyKmMvbUFidVy2z4OwmAzOjjRpCT%2bTEA5RCfcf%2bT16Ischd6OsNDBkt7%2fucoNH9Vo371oNCg0oJ1EATtdeLWM4OhQwGA5cw81xbfvcfV4c9uqRFfeLKT6WUCfGoU%3d&path=softball :: * UC Santa Barbara 3 - 0 UC Davis
+A boxscore.aspx?id=7ltyipP022aUJKmSgYVs3wXi7up73ghniwD5ElWyd07J7BNseBaMQePf0fY%2f3yUPNNtRqOS34jDBKmQ7g1At79MAxDkNXBNeKWNwxpnSG%2bjjckwtg8m2y0J2l%2fWu%2bTOKa0HLkhj%2bdMYNKqsI7p2ez6riCkdxzgEfxCbm6biBab4%3d&path=softball :: * Cal State Bakersfield 2 - 0 UC Riverside
+A boxscore.aspx?id=7ltyipP022aUJKmSgYVs3wXi7up73ghniwD5ElWyd07J7BNseBaMQePf0fY%2f3yUPNNtRqOS34jDBKmQ7g1At79MAxDkNXBNeKWNwxpnSG%2bjjckwtg8m2y0J2l%2fWu%2bTOK9PT6Xq9jtmFM9DhO1MhZJpNA2A3XCO%2fSt2ZrfYoOfYk%3d&path=softball :: * Cal State Bakersfield 1 - 7 UC Riverside
+A boxscore.aspx?id=7Gx48kkB20iPlOppZhxXH%2fiBXm2FBHCj5DDmRj61ewHTZVxKGikU5o0Sm3n9EPBRI79nBVjEWYGcyqLCVWYZEzjFKAksCaAAn%2bPfOuIlwGejujbuYsMxwh5EIJwNdMc3DBb8FlNydJHaC3GWiPaohCJkT2U%2ba5FwA28NwePP7DQ%3d&path=softball :: * Cal State Fullerton 6 - 5 Long Beach State
+A boxscore.aspx?id=7Gx48kkB20iPlOppZhxXH%2fiBXm2FBHCj5DDmRj61ewHTZVxKGikU5o0Sm3n9EPBRI79nBVjEWYGcyqLCVWYZEzjFKAksCaAAn%2bPfOuIlwGejujbuYsMxwh5EIJwNdMc3f2lxJ7%2bpudtlDXMWjptzuoLHG9ZH%2bpaEymPE18XwfLo%3d&path=softball :: * Cal State Fullerton 8 - 7 Long Beach State
+A boxscore.aspx?id=7ltyipP022aUJKmSgYVs3wXi7up73ghniwD5ElWyd07J7BNseBaMQePf0fY%2f3yUP6EX5wFD%2ff89WBkukNQBqbKJTbKDvjbYJvD%2bAijjxp4Wap7ot1u73pIwrRczftFQYd7tVFjpXsyD%2f%2f4x8xqoyHQLjgVa7jDaRKuabIFYBac4%3d&path=softball :: * UC San Diego 3 - 6 CSUN
+A boxscore.aspx?id=7ltyipP022aUJKmSgYVs3wXi7up73ghniwD5ElWyd07J7BNseBaMQePf0fY%2f3yUPUzJfwSUdzuefruXoThud2V6TFchYM6RGXPHEBwBX%2faLWVl%2bxyKmMvbUFidVy2z4OVCC1qcqum03Of3pVSLbISKbXcYQH5egS9fZJNTEDi32EV2lnZhWEE1GNpNuo%2bM%2bNu2WLvvM8apuk0PQQwnskCT%2bmBqQ4L8goY8x2u78v0CI%3d&path=softball :: * UC Santa Barbara 3 - 8 UC Davis
+A boxscore.aspx?id=7ltyipP022aUJKmSgYVs3wXi7up73ghniwD5ElWyd07J7BNseBaMQePf0fY%2f3yUPUzJfwSUdzuefruXoThud2V6TFchYM6RGXPHEBwBX%2faLWVl%2bxyKmMvbUFidVy2z4Ommmks%2by%2b7OxJewrEa7h9scPelARJcxrVWnXQUZR9vClsDeOe099Yo5%2bHt1yTHbf40LYvs5KJ5MriSYNLDXC6nP2666tN4OIjHMbUNzBpV%2fg%3d&path=softball :: * UC Santa Barbara 1 - 2 UC Davis
+A boxscore.aspx?id=7ltyipP022aUJKmSgYVs3wXi7up73ghniwD5ElWyd07J7BNseBaMQePf0fY%2f3yUPYGSQZjTi3buHQpwTKLDghJKt75O3WXEf15GXtxWNafxOpm0U5%2f6%2fRWmI7mTiVAFzY67O9XOfI1ni7yZ0VIVYOg%3d%3d&path=softball :: * Cal Poly 2 - 3 Hawai'i
+A boxscore.aspx?id=7ltyipP022aUJKmSgYVs3wXi7up73ghniwD5ElWyd07J7BNseBaMQePf0fY%2f3yUP02SrRD8Useo1H3XMcpiNOVLm8GiMQnF8DgVNSZR9jmrc445NEFbwXSkasgk%2bVSHgRrdc1zftirSiPsKLxXcD2FTzgIPPQLmUgkMQhcG4FL0%3d&path=softball :: * Cal State Fullerton 4 - 2 Long Beach State
+A boxscore.aspx?id=7ltyipP022aUJKmSgYVs3wXi7up73ghniwD5ElWyd07J7BNseBaMQePf0fY%2f3yUPT4YuIN1H6SrMvdBqzqptmYSEJAc%2bJ1w6WFtlPQgws6IQguWgSdOsYLN3K5bOibz7svIYbHydjp7Cs8oL2QWYvNqDMTpUMFuZU6pxtFgaxY0%3d&path=softball :: * UC San Diego 6 - 1 CSUN
+A boxscore.aspx?id=7ltyipP022aUJKmSgYVs3wXi7up73ghniwD5ElWyd07J7BNseBaMQePf0fY%2f3yUP6EX5wFD%2ff89WBkukNQBqbKJTbKDvjbYJvD%2bAijjxp4Wap7ot1u73pIwrRczftFQYvfnygd925nHoVGyBsFzICz%2fOUy8KfBEZE%2fTCRjWKnXE%3d&path=softball :: * UC San Diego 12 - 5 CSUN
+A boxscore.aspx?id=7ltyipP022aUJKmSgYVs3wXi7up73ghniwD5ElWyd07J7BNseBaMQePf0fY%2f3yUPdMbF4kj%2fQeDWTOHI%2bCuagaqHlHG659aAQjjCyXnWW5ooMCKyxpv6InEhILDiLiqK%2bx6iUFoi4iPvnFSgcnPEaH8D14PiWbBnfjrVuubUAcE%3d&path=softball :: * Cal Poly 0 - 8 Hawai'i
+A boxscore.aspx?id=7ltyipP022aUJKmSgYVs3wXi7up73ghniwD5ElWyd07J7BNseBaMQePf0fY%2f3yUPYGSQZjTi3buHQpwTKLDghJKt75O3WXEf15GXtxWNafxseQ8kQWyHiodM9IRhcRINbEWsbMCdcwHKA85t9Kn46w%3d%3d&path=softball :: * Cal Poly 0 - 8 Hawai'i
+A boxscore.aspx?id=7Gx48kkB20iPlOppZhxXH%2fiBXm2FBHCj5DDmRj61ewHTZVxKGikU5o0Sm3n9EPBRI79nBVjEWYGcyqLCVWYZEzjFKAksCaAAn%2bPfOuIlwGejujbuYsMxwh5EIJwNdMc38%2faeyYYcKa9wlWdOCrIi07MjWoqe8FtmlCmvAprrcus%3d&path=softball :: Cal State Fullerton 2 - 0 California Baptist
+A boxscore.aspx?id=7Gx48kkB20iPlOppZhxXH%2fiBXm2FBHCj5DDmRj61ewHTZVxKGikU5o0Sm3n9EPBRI79nBVjEWYGcyqLCVWYZEzjFKAksCaAAn%2bPfOuIlwGejujbuYsMxwh5EIJwNdMc3nUeq%2fUFZqZMcKKEV2EfYuZMiMax9FuQ2WKaXVPzqHNU%3d&path=softball :: * Cal State Bakersfield 6 - 12 Cal State Fullerton
+A boxscore.aspx?id=7ltyipP022aUJKmSgYVs3wXi7up73ghniwD5ElWyd07J7BNseBaMQePf0fY%2f3yUPT4YuIN1H6SrMvdBqzqptmYSEJAc%2bJ1w6WFtlPQgws6IQguWgSdOsYLN3K5bOibz7RaawEbp6CtPlkZrV6PYiVOQOXT4cxIRUDzyTHVRTEWE%3d&path=softball :: * CSUN 0 - 1 UC Santa Barbara
+A boxscore.aspx?id=7ltyipP022aUJKmSgYVs3wXi7up73ghniwD5ElWyd07J7BNseBaMQePf0fY%2f3yUPYGSQZjTi3buHQpwTKLDghJKt75O3WXEf15GXtxWNafxhEwUJN1KnZRvvzGFcxBPmtPqnn4OatDdgYc5xjIfU8QbrXKKkJU4SCepEc3h7x9X9RPbISoeNeCwmpUAW9npD&path=softball :: * Long Beach State 3 - 2 Cal Poly
+A boxscore.aspx?id=7ltyipP022aUJKmSgYVs3wXi7up73ghniwD5ElWyd07J7BNseBaMQePf0fY%2f3yUPceG2Dd8x3%2fd8d2SQcoIJ%2f%2bXdnhOjBNXR5OR7jTtTSVOgsO44%2fPqqgFzSc%2b8S%2b9Bx0cJClJldo6NnbuyNLamBelxssfcGfr9Z3Jny69DHk3vQub%2fZ0OUuftZ8oGjvujB5&path=softball :: * UC Riverside 0 - 6 UC Davis
+A boxscore.aspx?id=7ltyipP022aUJKmSgYVs3wXi7up73ghniwD5ElWyd07J7BNseBaMQePf0fY%2f3yUPiuEI9CLcXmpcj5%2fk4Z%2fP6hfwoFnpRtyNg3Swd93FDsOc5acyhNVVKdIx621UeBlQxcAwHCf1vQ3U3kCN92iN6JSKnpRwhRUswMNOLKmM7jQ%3d&path=softball :: * Cal State Bakersfield 1 - 10 Cal State Fullerton
+A boxscore.aspx?id=7Gx48kkB20iPlOppZhxXH%2fiBXm2FBHCj5DDmRj61ewHTZVxKGikU5o0Sm3n9EPBRI79nBVjEWYGcyqLCVWYZEzjFKAksCaAAn%2bPfOuIlwGejujbuYsMxwh5EIJwNdMc3w4gHyEG2JLJMMzfrw%2bzmUB5B7Ss%2bpEDajX4h8X%2byASU%3d&path=softball :: * Cal State Bakersfield 0 - 10 Cal State Fullerton
+A boxscore.aspx?id=7ltyipP022aUJKmSgYVs3wXi7up73ghniwD5ElWyd07J7BNseBaMQePf0fY%2f3yUPdMbF4kj%2fQeDWTOHI%2bCuagaqHlHG659aAQjjCyXnWW5ooMCKyxpv6InEhILDiLiqKUpV5flYQRub5l0PNxUe3szDf0Nb4TFGkrnQHqgNeyOo%3d&path=softball :: * UC San Diego 5 - 10 Hawai'i
+A boxscore.aspx?id=7ltyipP022aUJKmSgYVs3wXi7up73ghniwD5ElWyd07J7BNseBaMQePf0fY%2f3yUPdMbF4kj%2fQeDWTOHI%2bCuagaqHlHG659aAQjjCyXnWW5ooMCKyxpv6InEhILDiLiqKURJwRksV9RUXQ59CRwrXJoVNAeqPp5DCRp1fuoNPffM%3d&path=softball :: * UC San Diego 0 - 1 Hawai'i
+A boxscore.aspx?id=7ltyipP022aUJKmSgYVs3wXi7up73ghniwD5ElWyd07J7BNseBaMQePf0fY%2f3yUPT4YuIN1H6SrMvdBqzqptmYSEJAc%2bJ1w6WFtlPQgws6IQguWgSdOsYLN3K5bOibz7kigfFeNP7vtqJwpo%2btd%2fjdQt2jZgdOgqq7HqRIVfiLo%3d&path=softball :: * CSUN 3 - 4 UC Santa Barbara
+A boxscore.aspx?id=7ltyipP022aUJKmSgYVs3wXi7up73ghniwD5ElWyd07J7BNseBaMQePf0fY%2f3yUPT4YuIN1H6SrMvdBqzqptmYSEJAc%2bJ1w6WFtlPQgws6IQguWgSdOsYLN3K5bOibz7YvNaIj2KS%2fTcGH8k1um6LNJISzfjv5svKruj2s3Ubq0%3d&path=softball :: * CSUN 0 - 9 UC Santa Barbara
+A boxscore.aspx?id=7ltyipP022aUJKmSgYVs3wXi7up73ghniwD5ElWyd07J7BNseBaMQePf0fY%2f3yUPYGSQZjTi3buHQpwTKLDghJKt75O3WXEf15GXtxWNafw6x%2bt9OWHcULX9l1FjGOQfElTOcBNepya4Hx6jZnV%2f0wQi%2fMbH%2bTijRp3oovsyFd9FLhzqw7dHZ8wnV58RMlwf&path=softball :: * Long Beach State 6 - 1 Cal Poly
+A boxscore.aspx?id=7ltyipP022aUJKmSgYVs3wXi7up73ghniwD5ElWyd07J7BNseBaMQePf0fY%2f3yUPYGSQZjTi3buHQpwTKLDghJKt75O3WXEf15GXtxWNafw6x%2bt9OWHcULX9l1FjGOQf%2bOV2aSCmjodNtg8JKynZXMS%2f9nsE04u3kY22Lhtbq0yhkfsbCfj%2bfuC4ugRqSWf3&path=softball :: * Long Beach State 7 - 0 Cal Poly
+A boxscore.aspx?id=7ltyipP022aUJKmSgYVs3wXi7up73ghniwD5ElWyd07J7BNseBaMQePf0fY%2f3yUPceG2Dd8x3%2fd8d2SQcoIJ%2f%2bXdnhOjBNXR5OR7jTtTSVOgsO44%2fPqqgFzSc%2b8S%2b9BxwpdLcecPzhm9frI3JnPp97Bw7NB4CarnsJvQnROXX5MxqSl3eh6v77JL6gCaE1NY&path=softball :: * UC Riverside 7 - 15 UC Davis
+A boxscore.aspx?id=7ltyipP022aUJKmSgYVs3wXi7up73ghniwD5ElWyd07J7BNseBaMQePf0fY%2f3yUPceG2Dd8x3%2fd8d2SQcoIJ%2f%2bXdnhOjBNXR5OR7jTtTSVOgsO44%2fPqqgFzSc%2b8S%2b9Bx6MX6lfh9dRsboau6DixxidVmwHbLr60bsEN%2fXf7%2bJ4ZMUd9%2b59%2fCpKj3baQ%2b7wI7&path=softball :: * UC Riverside 0 - 3 UC Davis
+A boxscore.aspx?id=7ltyipP022aUJKmSgYVs3wXi7up73ghniwD5ElWyd07J7BNseBaMQePf0fY%2f3yUPdMbF4kj%2fQeDWTOHI%2bCuagaqHlHG659aAQjjCyXnWW5ooMCKyxpv6InEhILDiLiqKGf%2ftWU2zI3qk9%2bKsYH8emYqjxUBvUUohoWpTwLQGfhw%3d&path=softball :: * UC San Diego 2 - 3 Hawai'i
+SCRIPT type=text/javascript id=None len=2170 :: 
+  window.__gpp_addFrame=function(e){if(!window.frames[e]){if(document.body){var t=document.createElement('iframe');t.style.cssText='display:none',t.name=e,document.body.appendChild(t)}else window.setTimeout(window.__gppaddFrame,10,e)}},window.__gpp_stub=function(){var e=arguments;if(__gpp.queue=__gpp.queue||[],!e.length)return __gpp.queue;var t=e[0],a=e.length>1?e[1]:null,n=e.length>2?e[2]:null;
+SCRIPT type=None id=None len=99279 :: 
+
+    var component = {"type":"scoreboard","id":"a7376b21-f221-4c99-bd5f-88d5e93cef5a","data":[{"id":93274,"date":"2026-05-02T12:00:00","end_date":null,"date_utc":"2026-05-02T19:00:00","end_date_utc":null,"tba":false,"all_day":false,"timezone":"PT","time":"Noon","location_indicator":"H","neutral_hometeam":null,"location":"Riverside, Calif.","is_conference":true,"is_doubleheader":false,"is_spotli
+SCRIPT type=None id=None len=9957 :: 
+
+    var component = {"type":"members","id":"7bccb8cb-2184-492c-84e4-2dfe3cb5bdbf","data":[{"id":19,"title":"California Baptist","short_display":"California Baptist","schedule_display":"California Baptist","abbreviation":"CBU","shortname":"cbu","mascot":"Lancers","facebook_page":"https://www.facebook.com/CBUathletics","twitter_username":"CBULancers","instagram_username":"CBULancers","snapchat_u
+SCRIPT type=None id=None len=94089 :: 
+
+    var component = {"type":"main-navigation","id":"412d3acc-d5c8-4b14-af73-2d61d99d8630","data":[{"title":"Sports","rank":1,"url":"","open_in_new_window":false,"class_name":"sports","include_schedule_standings_stats_news":true,"items":[{"id":47,"title":"Men's Sports","rank":1,"column":1,"url":"","separator":true,"has_stats_link":false,"stats_link":null,"sport":{"id":0,"title":null,"abbreviati
+SCRIPT type=None id=None len=9664 :: 
+
+    var component = {"type":"sport-navigation","id":"2a7937fa-c3bc-440e-b737-32c78161f3f9","data":[{"id":0,"title":"Softball","rank":0,"column":0,"url":"/index.aspx?path=softball","separator":false,"has_stats_link":false,"stats_link":null,"sport":null,"open_in_new_window":false,"class_name":"sport-home","social_media_links":null,"schedule_standings_stats_news":null,"items":null},{"id":247,"tit
+SCRIPT type=None id=None len=3603 :: 
+
+    var component = {"type":"ads","id":"2831e589-afe4-4daa-bc64-ac40620ee9d4","data":{"location":{"name":"footer-rotator-ced460","html":null,"accessibility_icons":true,"sidearm_dfp":false,"common_page":false,"type":{"id":2,"title":"Multiple Ads","value":"multi","images":true,"html":false,"dfp":false,"multiple":true,"icons":false},"effect":{"id":2,"title":"Slide","value":"slide","slide":true,"f
+SCRIPT type=None id=None len=2101 :: 
+            
+            window.get_member_headlines = function() {
+                $.ajax({
+                    type: "POST",
+                    url: "/services/assets.aspx?operation=schools",
+                    contentType: "application/json; charset=utf-8",
+                    dataType: "json",
+                    success: function(response) {
+                        if (response) {

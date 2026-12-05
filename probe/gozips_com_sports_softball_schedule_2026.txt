@@ -1,0 +1,84 @@
+URL https://gozips.com/sports/softball/schedule/2026
+FINAL https://gozips.com/sports/softball/schedule/2026 len=1256710
+TITLE 2026 Softball Schedule - University of Akron Athletics
+A /api/v2/promotions/1/click?redirect=https%3a%2f%2fgozips.com%2ftickets :: Tickets , Opens in new window
+A /api/v2/promotions/3/click?redirect=https%3a%2f%2ffundraise.givesmart.com%2fe%2f8jdpIA%3fvid%3d1p3c1m :: Donate , Opens in new window
+A /api/v2/promotions/40/click?redirect=https%3a%2f%2fgozips.com%2fsports%2f2026%2f8%2f18%2fbsn-team-stores :: Shop , Opens in new window
+A /sports/baseball/schedule :: Schedule
+A /sports/mens-basketball/schedule :: Schedule
+A /sports/cross-country/schedule :: Schedule
+A /sports/football/schedule :: Schedule
+A /sports/rifle/schedule :: Schedule
+A /sports/mens-soccer/schedule :: Schedule
+A /sports/track-and-field/schedule :: Schedule
+A /sports/womens-basketball/schedule :: Schedule
+A /sports/womens-golf/schedule :: Schedule
+A /sports/womens-lacrosse/schedule :: Schedule
+A /sports/womens-soccer/schedule :: Schedule
+A /sports/softball/schedule :: Schedule
+A /sports/womens-swimming-and-diving/schedule :: Schedule
+A /sports/womens-volleyball/schedule :: Schedule
+A /calendar :: Composite Schedule
+A /api/v2/promotions/4/click?redirect=https%3a%2f%2fwww.instagram.com%2fzipsathletics%2f :: Instagram , Opens in new window
+A /api/v2/promotions/5/click?redirect=https%3a%2f%2fwww.facebook.com%2fAkronZips%2f :: Facebook , Opens in new window
+A /api/v2/promotions/6/click?redirect=https%3a%2f%2ftwitter.com%2fAkronZips :: Twitter , Opens in new window
+A /api/v2/promotions/8/click?redirect=https%3a%2f%2fwww.youtube.com%2fuser%2fzipsathletics :: Youtube , Opens in new window
+A /sports/softball/stats :: Statistics
+A /sports/softball/schedule/text/2026 :: Text Only
+A /sports/softball/stats/2026/arkansas/boxscore/11192 :: Box Score
+A /sports/softball/stats/2026/coastal-carolina/boxscore/11194 :: Box Score
+A /sports/softball/stats/2026/virginia/boxscore/11196 :: Box Score
+A /sports/softball/stats/2026/arkansas/boxscore/11193 :: Box Score
+A /sports/softball/stats/2026/coastal-carolina/boxscore/11195 :: Box Score
+A /sports/softball/stats/2026/charleston/boxscore/11197 :: Box Score
+A /sports/softball/stats/2026/sacred-heart/boxscore/11198 :: Box Score
+A /sports/softball/stats/2026/uconn/boxscore/11199 :: Box Score
+A /sports/softball/stats/2026/uconn/boxscore/11200 :: Box Score
+A /sports/softball/stats/2026/western-carolina/boxscore/11201 :: Box Score
+A /sports/softball/stats/2026/charleston-southern/boxscore/11202 :: Box Score
+A /sports/softball/stats/2026/providence/boxscore/11203 :: Box Score
+A /sports/softball/stats/2026/illinois/boxscore/11204 :: Box Score
+A /sports/softball/stats/2026/illinois/boxscore/11205 :: Box Score
+A /sports/softball/stats/2026/nc-state/boxscore/11206 :: Box Score
+A /sports/softball/stats/2026/middle-tennessee/boxscore/11208 :: Box Score
+A /sports/softball/stats/2026/ut-martin/boxscore/11209 :: Box Score
+A /sports/softball/stats/2026/middle-tennessee/boxscore/11210 :: Box Score
+A /sports/softball/stats/2026/ut-martin/boxscore/11211 :: Box Score
+A /sports/softball/stats/2026/ut-martin/boxscore/11212 :: Box Score
+A /sports/softball/stats/2026/canisius/boxscore/11213 :: Box Score
+A /sports/softball/stats/2026/marshall/boxscore/11214 :: Box Score
+A /sports/softball/stats/2026/marshall/boxscore/11215 :: Box Score
+A /sports/softball/stats/2026/canisius/boxscore/11216 :: Box Score
+A /sports/softball/stats/2026/ball-state/boxscore/11218 :: Box Score
+A /sports/softball/stats/2026/ball-state/boxscore/11219 :: Box Score
+A /sports/softball/stats/2026/ball-state/boxscore/11220 :: Box Score
+A /sports/softball/stats/2026/miami/boxscore/11221 :: Box Score
+A /sports/softball/stats/2026/miami/boxscore/11222 :: Box Score
+A /sports/softball/stats/2026/miami/boxscore/11223 :: Box Score
+A /sports/softball/stats/2026/western-michigan/boxscore/11224 :: Box Score
+A /sports/softball/stats/2026/western-michigan/boxscore/11225 :: Box Score
+A /sports/softball/stats/2026/western-michigan/boxscore/11226 :: Box Score
+A /sports/softball/stats/2026/toledo/boxscore/11227 :: Box Score
+A /sports/softball/stats/2026/toledo/boxscore/11229 :: Box Score
+A /sports/softball/stats/2026/toledo/boxscore/11228 :: Box Score
+A /sports/softball/stats/2026/kent-state/boxscore/11230 :: Box Score
+A /sports/softball/stats/2026/kent-state/boxscore/11231 :: Box Score
+A /sports/softball/stats/2026/kent-state/boxscore/11232 :: Box Score
+A /sports/softball/stats/2026/buffalo/boxscore/11233 :: Box Score
+A /sports/softball/stats/2026/buffalo/boxscore/11234 :: Box Score
+A /sports/softball/stats/2026/buffalo/boxscore/11236 :: Box Score
+A /sports/softball/stats/2026/robert-morris/boxscore/11235 :: Box Score
+A /sports/softball/stats/2026/robert-morris/boxscore/11237 :: Box Score
+A /sports/softball/stats/2026/umass/boxscore/11238 :: Box Score
+A /sports/softball/stats/2026/umass/boxscore/11239 :: Box Score
+SCRIPT type=None id=airgap-GPP len=2164 :: window.__gpp_addFrame=function(e){if(!window.frames[e]){if(document.body){var t=document.createElement("iframe");t.style.cssText="display:none",t.name=e,document.body.appendChild(t)}else window.setTimeout(window.__gppaddFrame,10,e)}},window.__gpp_stub=function(){var e=arguments;if(__gpp.queue=__gpp.queue||[],!e.length)return __gpp.queue;var t=e[0],a=e.length>1?e[1]:null,n=e.length>2?e[2]:null;if("
+SCRIPT type=None id=None len=2048 :: window.__NUXT__={};window.__NUXT__.config={public:{siteConfig:{debug:false,proxied:["/watch","/galleries","/"],aws:{baseUrl:"https://dxbhsrqyrr690.cloudfront.net",bucket:"sidearm.nextgen.sites",folderPath:"akron.sidearmsports.com"},bucket:"https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/akron.sidearmsports.com",cdnPath:"https://godeacs.com/",imagesCdnPath:"https://images.sidearmdev.com"
+SCRIPT type=application/json id=__NUXT_DATA__ len=322929 :: [["ShallowReactive",1],{"data":2,"state":4,"once":8,"_errors":9,"serverRendered":11,"path":12,"pinia":13},["ShallowReactive",3],{},["Reactive",5],{"$sviewportState":6,"$sviewType":7},"sm","list",["Set"],["ShallowReactive",10],{},true,"\u002Fsports\u002Fsoftball\u002Fschedule\u002F2026",["Reactive",14],{"site-config":15,"layout":160,"tracking-tags":161,"sports":163,"schedule":395,"ads-config":2644,
+GAME vs Arkansas Conway, S.C. L, 1-9 Feb 6 (Fri) 12:30 PM Box Score Recap Game Info
+GAMEHTML <div class="s-game-card s-game-card--standard bg-theme-background-light shadow-level-1 @container/s-game-card-standard w-full rounded-[10px]" compact="false" data-test-id="s-game-card-standard__root" data-v-4f34bf8f="" role="group"><div class="s-game-card__header border-theme-border-light w-full overflow-hidden border rounded-[10px]" data-v-4f34bf8f=""><div class="s-game-card__header-inner-top flex w-full flex-row" data-v-4f34bf8f=""><div class="s-game-card__header-inner-top-inner flex w-full flex-row items-center border-primary @[1024px]/s-game-card-standard:flex-nowrap flex-wrap @[704px]/s-game-card-standard:justify-start @[704px]/s-game-card-standard:border-t-0 @[704px]/s-game-card-standard:border-l-[10px] @[704px]/s-game-card-standard:p-[32px] justify-center border-t-[10px] px-[16px] py-[32px]" data-v-4f34bf8f=""><!-- --><div class="s-game-card__header__team flex items-center @[704px]/s-game-card-standard:mb-0 @[704px]/s-game-card-standard:w-auto @[704px]/s-game-card-standard:flex-nowrap @[704px]/s-game-card-standard:justify-start mb-[16px] w-full flex-wrap justify-center @[1024px]/s-game-card-standard:mr-[16px]" data-v-4f34bf8f=""><div class="s-game-card__header__team-logo relative h-[60px] w-[60px] @[704px]/s-game-card-standard:mb-0 @[704px]/s-game-card-standard:mr-[16px] mb-[16px] mr-0" data-test-id="s-game-card-standard__header-team-logo" data-v-4f34bf8f=""><!--[--><a aria-label="Arkansas Website" data-s-nav-link="" data-test-id="s-game-card-opponent-logo__link" href=
+GAME vs Arkansas Conway, S.C. L, 1-9 Feb 6 (Fri) 12:30 PM Box Score Recap Game Info
+GAMEHTML <div class="s-game-card__header border-theme-border-light w-full overflow-hidden border rounded-[10px]" data-v-4f34bf8f=""><div class="s-game-card__header-inner-top flex w-full flex-row" data-v-4f34bf8f=""><div class="s-game-card__header-inner-top-inner flex w-full flex-row items-center border-primary @[1024px]/s-game-card-standard:flex-nowrap flex-wrap @[704px]/s-game-card-standard:justify-start @[704px]/s-game-card-standard:border-t-0 @[704px]/s-game-card-standard:border-l-[10px] @[704px]/s-game-card-standard:p-[32px] justify-center border-t-[10px] px-[16px] py-[32px]" data-v-4f34bf8f=""><!-- --><div class="s-game-card__header__team flex items-center @[704px]/s-game-card-standard:mb-0 @[704px]/s-game-card-standard:w-auto @[704px]/s-game-card-standard:flex-nowrap @[704px]/s-game-card-standard:justify-start mb-[16px] w-full flex-wrap justify-center @[1024px]/s-game-card-standard:mr-[16px]" data-v-4f34bf8f=""><div class="s-game-card__header__team-logo relative h-[60px] w-[60px] @[704px]/s-game-card-standard:mb-0 @[704px]/s-game-card-standard:mr-[16px] mb-[16px] mr-0" data-test-id="s-game-card-standard__header-team-logo" data-v-4f34bf8f=""><!--[--><a aria-label="Arkansas Website" data-s-nav-link="" data-test-id="s-game-card-opponent-logo__link" href="http://www.arkansasrazorbacks.com/" rel="noopener noreferrer" target="_blank" title="Arkansas"><!--[--><picture data-test-id="s-image-resized__root"><!--[--><!--[--><!--[--><source data-test-id="s-image-resized__source-item--webp" 
+GAME vs Arkansas Conway, S.C. L, 1-9 Feb 6 (Fri) 12:30 PM Box Score Recap
+GAMEHTML <div class="s-game-card__header-inner-top flex w-full flex-row" data-v-4f34bf8f=""><div class="s-game-card__header-inner-top-inner flex w-full flex-row items-center border-primary @[1024px]/s-game-card-standard:flex-nowrap flex-wrap @[704px]/s-game-card-standard:justify-start @[704px]/s-game-card-standard:border-t-0 @[704px]/s-game-card-standard:border-l-[10px] @[704px]/s-game-card-standard:p-[32px] justify-center border-t-[10px] px-[16px] py-[32px]" data-v-4f34bf8f=""><!-- --><div class="s-game-card__header__team flex items-center @[704px]/s-game-card-standard:mb-0 @[704px]/s-game-card-standard:w-auto @[704px]/s-game-card-standard:flex-nowrap @[704px]/s-game-card-standard:justify-start mb-[16px] w-full flex-wrap justify-center @[1024px]/s-game-card-standard:mr-[16px]" data-v-4f34bf8f=""><div class="s-game-card__header__team-logo relative h-[60px] w-[60px] @[704px]/s-game-card-standard:mb-0 @[704px]/s-game-card-standard:mr-[16px] mb-[16px] mr-0" data-test-id="s-game-card-standard__header-team-logo" data-v-4f34bf8f=""><!--[--><a aria-label="Arkansas Website" data-s-nav-link="" data-test-id="s-game-card-opponent-logo__link" href="http://www.arkansasrazorbacks.com/" rel="noopener noreferrer" target="_blank" title="Arkansas"><!--[--><picture data-test-id="s-image-resized__root"><!--[--><!--[--><!--[--><source data-test-id="s-image-resized__source-item--webp" media="(min-width:0px)" srcset="https://images.sidearmdev.com/crop?url=https%3A%2F%2Fdxbhsrqyrr690.cloudfront.net%2Fsidearm
+GAME vs Arkansas Conway, S.C. L, 1-9 Feb 6 (Fri) 12:30 PM Box Score Recap
+GAMEHTML <div class="s-game-card__header-inner-top-inner flex w-full flex-row items-center border-primary @[1024px]/s-game-card-standard:flex-nowrap flex-wrap @[704px]/s-game-card-standard:justify-start @[704px]/s-game-card-standard:border-t-0 @[704px]/s-game-card-standard:border-l-[10px] @[704px]/s-game-card-standard:p-[32px] justify-center border-t-[10px] px-[16px] py-[32px]" data-v-4f34bf8f=""><!-- --><div class="s-game-card__header__team flex items-center @[704px]/s-game-card-standard:mb-0 @[704px]/s-game-card-standard:w-auto @[704px]/s-game-card-standard:flex-nowrap @[704px]/s-game-card-standard:justify-start mb-[16px] w-full flex-wrap justify-center @[1024px]/s-game-card-standard:mr-[16px]" data-v-4f34bf8f=""><div class="s-game-card__header__team-logo relative h-[60px] w-[60px] @[704px]/s-game-card-standard:mb-0 @[704px]/s-game-card-standard:mr-[16px] mb-[16px] mr-0" data-test-id="s-game-card-standard__header-team-logo" data-v-4f34bf8f=""><!--[--><a aria-label="Arkansas Website" data-s-nav-link="" data-test-id="s-game-card-opponent-logo__link" href="http://www.arkansasrazorbacks.com/" rel="noopener noreferrer" target="_blank" title="Arkansas"><!--[--><picture data-test-id="s-image-resized__root"><!--[--><!--[--><!--[--><source data-test-id="s-image-resized__source-item--webp" media="(min-width:0px)" srcset="https://images.sidearmdev.com/crop?url=https%3A%2F%2Fdxbhsrqyrr690.cloudfront.net%2Fsidearm.nextgen.sites%2Fakron.sidearmsports.com%2Fimages%2Flogos%2FArkansas.png&amp;width=
