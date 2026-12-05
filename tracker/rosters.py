@@ -7,6 +7,7 @@ player's bio page for position, class year, jersey number and headshot.
 
 from __future__ import annotations
 
+import base64
 import difflib
 import json
 import re
@@ -218,15 +219,25 @@ def _headshot(soup: BeautifulSoup, page_url: str, names: list[str]) -> str | Non
     """Pick the most likely roster headshot for this player on her bio page."""
     name_sets = [normalize_name(n).split() for n in names]
 
+    def decoded(url: str) -> str:
+        """Image proxies often hide the real file name in base64."""
+        out = unquote(unquote(url))
+        for part in re.findall(r"[A-Za-z0-9_-]{24,}", url):
+            try:
+                out += " " + base64.urlsafe_b64decode(part + "=" * (-len(part) % 4)).decode("utf-8", "ignore")
+            except ValueError:
+                pass
+        return out
+
     def score(url: str, alt: str = "") -> int:
-        text = normalize_name(unquote(unquote(url)))
+        text = normalize_name(decoded(url))
         alt_n = normalize_name(alt)
         pts = 0
         for words in name_sets:
             if words and words[-1] in text:
                 pts = max(pts, 3 if words[0] in text else 1)
-        if alt_n and any(w[-1] in alt_n for w in name_sets if w):
-            pts += 1
+        if alt_n and any(w and w[-1] in alt_n for w in name_sets):
+            pts += 2 if any(w and w[0] in alt_n and w[-1] in alt_n for w in name_sets) else 1
         if re.search(r"crop|headshot|roster", url, re.I):
             pts += 1
         return pts
