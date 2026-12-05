@@ -15,6 +15,8 @@ def describe(url):
     except fetch.FetchError as e:
         return lines + [f"ERROR {e}"]
     lines.append(f"FINAL {p.url} len={len(p.text)}")
+    raw = OUT / "raw"; raw.mkdir(exist_ok=True)
+    (raw / (re.sub(r"[^a-z0-9]+", "_", url.lower().split("//", 1)[-1])[:90] + ".html")).write_text(p.text)
     if p.text.lstrip().startswith("<?xml") or "<rss" in p.text[:500]:
         return lines + ["XML", p.text[:6000]]
     if p.text.lstrip().startswith("BEGIN:VCALENDAR"):
