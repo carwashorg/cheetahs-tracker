@@ -1,7 +1,3 @@
-https://region4sports.com/sports/sball/2025-26/teams/rockvalleycollege
-https://region4sports.com/sports/sball/2025-26/teams/rockvalleycollege?view=lineup
-https://njcaa.org/sports/sball/2025-26/teams/rockvalleycollege
-https://njcaa.org/sports/sball/2025-26/teams/mclennancommunitycollege
-https://njcaa.org/sports/sball/2025-26/teams/mclennan
-https://mclennanathletics.com/sports/sball/2025-26/teams/mclennancommunitycollege
-https://rvcsports.com/sports/softball/schedule/2026?print=true
+https://mclennancc.prestosports.com/sports/sball/2026-27/roster
+https://mclennancc.prestosports.com/sports/sball/2025-26/schedule
+https://mclennanathletics.com/sports/sball/2026-27/roster

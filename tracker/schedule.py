@@ -113,6 +113,8 @@ def make_game(school: dict, team_slug: str, *, day: date, t: time | None, tz_nam
         conference = True  # schools mark conference games with an asterisk
     opponent = re.sub(r"\*", "", opponent)
     opponent = re.sub(r"^(no\.\s*\d+|#\s*\d+|\(\d+\))\s+", "", opponent.strip(), flags=re.I)  # rankings
+    opponent = re.sub(r"^\d{1,2}\s+(?=[A-Z])", "", opponent)  # tournament seeds: "4 LSU"
+    opponent = re.sub(r"^free admission\s+", "", opponent, flags=re.I)
     opponent = " ".join(opponent.split())
     m = CONF_TAG_RX.search(opponent)  # WMT sites tag conference games: "Texas (SEC)"
     if m:

@@ -13,6 +13,12 @@ def describe(url):
     try:
         p = fetch.get(url)
     except fetch.FetchError as e:
+        import requests
+        try:
+            r = requests.get(url, headers={"User-Agent": fetch.USER_AGENT}, timeout=30)
+            lines += [f"RAW status={r.status_code} headers={dict(r.headers)}", r.text[:1500]]
+        except Exception as x:
+            lines.append(f"RAW error {x}")
         return lines + [f"ERROR {e}"]
     lines.append(f"FINAL {p.url} len={len(p.text)}")
     raw = OUT / "raw"; raw.mkdir(exist_ok=True)

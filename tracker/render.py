@@ -444,8 +444,31 @@ def render(season: int, settings: dict, log: list[str]) -> None:
     # can move him to any other honoree or honored news item on each visit.
     tt_pick = None  # chosen in the browser (site.js) so he moves around between visits
 
+    # Score ticker: each team's last final score and next game, as short names.
+    from .abbr import abbreviate
+    abbr_extra = load_json(DATA / "abbreviations.json", {})
+    ticker = []
+    for t in sorted(team_cards, key=lambda t: t["name"]):
+        me = t["school"].get("abbr") or abbreviate(t["name"], abbr_extra)
+        nxt, last = next_and_last(games_for(t["slug"]), as_of)
+        sep = lambda g: "@" if g["home_away"] == "away" else "vs"
+        if last:
+            ticker.append({"kind": "final", "team": me, "opp": abbreviate(last["opponent"], abbr_extra),
+                           "us": last["score_us"], "them": last["score_them"], "result": last["result"],
+                           "note": "F" + (f"/{m.group(1)}" if (m := re.search(r"(\d+)\s*inn", str(last.get("note") or ""))) else ""),
+                           "day": date.fromisoformat(last["date"]).strftime("%-m/%-d"), "slug": t["slug"]})
+        if nxt:
+            lab = sch.central_label(nxt)
+            ticker.append({"kind": "next", "team": me, "sep": sep(nxt), "opp": abbreviate(nxt["opponent"], abbr_extra),
+                           "day": date.fromisoformat(nxt["date"]).strftime("%a %-m/%-d"),
+                           "time": lab["ct"] if nxt["status"] == "scheduled" else nxt["status"].title(),
+                           "slug": t["slug"]})
+        if not last and not nxt:
+            ticker.append({"kind": "tba", "team": me, "slug": t["slug"]})
+
     now_ct = datetime.now(CENTRAL)
     ctx = {
+        "ticker": ticker,
         "settings": settings, "season": season, "as_of": as_of, "state": state, "opener": opener,
         "updated": now_ct.strftime("%a %b %-d, %Y · %-I:%M %p CT"), "stats_season": shown,
         "cards": cards, "boards": boards, "board_groups": board_groups, "boards_count": len(rows), "team_cards": team_cards,

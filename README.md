@@ -83,6 +83,13 @@ The tracker is a polite visitor. It names itself, waits 2 seconds between pages 
 
 Known limits:
 
+- **Junior colleges (NJCAA)** work a bit differently. McLennan and Rock Valley are junior colleges:
+  - Their schedules and results come from the school site, like everyone else. Exhibitions against four-year schools show on the schedule, but don't count in the record.
+  - Game stats aren't shown. Junior-college stats sites (the NJCAA and regional sites) block automated readers, so the card says so instead of showing numbers.
+  - They aren't in the NCAA RPI, so their team cards show "NJCAA" instead of an RPI rank.
+  - To add a junior college, copy the McLennan or Rock Valley entry in `data/schools.json` and keep `"junior_college": true` and `"rpi": false`.
+  - McLennan's site sometimes turns the tracker away. When it does, the site keeps the last good copy and the build log says so.
+
 - **Google News isn't used.** Google's robots rules ask automated readers to stay out of its news search. News comes from school and conference sites instead.
 - **NCAA's stats site** (stats.ncaa.org) blocks automated readers, so it can't be a backup.
 - **X (Twitter) is a link, not a feed.** X charges for its API and blocks automated readers, so the site doesn't show posts from X. Each team card has a "Follow on X" link to the team's official softball account, but only when the school links that account on its own softball pages. That way the site never guesses a handle. To add or fix one, put `"x_handle": "PennSoftball"` (for example) under the school in [`data/schools.json`](data/schools.json). That always wins.
@@ -100,11 +107,13 @@ Known limits:
   - **Week:** 2+ home runs, or .500+ with at least 8 at-bats; a pitcher with 10+ innings and no more than 1 earned run.
   - **News:** a headline naming an honor (Player, Pitcher or Freshman of the Week or Year; All-American; All-Conference; no-hitter; perfect game; walk-off; grand slam; record).
   - Hover over or tap him to see why he showed up. There's also a tiny Tiny Tyson hiding in the page footer.
-- **Leaderboard qualifying:** batting average needs 2 plate appearances per team game. ERA and WHIP need 1 inning pitched per team game. Players below that show in a lighter "not yet qualified" style.
+- **Leaderboards** show the top 3 in each category. Offense: batting average, home runs, slugging, on-base percentage and stolen bases. Pitching: innings pitched, ERA, WHIP and strikeouts. A category with no numbers yet is hidden.
+- **Leaderboard qualifying:** batting average, slugging and on-base need 2 plate appearances per team game. ERA and WHIP need 1 inning pitched per team game. Once anyone qualifies, only qualified players lead those boards. Before that, players show in a lighter "not yet qualified" style. Counting stats (home runs, steals, innings, strikeouts) have no minimum.
+- **Player cards** are in alphabetical order by last name.
 
 ## Which season is shown
 
-[`data/settings.json`](data/settings.json) has `"season": "auto"`. From August on, the site shows the upcoming season. Returning players show last season's final stats, labeled as such, until they play in the new season. Freshmen get a "College debut coming" card until their first game. To pin a season, change `"auto"` to a year like `2027`.
+[`data/settings.json`](data/settings.json) has `"season": "auto"`. From August on, the site shows the upcoming season. Nothing needs to be cleared when a new season starts. Leaderboards show last season's final stats until the first refresh that finds new-season stats, then switch to the new season. Each returning player's card shows her last-season final line, labeled "final", until she plays her first game of the new season. Old seasons stay saved in `data/stats/`. Freshmen get a "College debut coming" card until their first game. To pin a season, change `"auto"` to a year like `2027`.
 
 ## Publishing (one-time setup)
 

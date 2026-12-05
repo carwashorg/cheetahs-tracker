@@ -222,3 +222,24 @@ details { margin-top: 10px; } summary { cursor: pointer; color: var(--gold-2); f
 .stats tr.career td { font-weight: 700; color: var(--gold-2); border-top: 2px solid var(--line); }
 
 .rank { white-space: nowrap; }
+
+/* Score ticker (cable-news style crawl) */
+.ticker { display: flex; align-items: stretch; background: #0a0b0e; border-bottom: 2px solid var(--gold); font: 600 .9rem var(--head); letter-spacing: .02em; overflow: hidden; }
+.ticker__label { flex: none; display: flex; align-items: center; padding: 0 12px; background: var(--gold); color: #111; text-transform: uppercase; letter-spacing: .1em; font-weight: 700; }
+.ticker__viewport { flex: 1; overflow: hidden; }
+.ticker__track { display: flex; width: max-content; animation: ticker var(--dur, 40s) linear infinite; }
+.ticker:hover .ticker__track, .ticker:focus-within .ticker__track { animation-play-state: paused; }
+.ticker__list { display: flex; margin: 0; padding: 0; list-style: none; }
+.tk a { display: flex; gap: 8px; align-items: baseline; padding: 7px 18px; color: var(--text); text-decoration: none; white-space: nowrap; border-right: 1px solid #2a2d35; }
+.tk a:hover { color: var(--gold-2); }
+.tk__team { color: #cfd3da; }
+.tk__win { color: #fff; font-weight: 700; }
+.tk__sep { color: var(--muted); font-size: .8em; }
+.tk__meta { color: var(--gold-2); font-size: .8em; text-transform: uppercase; }
+@keyframes ticker { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+@media (prefers-reduced-motion: reduce) {
+  .ticker__viewport { overflow-x: auto; }
+  .ticker__track { animation: none; }
+  .ticker__list[aria-hidden="true"] { display: none; }
+}
+@media (max-width: 640px) { .ticker { font-size: .8rem; } .tk a { padding: 6px 12px; } .ticker__label { padding: 0 8px; } }
