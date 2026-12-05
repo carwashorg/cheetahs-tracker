@@ -1,0 +1,42 @@
+{
+  "season": 2025,
+  "fetched_at": "2026-12-05T19:31:24+00:00",
+  "teams": {
+    "south-carolina": {
+      "source": null,
+      "url": null,
+      "error": "all sources failed"
+    },
+    "georgia-tech": {
+      "source": null,
+      "url": null,
+      "error": "all sources failed"
+    },
+    "northwestern": {
+      "source": null,
+      "url": null,
+      "error": "all sources failed"
+    },
+    "creighton": {
+      "source": "School athletics site",
+      "url": "https://gocreighton.com/sports/softball/stats/2025",
+      "error": null
+    },
+    "cal-poly": {
+      "source": "School athletics site",
+      "url": "https://gopoly.com/sports/softball/stats/2025",
+      "error": null
+    },
+    "akron": {
+      "source": "School athletics site",
+      "url": "https://gozips.com/sports/softball/stats/2025",
+      "error": null
+    },
+    "penn": {
+      "source": "School athletics site",
+      "url": "https://pennathletics.com/sports/softball/stats/2025",
+      "error": null
+    }
+  },
+  "players": {}
+}

@@ -1,0 +1,27 @@
+{
+  "fetched_at": "2026-12-05T19:37:16+00:00",
+  "items": [
+    {
+      "title": "Penn Softball Welcomes Six Newcomers",
+      "url": "https://pennathletics.com/news/2026/9/25/penn-softball-welcomes-six-newcomers.aspx",
+      "source": "Penn Athletics",
+      "date": "2026-09-25T14:30:00-05:00",
+      "players": [
+        "ana-cisek"
+      ],
+      "summary": "Penn Athletics story that mentions Ana Cisek (Penn).",
+      "honor": false
+    },
+    {
+      "title": "Mustangs Host UC Davis May 1-2 to Close 2026 Season",
+      "url": "https://gopoly.com/news/2026/4/28/softball-mustangs-host-uc-davis-may-1-2-to-close-2026-season",
+      "source": "Cal Poly Athletics",
+      "date": "2026-04-28T12:12:00-08:00",
+      "players": [
+        "karina-choi"
+      ],
+      "summary": "Cal Poly Athletics story that mentions Karina Choi (Cal Poly).",
+      "honor": false
+    }
+  ]
+}

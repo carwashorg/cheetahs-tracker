@@ -1,0 +1,141 @@
+{
+  "released": false,
+  "source": null,
+  "url": null,
+  "teams": [],
+  "top25": null,
+  "poll": {
+    "name": "ESPN.com/USA Softball Top 25",
+    "url": "https://www.ncaa.com/rankings/softball/d1/espncom/usa-softball",
+    "note": "Through Games JUN. 5, 2026",
+    "teams": [
+      {
+        "rank": 1,
+        "team": "Texas",
+        "record": "53-12"
+      },
+      {
+        "rank": 2,
+        "team": "Texas Tech",
+        "record": "61-10"
+      },
+      {
+        "rank": 3,
+        "team": "Alabama",
+        "record": "56-9"
+      },
+      {
+        "rank": 4,
+        "team": "Tennessee",
+        "record": "49-12"
+      },
+      {
+        "rank": 5,
+        "team": "Nebraska",
+        "record": "52-8"
+      },
+      {
+        "rank": 6,
+        "team": "UCLA",
+        "record": "53-10"
+      },
+      {
+        "rank": 7,
+        "team": "Arkansas",
+        "record": "47-13"
+      },
+      {
+        "rank": 8,
+        "team": "Mississippi State",
+        "record": "43-21"
+      },
+      {
+        "rank": 9,
+        "team": "Oklahoma",
+        "record": "52-10"
+      },
+      {
+        "rank": 10,
+        "team": "Florida",
+        "record": "52-12"
+      },
+      {
+        "rank": 11,
+        "team": "Georgia",
+        "record": "41-20"
+      },
+      {
+        "rank": 12,
+        "team": "Duke",
+        "record": "43-17"
+      },
+      {
+        "rank": 13,
+        "team": "Arizona State",
+        "record": "45-18"
+      },
+      {
+        "rank": 14,
+        "team": "Oklahoma State",
+        "record": "41-17"
+      },
+      {
+        "rank": 15,
+        "team": "LSU",
+        "record": "40-19"
+      },
+      {
+        "rank": 16,
+        "team": "UCF",
+        "record": "41-19-1"
+      },
+      {
+        "rank": 17,
+        "team": "Florida State",
+        "record": "52-10"
+      },
+      {
+        "rank": 18,
+        "team": "Virginia Tech",
+        "record": "48-12"
+      },
+      {
+        "rank": 19,
+        "team": "Texas A&M",
+        "record": "38-19"
+      },
+      {
+        "rank": 20,
+        "team": "Oregon",
+        "record": "41-14"
+      },
+      {
+        "rank": 21,
+        "team": "Arizona",
+        "record": "37-18"
+      },
+      {
+        "rank": 22,
+        "team": "Stanford",
+        "record": "39-15"
+      },
+      {
+        "rank": 23,
+        "team": "Grand Canyon",
+        "record": "54-10"
+      },
+      {
+        "rank": 24,
+        "team": "Clemson",
+        "record": "34-22"
+      },
+      {
+        "rank": 0,
+        "team": "Ole Miss",
+        "record": "36-26"
+      }
+    ]
+  },
+  "all_ranks": {},
+  "fetched_at": "2026-12-05T19:37:21+00:00"
+}
