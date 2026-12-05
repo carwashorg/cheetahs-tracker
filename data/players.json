@@ -5,7 +5,10 @@
     "division": "D1",
     "roster_url": "",
     "aliases": [],
-    "news_keywords": ["South Carolina softball", "Gamecocks"],
+    "news_keywords": [
+      "South Carolina softball",
+      "Gamecocks"
+    ],
     "active": true
   },
   {
@@ -14,7 +17,10 @@
     "division": "D1",
     "roster_url": "",
     "aliases": [],
-    "news_keywords": ["South Carolina softball", "Gamecocks"],
+    "news_keywords": [
+      "South Carolina softball",
+      "Gamecocks"
+    ],
     "active": true
   },
   {
@@ -23,7 +29,10 @@
     "division": "D1",
     "roster_url": "",
     "aliases": [],
-    "news_keywords": ["Georgia Tech softball", "Yellow Jackets"],
+    "news_keywords": [
+      "Georgia Tech softball",
+      "Yellow Jackets"
+    ],
     "active": true
   },
   {
@@ -32,7 +41,10 @@
     "division": "D1",
     "roster_url": "",
     "aliases": [],
-    "news_keywords": ["Northwestern softball", "Wildcats"],
+    "news_keywords": [
+      "Northwestern softball",
+      "Wildcats"
+    ],
     "active": true
   },
   {
@@ -40,8 +52,13 @@
     "school": "Creighton",
     "division": "D1",
     "roster_url": "",
-    "aliases": ["Chiqui Vazquez"],
-    "news_keywords": ["Creighton softball", "Bluejays"],
+    "aliases": [
+      "Chiqui Vazquez"
+    ],
+    "news_keywords": [
+      "Creighton softball",
+      "Bluejays"
+    ],
     "active": true
   },
   {
@@ -50,16 +67,24 @@
     "division": "D1",
     "roster_url": "",
     "aliases": [],
-    "news_keywords": ["Cal Poly softball", "Mustangs"],
+    "news_keywords": [
+      "Cal Poly softball",
+      "Mustangs"
+    ],
     "active": true
   },
   {
     "name": "Sam Lehnherr",
-    "school": "Toledo",
+    "school": "Akron",
     "division": "D1",
     "roster_url": "",
-    "aliases": [],
-    "news_keywords": ["Toledo softball", "Rockets"],
+    "aliases": [
+      "Sammy Lehnherr"
+    ],
+    "news_keywords": [
+      "Akron softball",
+      "Zips"
+    ],
     "active": true
   },
   {
@@ -67,8 +92,13 @@
     "school": "Penn",
     "division": "D1",
     "roster_url": "",
-    "aliases": [],
-    "news_keywords": ["Penn softball", "Quakers"],
+    "aliases": [
+      "Giuliana Cisek"
+    ],
+    "news_keywords": [
+      "Penn softball",
+      "Quakers"
+    ],
     "active": true
   }
 ]

@@ -47,5 +47,12 @@
     "conference": "Ivy League",
     "athletics_site": "https://pennathletics.com",
     "roster_url": "https://pennathletics.com/sports/softball/roster"
+  },
+  "Akron": {
+    "slug": "akron",
+    "nickname": "Zips",
+    "conference": "MAC",
+    "athletics_site": "https://gozips.com",
+    "roster_url": "https://gozips.com/sports/softball/roster"
   }
 }
