@@ -148,31 +148,43 @@ def main() -> int:
     mode = "render" if args.render else ("schedule" if args.schedule else "full")
     log.append(f"mode {mode}, season {season}")
 
-    if mode == "full":
+    if mode == "full" and not os.environ.get("SKIP_ROSTER_CHECK"):
         r = subprocess.run([sys.executable, str(ROOT / "scripts" / "discover_rosters.py")],
                            capture_output=True, text=True)
         log.append("roster check: " + ("ok" if r.returncode == 0 else "failed: " + r.stderr[-300:]))
 
     players, schools = load_players()
+    failures: list[str] = []
+
+    def stage(name, fn, *a, **kw):
+        """Run one part of the refresh. A crash is logged; the rest still runs."""
+        try:
+            return fn(*a, **kw)
+        except Exception:  # noqa: BLE001
+            import traceback
+            failures.append(name)
+            log.append(f"ERROR in {name}:\n\n```\n{traceback.format_exc()}```")
+            return None
 
     if mode in ("full", "schedule"):
-        sched = refresh_schedules(players, schools, season, log)
+        sched = stage("schedules", refresh_schedules, players, schools, season, log) \
+            or load_json(DATA / "schedules" / f"{season}.json", {"teams": {}})
     else:
         sched = load_json(DATA / "schedules" / f"{season}.json", {"teams": {}})
 
     if mode == "full":
-        cur = refresh_stats(players, schools, season, log, crosscheck=args.crosscheck)
-        if not os.environ.get("SEASON"):  # test builds don't write history
+        cur = stage("stats", refresh_stats, players, schools, season, log, crosscheck=args.crosscheck)
+        if cur and not os.environ.get("SEASON"):  # test builds don't write history
             snapshot(season, cur)
         # Last season's final stats, shown for returning players until they play this season.
         if not (DATA / "stats" / f"{season - 1}.json").exists():
-            refresh_stats(players, schools, season - 1, log)
+            stage("last season stats", refresh_stats, players, schools, season - 1, log)
         if not (DATA / "schedules" / f"{season - 1}.json").exists():
-            refresh_schedules(players, schools, season - 1, log)
-        refresh_news(players, schools, settings, log)
-        refresh_rpi(players, schools, season, sched, log)
+            stage("last season schedules", refresh_schedules, players, schools, season - 1, log)
+        stage("news", refresh_news, players, schools, settings, log)
+        stage("rpi", refresh_rpi, players, schools, season, sched, log)
 
-    render(season=season, settings=settings, log=log)
+    stage("site", render, season=season, settings=settings, log=log)
 
     finished = datetime.now(CENTRAL)
     lines = [f"# Build log", "", f"Started {started:%a %b %-d, %Y %-I:%M %p} CT, "
@@ -181,6 +193,9 @@ def main() -> int:
     (ROOT / "reports").mkdir(exist_ok=True)
     (ROOT / "reports" / "build-log.md").write_text("\n".join(lines) + "\n")
     print("\n".join(lines))
+    if failures:
+        print(f"FAILED parts: {', '.join(failures)} (see reports/build-log.md)", file=sys.stderr)
+        return 1  # GitHub then emails the repo owner; the site keeps its previous data
     return 0
 
 

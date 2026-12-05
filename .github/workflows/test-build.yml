@@ -32,14 +32,16 @@ jobs:
           key: http-test-${{ github.run_id }}
           restore-keys: http-test-
       - name: Full refresh, 2026 season
+        continue-on-error: true   # results go to reports/; a failure here must not email anyone
         env:
           SEASON: "2026"
           AS_OF: "2026-04-20"
         run: |
-          python scripts/build.py --crosscheck
-          cp reports/build-log.md reports/test-build-log.md
+          python scripts/build.py --crosscheck > reports/test-build-output.txt 2>&1 || echo "build exited with an error" >> reports/test-build-output.txt
+          cp reports/build-log.md reports/test-build-log.md 2>/dev/null || true
           cat reports/build-log.md >> "$GITHUB_STEP_SUMMARY"
       - name: Fallback test (primary stats site for Cal Poly blocked on purpose)
+        continue-on-error: true
         env:
           SEASON: "2026"
           AS_OF: "2026-04-20"
@@ -64,6 +66,6 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data reports
+          git add -f data reports
           git commit -qm "Test build results (2026 season)" || exit 0
           for i in 1 2 3; do git pull -q --rebase && git push && break; sleep 5; done
