@@ -1,0 +1,55 @@
+## Molly McAnally https://ramblinwreck.com/sports/w-softbl/roster/player/molly-mcanally
+LABEL: <div class="profile-fields-item roster-bio__field"><small class="profile-fields-item__label">Position</small><span class="profile-fields-item__value">UTL</span></div>
+LABEL: <div class="profile-fields-item roster-bio__field"><small class="profile-fields-item__label">Year</small><span class="profile-fields-item__value">Freshman</span></div>
+IMG: <img alt="" class="header__logo-image v-lazy-image" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"/>
+IMG: <img alt="" class="header__logo-text v-lazy-image" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"/>
+IMG: <img alt="20260326_GTSB-Wide-Stadium-BANNER" class="image image--alignment image--center roster-player-hero-image__image v-lazy-image" data-v-122f871d="" loading="lazy" role="presentation" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" title="20260326_GTSB Wide 
+IMG: <img alt="Molly McAnally" class="roster-bio-photo__image v-lazy-image" id="259217" mime_type="image/png" original_name="GTSB26.MollyMcAnally.png" sizes="(min-width: 1920px) 3840px, (min-width: 1440px) 1920px, (min-width: 1024px) 1200px, (min-width: 640px) 1024px, 100vw" src="data:image/gif;base64,R0
+IMG: <img alt="Molly McAnally" class="roster-bio-photo__image v-lazy-image" id="259217" mime_type="image/png" original_name="GTSB26.MollyMcAnally.png" sizes="(min-width: 1920px) 3840px, (min-width: 1440px) 1920px, (min-width: 1024px) 1200px, (min-width: 640px) 1024px, 100vw" src="data:image/gif;base64,R0
+IMG: <img alt="ACC_Primary_Digital_DBG" class="image image--default sponsors-item__logo v-lazy-image" data-v-122f871d="" loading="lazy" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"/>
+IMG: <img alt="Legends_Primary_White" class="image image--default sponsors-item__logo v-lazy-image" data-v-122f871d="" loading="lazy" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"/>
+IMG: <img alt="Delta_w_r-3" class="image image--default sponsors-item__logo v-lazy-image" data-v-122f871d="" loading="lazy" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"/>
+IMG: <img alt="GeorgiaTech_White" class="image image--default sponsors-item__logo v-lazy-image" data-v-122f871d="" loading="lazy" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"/>
+IMG: <img alt="UA_Lockup_Vertical_Wht_R26" class="image image--default sponsors-item__logo v-lazy-image" data-v-122f871d="" loading="lazy" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"/>
+IMG: <img alt="" class="main-footer__logo v-lazy-image" data-v-5f8ea376="" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"/>
+IMG: <img alt="" class="main-footer__logo-text v-lazy-image" data-v-5f8ea376="" height="50" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" width="119"/>
+OG: https://ramblinwreck.com/imgproxy/JiqhIe811-jQz01ro4nkbSvmQ8hs5f95hKQPu_tqtfk/rs:fit:1980:0:0:0/g:ce:0:0/q:90/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL3JhbWJsaW53cmVjay1jb20tcHJvZC8yMDI2LzA5LzI0L1I1V3lDTjVCZVRlS21IWGo2YUhPTjl6VU1lWkRveFJEdE9mSHVDTUcucG5n.png
+
+## Hunter Lewis https://nusports.com/sports/softball/roster/player/hunter-lewis
+LABEL: <div class="profile-fields-item roster-bio-meta__profile-field"><small class="profile-fields-item__label">Position</small><span class="profile-fields-item__value">RHP /UTL</span></div>
+LABEL: <div class="profile-fields-item roster-bio-meta__profile-field"><small class="profile-fields-item__label">Class</small><span class="profile-fields-item__value">First Year</span></div>
+LABEL: <div class="profile-fields-item roster-bio-meta__profile-field"><small class="profile-fields-item__label">Hometown</small><span class="profile-fields-item__value">Highland Park, Illinois</span></div>
+IMG: <img alt="Northwestern Wildcats - Official Athletics Website" class="header__logo-image v-lazy-image" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"/>
+IMG: <img alt="Hunter Lewis" caption="September 29, 2026, Evanston, IL: Members of the Northwestern Softball team pose for headshot photos as part of Internal Media Days at Walter Athletics Center in Evanston, IL on Tuesday, September 29, 2026. (Photo by Ryan Kuttler/Northwestern Athletics)" class="roste
+IMG: <img alt="Hunter Lewis" caption="September 29, 2026, Evanston, IL: Members of the Northwestern Softball team pose for headshot photos as part of Internal Media Days at Walter Athletics Center in Evanston, IL on Tuesday, September 29, 2026. (Photo by Ryan Kuttler/Northwestern Athletics)" class="roste
+IMG: <img alt="NCAA logo website" class="image image--default sponsors-item__logo v-lazy-image" data-v-122f871d="" loading="lazy" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"/>
+IMG: <img alt="BTN logo website" class="image image--default sponsors-item__logo v-lazy-image" data-v-122f871d="" loading="lazy" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"/>
+IMG: <img alt="UA logo website" class="image image--default sponsors-item__logo v-lazy-image" data-v-122f871d="" loading="lazy" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"/>
+IMG: <img alt="NM White" class="image image--default sponsors-item__logo v-lazy-image" data-v-122f871d="" loading="lazy" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"/>
+IMG: <img alt="JPM Bigger" class="image image--default sponsors-item__logo v-lazy-image" data-v-122f871d="" loading="lazy" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"/>
+IMG: <img alt="CokeScript white" class="image image--default sponsors-item__logo v-lazy-image" data-v-122f871d="" loading="lazy" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7"/>
+OG: https://nusports.com/imgproxy/9JTL3A1L87S-cT2XZczA58xsDkzzMS6p9EFikUKFGcg/rs:fit:1980:0:0:0/g:ce:0:0/q:90/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL251c3BvcnRzLWNvbS1wcm9kLzIwMjYvMTAvMDgvRW1SV1lEU0YyYm9YdVlVOVpKMEpyaURUdXAxb0VyZFlzakVIY0g5Vi5qcGc.jpg
+
+## Sam Lehnherr roster entries
+Jersey Number 1 | https://utrockets.com/sports/softball/roster/delilah-navarro/10893
+Jersey Number 3 | https://utrockets.com/sports/softball/roster/lyla-turmell/10766
+Jersey Number 4 | https://utrockets.com/sports/softball/roster/taylor-fitzgerald/10768
+Jersey Number 5 | https://utrockets.com/sports/softball/roster/savvanna-riall/10765
+Jersey Number 7 | https://utrockets.com/sports/softball/roster/emma-thomas/10762
+Jersey Number 9 | https://utrockets.com/sports/softball/roster/madison-rishel/10761
+Jersey Number 13 | https://utrockets.com/sports/softball/roster/payton-pudlowski/10701
+Jersey Number 14 | https://utrockets.com/sports/softball/roster/kaydee-absher/10763
+Jersey Number 17 | https://utrockets.com/sports/softball/roster/jessica-miller/10767
+Jersey Number 18 | https://utrockets.com/sports/softball/roster/aubrey-hensley/10696
+Jersey Number 21 | https://utrockets.com/sports/softball/roster/mady-yackee/10704
+Jersey Number 22 | https://utrockets.com/sports/softball/roster/lianna-palacios/10764
+Jersey Number 23 | https://utrockets.com/sports/softball/roster/karman-rowe/10827
+Jersey Number 24 | https://utrockets.com/sports/softball/roster/cara-edwards/10826
+Jersey Number 25 | https://utrockets.com/sports/softball/roster/jenna-bloomfield/10692
+Jersey Number 27 | https://utrockets.com/sports/softball/roster/jenna-gober/10694
+Jersey Number 28 | https://utrockets.com/sports/softball/roster/katie-mcdonald/10699
+Jersey Number 29 | https://utrockets.com/sports/softball/roster/jayleigh-thomas/10703
+Jersey Number 33 | https://utrockets.com/sports/softball/roster/olivia-signorino/10702
+Jersey Number 44 | https://utrockets.com/sports/softball/roster/payton-abiley/10691
+Jersey Number 77 | https://utrockets.com/sports/softball/roster/ava-golightly/10695
+Jersey Number 99 | https://utrockets.com/sports/softball/roster/reese-poston/10700
