@@ -294,7 +294,7 @@ def _wrong_season(html: str, games: list[dict], season: int) -> str | None:
     Catch that so last year's games are never relabeled as next year's."""
     from .util import today_central
     today = today_central().isoformat()
-    if any(g.get("result") and g["date"] > today for g in games):
+    if any(g.get("result") and g["date"] > today for g in games or []):
         return "page shows results for future dates, so it is really another season"
     m = re.search(r"<title>(.*?)</title>", html or "", re.S | re.I)
     years = set(re.findall(r"20\d\d", m.group(1))) if m else set()
@@ -313,7 +313,7 @@ def team_schedule(school_name: str, school: dict, season: int, log: list[str]) -
             continue
         games = parse_nextgen(page.text, school, slug, season, page.url) \
             or parse_table(page.text, school, slug, season, page.url)
-        wrong = _wrong_season(page.text, games, season)
+        wrong = _wrong_season(page.text, games, season) if games else None
         if games and wrong:
             log.append(f"schedule {school_name} {season}: {label} skipped, {wrong} ({url})")
             continue
