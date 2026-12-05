@@ -1,6 +1,6 @@
 # Build log
 
-Started Sat Dec 5, 2026 3:31 PM CT, finished 3:31 PM CT. Mode: schedule. Season: 2027.
+Started Sat Dec 5, 2026 3:36 PM CT, finished 3:36 PM CT. Mode: schedule. Season: 2027.
 
 - mode schedule, season 2027
 - schedule Akron 2027: School athletics schedule page had no games recognized (https://gozips.com/sports/softball/schedule/2027)
@@ -16,6 +16,7 @@ Started Sat Dec 5, 2026 3:31 PM CT, finished 3:31 PM CT. Mode: schedule. Season:
 - schedule Penn 2027: School athletics schedule page had no games recognized (https://pennathletics.com/sports/softball/schedule/2027?print=true)
 - schedule Penn 2027: School schedule grid view had no games recognized (https://pennathletics.com/sports/softball/schedule/2027?grid=true)
 - schedule Rock Valley 2027: School athletics schedule page had no games recognized (https://rvcsports.com/sports/softball/schedule/2026-27?print=true)
+- schedule Rock Valley 2027: School schedule page (other season label) had no games recognized (https://rvcsports.com/sports/softball/schedule/2027?print=true)
 - schedule Rock Valley 2027: School schedule grid view had no games recognized (https://rvcsports.com/sports/softball/schedule/2026-27?grid=true)
 - schedule South Carolina 2027: using School athletics schedule page (https://gamecocksonline.com/sports/softball/schedule/season/2027/), 55 games
 - schedule UIC 2027: School athletics schedule page had no games recognized (https://uicflames.com/sports/softball/schedule/2027?print=true)
