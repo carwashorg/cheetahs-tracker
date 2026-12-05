@@ -1,0 +1,93 @@
+URL https://gamecocksonline.com/sports/softball/schedule/season/2026/
+FINAL https://gamecocksonline.com/sports/softball/schedule/season/2026/ len=445923
+TITLE Softball Schedule 2026 – University of South Carolina Athletics
+TABLE 0 id=None class=None caption=None
+  HDR Date | Prefix | Opponent | Location | Time | Results | Media
+  ROW Thursday, February 5 | vs. | Virginia Tech | Columbia, S.C. | 6:00 pm | L 4-8 | Box Score Recap
+  LINK /boxscore/sb-vs-virginia-tech-2-5-26/
+  ROW Friday, February 6 | vs. | Syracuse | Columbia, S.C. | 3:00 pm | W 15-2 (5) | Box Score Recap
+  LINK /boxscore/sb-vs-syracuse-2-7-26/
+  ROW Saturday, February 7 | vs. | Virginia Tech | Columbia, S.C. | 5:30 pm | L 5-8 | Box Score Recap
+  LINK /boxscore/sb-vs-virginia-tech-2-7-26/
+A /sports/baseball/schedule/ :: Schedule
+A /sports/mbball/schedule/ :: Schedule
+A /sports/football/schedule/ :: Schedule
+A /sports/mgolf/schedule/ :: Schedule
+A /sports/msoc/schedule/ :: Schedule
+A /sports/swimming/schedule/ :: Schedule
+A /sports/mten/schedule/ :: Schedule
+A /sports/track/schedule/ :: Schedule
+A /sports/wbball/schedule/ :: Schedule
+A /sports/bvball/schedule/ :: Schedule
+A /sports/wcross/schedule/ :: Schedule
+A /sports/equestrian/schedule/ :: Schedule
+A /sports/wgolf/schedule/ :: Schedule
+A /sports/wsoc/schedule/ :: Schedule
+A /sports/softball/schedule/ :: Schedule
+A /sports/wten/schedule/ :: Schedule
+A /sports/wvball/schedule/ :: Schedule
+A /all-sports-schedule/ :: All Sports Calendar
+A /sports/softball/cumestats/season/2026/ :: Stats
+A https://storage.googleapis.com/gamecocksonline-com/2025/07/320934b0-2026-sb-record-book.pdf :: (Opens in a new tab) Record Book
+A https://storage.googleapis.com/gamecocksonline-com/2022/06/5392cab2-medical_release_form_camps.pdf :: (Opens in a new tab) Camps Medical Release Form
+A /boxscore/sb-vs-virginia-tech-2-5-26/ :: Box Score
+A /boxscore/sb-vs-syracuse-2-7-26/ :: Box Score
+A /boxscore/sb-vs-virginia-tech-2-7-26/ :: Box Score
+A /boxscore/sb-vs-binghamton-2-8-26/ :: Box Score
+A /boxscore/sb-vs-winthrop-2-8-26/ :: Box Score
+A /boxscore/sb-vs-louisville-2-13-26/ :: Box Score
+A /boxscore/sb-vs-boston-university-2-13-26/ :: Box Score
+A /boxscore/sb-vs-boston-university-2-14-26/ :: Box Score
+A /boxscore/sb-vs-kennesaw-state-2-14-26/ :: Box Score
+A /boxscore/sb-vs-washington-2-19-26/ :: Box Score
+A /boxscore/sb-vs-nebraska-2-20-26/ :: Box Score
+A /boxscore/sb-vs-oregon-2-20-26/ :: Box Score
+A /boxscore/sb-vs-ucla-2-21-26/ :: Box Score
+A /boxscore/sb-vs-saint-marys-2-21-26/ :: Box Score
+A /boxscore/sb-vs-charlotte-2-24-26/ :: Box Score
+A /boxscore/sb-at-winthrop-2-25-26/ :: Box Score
+A /boxscore/sb-vs-marist-2-27-26/ :: Box Score
+A /boxscore/sb-vs-uab-2-28-26/ :: Box Score
+A /boxscore/sb-vs-marist-2-28-26/ :: Box Score
+A /boxscore/sb-vs-queens-university-charlotte-3-1-26/ :: Box Score
+A /boxscore/sb-vs-queens-university-charlotte-3-1-26-2/ :: Box Score
+A /boxscore/sb-vs-texas-3-6-26/ :: Box Score
+A /boxscore/sb-vs-texas-3-7-26/ :: Box Score
+A /boxscore/sb-vs-texas-3-8-26/ :: Box Score
+A /boxscore/sb-vs-duke-3-10-26/ :: Box Score
+A /boxscore/sb-at-coastal-carolina-3-11-26/ :: Box Score
+A /boxscore/sb-vs-boston-college-3-13-26/ :: Box Score
+A /boxscore/sb-vs-boston-college-3-14-26/ :: Box Score
+A /boxscore/sb-vs-boston-college-3-15-26/ :: Box Score
+A /boxscore/sb-vs-georgia-southern-3-18-26/ :: Box Score
+A /boxscore/sb-vs-lsu-3-20-26/ :: Box Score
+A /boxscore/sb-vs-lsu-3-21-26/ :: Box Score
+A /boxscore/sb-vs-lsu-3-22-26/ :: Box Score
+A /boxscore/sb-vs-clemson-3-25-26/ :: Box Score
+A /boxscore/sb-at-mississippi-state-3-28-26/ :: Box Score
+A /boxscore/sb-at-mississippi-state-3-29-26/ :: Box Score
+A /boxscore/sb-at-mississippi-state-3-30-26/ :: Box Score
+A /boxscore/sb-at-tennessee-4-2-26/ :: Box Score
+A /boxscore/sb-at-tennessee-4-3-26/ :: Box Score
+A /boxscore/sb-at-tennessee-4-4-26/ :: Box Score
+A /boxscore/sb-vs-florida-4-10-26/ :: Box Score
+A /boxscore/sb-vs-florida-4-11-26/ :: Box Score
+A /boxscore/sb-vs-florida-4-12-26/ :: Box Score
+A /boxscore/sb-at-clemson-4-14-26/ :: Box Score
+A /boxscore/sb-at-missouri-4-17-26/ :: Box Score
+A /boxscore/sb-at-missouri-4-18-26/ :: Box Score
+A /boxscore/sb-at-missouri-4-19-26/ :: Box Score
+A /boxscore/sb-at-north-carolina-4-22-26/ :: Box Score
+A /boxscore/sb-vs-texas-am-4-24-26/ :: Box Score
+SCRIPT type=text/javascript id=None len=2168 :: 
+window._wpemojiSettings = {"baseUrl":"https:\/\/s.w.org\/images\/core\/emoji\/14.0.0\/72x72\/","ext":".png","svgUrl":"https:\/\/s.w.org\/images\/core\/emoji\/14.0.0\/svg\/","svgExt":".svg","source":{"concatemoji":"https:\/\/gamecocksonline.com\/wp\/wp-includes\/js\/wp-emoji-release.min.js?ver=6.0.2"}};
+/*! This file is auto-generated */
+!function(e,a,t){var n,r,o,i=a.createElement("canvas"),p=i.g
+GAME Skip to main content Toggle Menu Sports Men's Sports Baseball Tickets Schedule Roster icon-instagram icon-twitter icon-facebook Basketball Tickets Schedule Roster icon-instagram icon-twitter icon-facebook Football Tickets Schedule Roster icon-instagram icon-twitter icon-facebook Golf Schedule Roster icon-instagram icon-twitter icon-facebook Soccer Tickets Schedule Roster icon-instagram icon-twitte
+GAMEHTML <body class="archive post-type-archive post-type-archive-schedule-event wp-custom-logo app-data index-data taxonomy-data taxonomy-sport_category-data taxonomy-sport_category-softball-data archive-data archive-schedule-event-data schedule schedule-data"> <a class="button button--skip" href="#main-content">Skip to main content</a> <div id="app"> <announce-block :sport-category="303" presented-by-image="" presented-by-url="#"> </announce-block> <header class="header"> <div class="header__logo"> <a class="custom-logo-link" href="https://gamecocksonline.com/" rel="home"><img alt="University of South Carolina Athletics" class="custom-logo wp-stateless-item" data-image-size="full" data-stateless-media-bucket="gamecocksonline-com" data-stateless-media-name="2022/06/e1edefb7-main_logo.png" height="278" src="https://storage.googleapis.com/gamecocksonline-com/2022/06/e1edefb7-main_logo.png" width="250"/></a> </div> <button class="burger" type="button">Toggle Menu <span></span></button> <div class="header__nav-wrapper"> <nav class="navigation"> <ul> <li class="has-dropdown"> <a aria-expanded="false" aria-haspopup="true" href="javascript:;" role="button"> Sports </a> <ul class="submenu"> <li class="header-sports-menu"> <strong>Men's Sports</strong> <ul> <li> <a class="category" href="/sports/baseball/" title="Baseball Homepage">Baseball</a> <a href="/tickets/baseball/" rel="" target="_self"> Tickets </a> <a href="/sports/baseball/schedule/" rel="" target="_self"> Schedule </a> <a href="/s
+GAME Box Score
+GAMEHTML <a class="schedule-event-link--boxscore" href="/boxscore/sb-vs-virginia-tech-2-5-26/" target="_blank"> Box Score </a>
+GAME Recap
+GAMEHTML <a class="schedule-event-link--postgame" href="https://gamecocksonline.com/news/2026/02/05/no-12-gamecocks-drop-season-opener-to-hokies/" target="_self"> Recap </a>
+GAME 
+GAMEHTML <a class="schedule-event-link--text-link schedule-event-link--has-icon" href="https://www.espn.com/watch/player/_/id/3a92ad94-233b-4ef9-ac28-445af57a9a9d" target="_blank"> <img alt="Link Image" src="https://gamecocksonline.com/imgproxy/fqqTdtVGzHif96lcqeE5yi11-RbGUkLpO-wDqcbwQFY/fit/100/100/ce/0/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL2dhbWVjb2Nrc29ubGluZS1jb20vMjAyNC8wNy83ZGExMTYyOC1zZWNuZXR3b3JrLXBsdXMucG5n.png"/> </a>

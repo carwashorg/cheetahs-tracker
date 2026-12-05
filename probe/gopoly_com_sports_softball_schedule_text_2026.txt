@@ -1,0 +1,11 @@
+URL https://gopoly.com/sports/softball/schedule/text/2026
+FINAL https://gopoly.com/sports/softball/schedule/text/2026 len=442647
+TITLE Cal Poly
+TABLE 0 id=None class=None caption=None
+  HDR Date | Time | At | Opponent | Location | Tournament | Result
+  ROW Feb 6 (Fri) | 9:30 a.m. | Neutral | Colorado State | Sacramento, CA | NorCal Kickoff | L 0-1
+  ROW Feb 6 (Fri) | 2:30 p.m. | Neutral | San Diego | Davis, CA | NorCal Kickoff | L 0-5
+  ROW Feb 7 (Sat) | 9:30 a.m. | Neutral | Saint Mary's | Sacramento, CA | NorCal Kickoff | L 4-8
+SCRIPT type=None id=airgap-GPP len=2164 :: window.__gpp_addFrame=function(e){if(!window.frames[e]){if(document.body){var t=document.createElement("iframe");t.style.cssText="display:none",t.name=e,document.body.appendChild(t)}else window.setTimeout(window.__gppaddFrame,10,e)}},window.__gpp_stub=function(){var e=arguments;if(__gpp.queue=__gpp.queue||[],!e.length)return __gpp.queue;var t=e[0],a=e.length>1?e[1]:null,n=e.length>2?e[2]:null;if("
+SCRIPT type=None id=None len=2024 :: window.__NUXT__={};window.__NUXT__.config={public:{siteConfig:{debug:false,proxied:["/watch","/galleries","/"],aws:{baseUrl:"https://dxbhsrqyrr690.cloudfront.net",bucket:"sidearm.nextgen.sites",folderPath:"gopoly.com"},bucket:"https://dxbhsrqyrr690.cloudfront.net/sidearm.nextgen.sites/gopoly.com",cdnPath:"https://godeacs.com/",imagesCdnPath:"https://images.sidearmdev.com",nativoEnabled:false,dummy
+SCRIPT type=application/json id=__NUXT_DATA__ len=165620 :: [["ShallowReactive",1],{"data":2,"state":4,"once":7,"_errors":8,"serverRendered":10,"path":11,"pinia":12},["ShallowReactive",3],{},["Reactive",5],{"$sviewportState":6},"sm",["Set"],["ShallowReactive",9],{},true,"\u002Fsports\u002Fsoftball\u002Fschedule\u002Ftext\u002F2026",["Reactive",13],{"site-config":14,"layout":154,"tracking-tags":155,"sports":157,"ads-config":401,"alert":404,"schedule":406},{

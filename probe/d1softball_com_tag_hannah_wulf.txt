@@ -1,0 +1,2 @@
+URL https://d1softball.com/tag/hannah-wulf
+ERROR d1softball.com refused the request (HTTP 403)

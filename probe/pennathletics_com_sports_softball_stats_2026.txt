@@ -1,0 +1,243 @@
+URL https://pennathletics.com/sports/softball/stats/2026
+FINAL https://pennathletics.com/sports/softball/stats/2026 len=1205192
+TITLE 2026 Softball Cumulative Statistics - University of Pennsylvania Athletics
+TABLE 0 id=None class=['sidearm-table', 'highlight-column-hover', 'collapse-on-medium', 'accordion', 'remove-cells-on-medium'] caption=Individual Overall Batting Statistics
+  HDR # | Player | AVG | OPS | GP-GS | AB | R | H | 2B | 3B | HR | RBI | TB | SLG% | BB | HBP | SO | GDP | OB% | SF | SH | SB-ATT | Bio Link
+  ROW 10 | Smith, Delaney 10 Smith, Delaney | .432 | 1.173 | 44-44 | 139 | 20 | 60 | 8 | 0 | 9 | 45 | 95 | .683 | 14 | 3 | 12 | 2 | .490 | 1 | 0 | 0-1 | View Bio
+  LINK /sports/softball/roster/delaney-smith/25343
+  ROW 18 | Ganje, Gigi 18 Ganje, Gigi | .429 | 1.453 | 44-44 | 140 | 50 | 60 | 15 | 3 | 16 | 41 | 129 | .921 | 31 | 1 | 13 | 0 | .532 | 1 | 0 | 11-13 | View Bio
+  LINK /sports/softball/roster/gigi-ganje/25335
+  ROW 7 | Montgomery, Jade 7 Montgomery, Jade | .415 | 1.173 | 44-44 | 135 | 30 | 56 | 17 | 0 | 7 | 33 | 94 | .696 | 12 | 4 | 13 | 4 | .477 | 0 | 0 | 6-6 | View Bio
+  LINK /sports/softball/roster/jade-montgomery/25341
+TABLE 1 id=None class=['sidearm-table', 'highlight-column-hover', 'collapse-on-medium', 'accordion', 'remove-cells-on-medium'] caption=Individual Overall Pitching Statistics
+  HDR # | Player | ERA | WHIP | W-L | APP-GS | CG | SHO | SV | IP | H | R | ER | BB | SO | 2B | 3B | HR | AB | B/AVG | WP | HBP | BK | SFA | SHA | Bio Link
+  ROW 17 | Zybura, Kelly 17 Zybura, Kelly | 4.74 | 1.78 | 6-8 | 30-18 | 6 | 2-0 | 1 | 110.2 | 151 | 101 | 75 | 46 | 72 | 21 | 5 | 8 | 489 | .309 | 12 | 10 | 0 | 4 | 7 | View Bio
+  LINK /sports/softball/roster/kelly-zybura/25347
+  ROW 9 | Pemberton, Ainsley 9 Pemberton, Ainsley | 5.46 | 1.86 | 4-10 | 23-19 | 5 | 0-1 | 0 | 66.2 | 80 | 69 | 52 | 44 | 40 | 11 | 3 | 12 | 270 | .296 | 14 | 6 | 0 | 7 | 3 | View Bio
+  LINK /sports/softball/roster/ainsley-pemberton/25342
+  ROW 22 | Sullivan, Morgan 22 Sullivan, Morgan | 4.51 | 1.79 | 2-0 | 17-0 | 0 | 0-1 | 0 | 35.2 | 48 | 31 | 23 | 16 | 13 | 10 | 4 | 7 | 153 | .314 | 11 | 0 | 0 | 6 | 2 | View Bio
+  LINK /sports/softball/roster/morgan-sullivan/25344
+TABLE 2 id=None class=['sidearm-table', 'highlight-column-hover', 'collapse-on-medium', 'accordion', 'remove-cells-on-medium'] caption=Individual Overall Fielding Statistics
+  HDR # | Player | C | PO | A | E | FLD% | DP | SBA | CSB | PB | CI | Bio Link
+  ROW 24 | Putnam, Caroline 24 Putnam, Caroline | 104 | 96 | 8 | 0 | 1.000 | 0 | 30 | 0 | 1 | 0 | View Bio
+  LINK /sports/softball/roster/caroline-putnam/25376
+  ROW 9 | Pemberton, Ainsley 9 Pemberton, Ainsley | 10 | 3 | 7 | 0 | 1.000 | 0 | 16 | 0 | 0 | 0 | View Bio
+  LINK /sports/softball/roster/ainsley-pemberton/25342
+  ROW 32 | Acosta, Sienna 32 Acosta, Sienna | 9 | 0 | 9 | 0 | 1.000 | 0 | 8 | 0 | 0 | 0 | View Bio
+  LINK /sports/softball/roster/sienna-acosta/25370
+TABLE 3 id=None class=['sidearm-table', 'highlight-column-hover', 'collapse-on-medium', 'accordion', 'remove-cells-on-medium'] caption=Individual Conference Batting Statistics
+  HDR # | Player | AVG | OPS | GP-GS | AB | R | H | 2B | 3B | HR | RBI | TB | SLG% | BB | HBP | SO | GDP | OB% | SF | SH | SB | Bio Link
+  ROW 7 | Montgomery, Jade 7 Montgomery, Jade | .537 | 1.488 | 21-21 | 67 | 15 | 36 | 9 | 0 | 5 | 18 | 60 | .896 | 6 | 3 | 5 | 1 | .592 | 0 | 0 | 2-2 | View Bio
+  LINK /sports/softball/roster/jade-montgomery/25341
+  ROW 10 | Smith, Delaney 10 Smith, Delaney | .411 | 1.065 | 21-21 | 73 | 10 | 30 | 6 | 0 | 3 | 22 | 45 | .616 | 4 | 1 | 5 | 0 | .449 | 0 | 0 | 0-0 | View Bio
+  LINK /sports/softball/roster/delaney-smith/25343
+  ROW 18 | Ganje, Gigi 18 Ganje, Gigi | .373 | 1.246 | 21-21 | 67 | 24 | 25 | 7 | 3 | 4 | 11 | 50 | .746 | 16 | 1 | 10 | 0 | .500 | 0 | 0 | 2-3 | View Bio
+  LINK /sports/softball/roster/gigi-ganje/25335
+TABLE 4 id=None class=['sidearm-table', 'highlight-column-hover', 'collapse-on-medium', 'accordion', 'remove-cells-on-medium'] caption=Individual Conference Pitching Statistics
+  HDR # | Player | ERA | WHIP | W-L | APP-GS | CG | SHO | SV | IP | H | R | ER | BB | SO | 2B | 3B | HR | AB | B/AVG | WP | HBP | BK | SFA | SHA | Bio Link
+  ROW 22 | Sullivan, Morgan 22 Sullivan, Morgan | 4.00 | 1.64 | 1-0 | 7-0 | 0 | 0-0 | 0 | 14.0 | 17 | 10 | 8 | 6 | 4 | 2 | 2 | 2 | 57 | .298 | 3 | 0 | 0 | 3 | 1 | View Bio
+  LINK /sports/softball/roster/morgan-sullivan/25344
+  ROW 19 | Graveline, Hannah 19 Graveline, Hannah | 4.61 | 2.42 | 0-0 | 8-0 | 0 | 0-0 | 0 | 13.2 | 25 | 16 | 9 | 7 | 5 | 3 | 0 | 0 | 64 | .391 | 0 | 3 | 0 | 1 | 2 | View Bio
+  LINK /sports/softball/roster/hannah-graveline/25375
+  ROW 17 | Zybura, Kelly 17 Zybura, Kelly | 4.65 | 2.03 | 3-5 | 15-9 | 3 | 1-0 | 1 | 55.2 | 82 | 49 | 37 | 30 | 32 | 9 | 3 | 4 | 253 | .324 | 6 | 3 | 0 | 1 | 3 | View Bio
+  LINK /sports/softball/roster/kelly-zybura/25347
+TABLE 5 id=None class=['sidearm-table', 'highlight-column-hover', 'collapse-on-medium', 'accordion', 'remove-cells-on-medium'] caption=Individual Conference Fielding Statistics
+  HDR # | Player | C | PO | A | E | FLD% | DP | SBA | CSB | PB | CI | Bio Link
+  ROW 24 | Putnam, Caroline 24 Putnam, Caroline | 52 | 47 | 5 | 0 | 1.000 | 0 | 15 | 0 | 0 | 0 | View Bio
+  LINK /sports/softball/roster/caroline-putnam/25376
+  ROW 15 | Huang, Megan 15 Huang, Megan | 36 | 35 | 1 | 0 | 1.000 | 0 | 0 | 0 | 0 | 0 | View Bio
+  LINK /sports/softball/roster/megan-huang/25338
+  ROW 32 | Acosta, Sienna 32 Acosta, Sienna | 5 | 0 | 5 | 0 | 1.000 | 0 | 3 | 0 | 0 | 0 | View Bio
+  LINK /sports/softball/roster/sienna-acosta/25370
+TABLE 6 id=None class=['sidearm-table', 'accordion'] caption=Game By Game Results
+  HDR Date | Loc | Opponent | W/L | Score | AB | R | H | RBI | 2B | 3B | HR | BB | IBB | SB | CS | HBP | SH | SF | GDP | K | PO | A | E | AVG
+  ROW 2/14/2025 | at | Charleston Southern | W | 5-1 | 24 | 5 | 6 | 5 | 1 | 0 | 1 | 4 | 0 | 1 | 0 | 1 | 1 | 1 | 0 | 3 | 21 | 7 | 0 | .250
+  LINK /boxscore.aspx?id=30030&path=softball
+  ROW 2/13/2026 | vs | Western Carolina | L | 3-13 | 21 | 3 | 5 | 3 | 1 | 0 | 0 | 2 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 2 | 15 | 6 | 4 | .238
+  LINK /boxscore.aspx?id=30027&path=softball
+  ROW 02/13/2026 | vs | UMass | W | 7-5 | 29 | 7 | 10 | 4 | 1 | 0 | 0 | 3 | 0 | 1 | 0 | 1 | 0 | 0 | 0 | 3 | 21 | 4 | 2 | .345
+  LINK /boxscore.aspx?id=30028&path=softball
+TABLE 7 id=None class=['sidearm-table', 'accordion'] caption=Game By Game Pitching
+  HDR Date | Loc | Opponent | W/L | Score | IP | H | R | ER | BB | SO | 2B | 3B | HR | WP | BK | HBP | IBB | W | L | SV | ERA
+  ROW 2/14/2025 | at | Charleston Southern | W | 5-1 | 7.0 | 7 | 1 | 1 | 0 | 3 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 1.00
+  LINK /boxscore.aspx?id=30030&path=softball
+  ROW 2/13/2026 | vs | Western Carolina | L | 3-13 | 5.0 | 11 | 13 | 7 | 1 | 6 | 3 | 0 | 2 | 1 | 0 | 1 | 0 | 1 | 1 | 0 | 9.80
+  LINK /boxscore.aspx?id=30027&path=softball
+  ROW 02/13/2026 | vs | UMass | W | 7-5 | 7.0 | 5 | 5 | 2 | 4 | 4 | 1 | 0 | 0 | 0 | 0 | 3 | 0 | 2 | 1 | 0 | 2.00
+  LINK /boxscore.aspx?id=30028&path=softball
+TABLE 8 id=None class=['sidearm-table', 'collapse-on-small'] caption=Team Batting Highs
+  HDR Statistic | High | Opponent
+  ROW AT BATS | 41 | Villanova (4/22/2026)
+  LINK /boxscore.aspx?id=30065&path=softball
+  ROW RUNS SCORED | 12 | Hampton (2/27/2026)
+  LINK /boxscore.aspx?id=30033&path=softball
+  ROW HITS | 18 | Villanova (4/22/2026)
+  LINK /boxscore.aspx?id=30065&path=softball
+TABLE 9 id=None class=['sidearm-table', 'collapse-on-small'] caption=Team Pitching Highs
+  HDR Statistic | High | Opponent
+  ROW INNINGS PITCHED | 8.0 | Robert Morris (3/7/2026); Yale W (4/4/2026)
+  LINK /boxscore.aspx?id=30040&path=softball
+  ROW RUNS ALLOWED | 16 | Villanova (4/22/2026)
+  LINK /boxscore.aspx?id=30065&path=softball
+  ROW EARNED RUNS | 11 | Villanova (4/22/2026); Harvard (4/18/2026)
+  LINK /boxscore.aspx?id=30065&path=softball
+TABLE 10 id=None class=['sidearm-table', 'collapse-on-small'] caption=Team Fielding Highs
+  HDR Statistic | High | Opponent
+  ROW PUTOUTS | 24 | Robert Morris (3/7/2026); Yale W (4/4/2026)
+  LINK /boxscore.aspx?id=30040&path=softball
+  ROW ASSISTS | 14 | Columbia (4/24/2026)
+  LINK /boxscore.aspx?id=30068&path=softball
+  ROW ERRORS | 8 | Columbia (4/26/2026)
+  LINK /boxscore.aspx?id=30067&path=softball
+TABLE 11 id=None class=['sidearm-table', 'collapse-on-small'] caption=Individual Batting Highs
+  HDR Statistic | High | Player | Opponent
+  ROW AT BATS | 5 | Ganje, Gigi (2); Youngren, Alexis; Smith, Delaney; Smith, D. | Villanova (4/22/2026); Yale W (4/4/2026); Harvard (4/19/2026); Brown (5/1/2026)
+  LINK /boxscore.aspx?id=30065&path=softball
+  ROW RUNS SCORED | 3 | Youngren, Alexis; Ganje, G. | Yale W (4/4/2026); Brown (5/1/2026)
+  LINK /boxscore.aspx?id=30054&path=softball
+  ROW HITS | 4 | Ganje, Gigi; Graveline, H; Ganje, G. | Robert Morris (3/7/2026); Villanova (4/22/2026); Brown (5/1/2026)
+  LINK /boxscore.aspx?id=30040&path=softball
+TABLE 12 id=None class=['sidearm-table', 'collapse-on-small'] caption=Individual Pitching Highs
+  HDR Statistic | High | Player | Opponent
+  ROW INNINGS PITCHED | 7.0 | Pemberton, Ainsley (2); Zybura, Kelly (3); Acosta, Sienna | Cornell (3/28/2026); Charleston Southern (2/14/2025); Columbia (4/24/2026)
+  LINK /boxscore.aspx?id=30051&path=softball
+  ROW RUNS ALLOWED | 9 | Kelly Zybura; Pemberton, Ainsley | Western Carolina (2/13/2026); Youngstown State (2/27/2026)
+  LINK /boxscore.aspx?id=30027&path=softball
+  ROW EARNED RUNS | 8 | Zybura, Kelly | Harvard (4/18/2026)
+  LINK /boxscore.aspx?id=30062&path=softball
+TABLE 13 id=None class=['sidearm-table', 'collapse-on-small'] caption=Individual Fielding Highs
+  HDR Statistic | High | Player | Opponent
+  ROW PUTOUTS | 15 | Montgomery, Jade | Columbia (4/24/2026)
+  LINK /boxscore.aspx?id=30068&path=softball
+  ROW ASSISTS | 6 | Graveline, H | Western Carolina (3/8/2026)
+  LINK /boxscore.aspx?id=30041&path=softball
+  ROW ERRORS | 4 | Johnson, Jaz | Columbia (4/26/2026)
+  LINK /boxscore.aspx?id=30067&path=softball
+A /sports/baseball/schedule :: Baseball: Schedule
+A /sports/mens-basketball/schedule :: Basketball: Schedule
+A /sports/mens-cross-country/schedule :: Cross Country: Schedule
+A /sports/mens-fencing/schedule :: Fencing: Schedule
+A /sports/football/schedule :: Football: Schedule
+A /sports/sprint-football/schedule :: Sprint Football: Schedule
+A /sports/mens-golf/schedule :: Golf: Schedule
+A /sports/mens-lacrosse/schedule :: Lacrosse: Schedule
+A /sports/mens-rowing/schedule :: Rowing (Heavy): Schedule
+A /sports/mens-crew/schedule :: Rowing (Light): Schedule
+A /sports/mens-soccer/schedule :: Soccer: Schedule
+A /sports/mens-squash/schedule :: Squash: Schedule
+A /sports/mens-swimming-and-diving/schedule :: Swimming & Diving: Schedule
+A /sports/mens-tennis/schedule :: Tennis: Schedule
+A /sports/mens-track-and-field/schedule :: Track & Field: Schedule
+A /sports/wrestling/schedule :: Wrestling: Schedule
+A /sports/womens-basketball/schedule :: Basketball: Schedule
+A /sports/womens-cross-country/schedule :: Cross Country: Schedule
+A /sports/womens-fencing/schedule :: Fencing: Schedule
+A /sports/field-hockey/schedule :: Field Hockey: Schedule
+A /sports/womens-golf/schedule :: Golf: Schedule
+A /sports/womens-gymnastics/schedule :: Gymnastics: Schedule
+A /sports/womens-lacrosse/schedule :: Lacrosse: Schedule
+A /sports/womens-rowing/schedule :: Rowing: Schedule
+A /sports/womens-soccer/schedule :: Soccer: Schedule
+A /sports/softball/schedule :: Softball: Schedule
+A /sports/womens-squash/schedule :: Squash: Schedule
+A /sports/womens-swimming-and-diving/schedule :: Swimming & Diving: Schedule
+A /sports/womens-tennis/schedule :: Tennis: Schedule
+A /sports/womens-track-and-field/schedule :: Track & Field: Schedule
+A /sports/womens-volleyball/schedule :: Volleyball: Schedule
+A /calendar :: All-Sport Calendar
+A /sports/2017/8/31/calendar-schedules.aspx :: Athletic Facility Schedules
+A https://pennathletics.com/sports/softball/stats/2026 :: Stats (XML)
+A /sports/softball/stats/2026/pdf :: View PDF
+A /boxscore.aspx?id=30030&path=softball :: Charleston Southern
+A /boxscore.aspx?id=30027&path=softball :: Western Carolina
+A /boxscore.aspx?id=30028&path=softball :: UMass
+A /boxscore.aspx?id=30029&path=softball :: Sacred Heart
+A /boxscore.aspx?id=30031&path=softball :: Charleston Softball
+A /boxscore.aspx?id=30032&path=softball :: Youngstown State
+A /boxscore.aspx?id=30033&path=softball :: Hampton
+A /boxscore.aspx?id=30034&path=softball :: Longwood
+A /boxscore.aspx?id=30035&path=softball :: Mount St. Mary's
+A /boxscore.aspx?id=30036&path=softball :: Youngstown State
+A /boxscore.aspx?id=30037&path=softball :: Ohio
+A /boxscore.aspx?id=30038&path=softball :: Western Carolina
+A /boxscore.aspx?id=30039&path=softball :: Ohio
+A /boxscore.aspx?id=30040&path=softball :: Robert Morris
+A /boxscore.aspx?id=30041&path=softball :: Western Carolina
+A /boxscore.aspx?id=30042&path=softball :: North Dakota
+A /boxscore.aspx?id=30043&path=softball :: St. Peter's
+A /boxscore.aspx?id=30044&path=softball :: St. Peter's
+A /boxscore.aspx?id=30045&path=softball :: St. Peter's
+A /boxscore.aspx?id=30046&path=softball :: Lehigh
+A /boxscore.aspx?id=30047&path=softball :: DARMOUTH
+A /boxscore.aspx?id=30048&path=softball :: DARMOUTH
+A /boxscore.aspx?id=30049&path=softball :: Dartmouth
+A /boxscore.aspx?id=30051&path=softball :: Cornell
+A /boxscore.aspx?id=30050&path=softball :: Cornell
+A /boxscore.aspx?id=30052&path=softball :: Cornell
+A /boxscore.aspx?id=30053&path=softball :: RIDER UNIVERSITY
+A /boxscore.aspx?id=30054&path=softball :: Yale W
+A /boxscore.aspx?id=30055&path=softball :: Yale W
+A /boxscore.aspx?id=30056&path=softball :: Yale W
+A /boxscore.aspx?id=30057&path=softball :: Monmouth University
+A /boxscore.aspx?id=30058&path=softball :: Princeton
+A /boxscore.aspx?id=30059&path=softball :: Princeton
+A /boxscore.aspx?id=30060&path=softball :: Princeton
+A /boxscore.aspx?id=30063&path=softball :: Harvard
+SCRIPT type=text/javascript id=None len=2170 :: 
+  window.__gpp_addFrame=function(e){if(!window.frames[e]){if(document.body){var t=document.createElement('iframe');t.style.cssText='display:none',t.name=e,document.body.appendChild(t)}else window.setTimeout(window.__gppaddFrame,10,e)}},window.__gpp_stub=function(){var e=arguments;if(__gpp.queue=__gpp.queue||[],!e.length)return __gpp.queue;var t=e[0],a=e.length>1?e[1]:null,n=e.length>2?e[2]:null;
+SCRIPT type=None id=None len=2474 ::  
+                Date.prototype.to_iso_with_offset = function() {
+                    var time_zone_offset = -this.getTimezoneOffset(),
+                        time_zone_diff = time_zone_offset >= 0 ? '+' : '-',
+                        pad = function(num) {
+                            var norm = Math.floor(Math.abs(num));
+                            return (norm < 10 ? '0' : '') + norm;
+  
+SCRIPT type=None id=None len=33652 :: 
+    var obj = {"start":0,"count":10,"name":"slider","sport_id":null,"count_breakpoints":null,"css_class":"","pinned_id":"","extra":{"school_name":"University of Pennsylvania"},"context":null,"dummy":false,"type":"events","id":"9a6a4515-d93b-450b-b53f-70269f73e6d2","data":[{"id":30062,"game_pregame_story_id":null,"game_postgame_story_id":null,"date":"2026-04-18T12:30:00","end_date":null,"date_utc
+SCRIPT type=None id=None len=344460 :: 
+    var obj = {"start":0,"count":10,"name":"main-nav","sport_id":null,"count_breakpoints":null,"css_class":"","pinned_id":"","extra":{"watch_badge":false},"context":null,"dummy":false,"type":"main-navigation","id":"6aaa35a1-51b9-462d-afe9-1598d8da6894","data":[{"id":2,"title":"Teams","rank":1,"url":"","open_in_new_window":false,"include_social_media":true,"include_schedule_roster_news":true,"inc
+SCRIPT type=None id=None len=33650 :: 
+    var obj = {"start":0,"count":10,"name":"list","sport_id":null,"count_breakpoints":null,"css_class":"","pinned_id":"","extra":{"school_name":"University of Pennsylvania"},"context":null,"dummy":false,"type":"events","id":"af18baa1-74cc-4bbb-9d53-9d5cde3fc652","data":[{"id":30062,"game_pregame_story_id":null,"game_postgame_story_id":null,"date":"2026-04-18T12:30:00","end_date":null,"date_utc":
+SCRIPT type=None id=None len=11210 :: 
+    var obj = {"start":0,"count":10,"name":"sports-nav","sport_id":null,"count_breakpoints":null,"css_class":"","pinned_id":"","extra":{"sport":{"id":17,"title":"Softball","abbreviation":"SOFT","shortname":"softball","short_title":"SOFT","global_sport_id":null,"non_sport":false,"show_at_vs":false,"global_sport_shortname":"softball","gender":null,"youtube":"","facebook":"https://www.facebook.com/
+SCRIPT type=None id=None len=5204 :: 
+        require(["config"], function () {
+            require(["knockout", "jquery", "/common/js/modal-helpers.js"], function (ko, $) {
+                var sport = "softball",
+                    year = "2026";
+
+                $('a[data-player-id]').click(function () {
+                    var element = $(this);
+                    var player_id = element.data("player-id");
+
+           
+SCRIPT type=None id=None len=2327 :: 
+          function setPoliteIndexCookie(id) {
+              let date = new Date();
+              date.setDate(date.getDate() + 30);
+              document.cookie = 'c-polite-popup--index-' + id + '=true; expires=' + date.toUTCString()
+
+          }
+
+          function newIndexVisit(id) {
+              if (document.cookie.split(';').filter((item) => item.trim().startsWith('c-polite-popup--
+SCRIPT type=text/html id=template-search len=2883 :: <div class="component c-search c-search--overlay" role="search" data-bind="
+    focusTrapWithin: '.c-search__overlay', 
+    css:{ 
+        'is-open': toggled() 
+    }">
+    <button tabindex="0" class="c-search__toggle" aria-label="Toggle search form" data-bind=" 
+    click: toggleSearch,
+    attr: { 
+        'aria-expanded': toggled() ? 'true' : 'false',
+    }, 
+    css: { 
+        'is-
+SCRIPT type=None id=None len=2405 :: 
+                document.addEventListener('click', function(e) {
+                    if (e.target && e.target.classList.contains('sidearm-accessible-slick-pause-all')) {
+                        var button = e.target,
+                            paused = button.classList.contains('sidearm-paused'),
+                            slickSliders = document.querySelectorAll('.slick-initialized'),
+  
