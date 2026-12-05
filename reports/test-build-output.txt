@@ -1,6 +1,6 @@
 # Build log
 
-Started Sat Dec 5, 2026 2:22 PM CT, finished 2:22 PM CT. Mode: full. Season: 2026.
+Started Sat Dec 5, 2026 2:27 PM CT, finished 2:27 PM CT. Mode: full. Season: 2026.
 
 - mode full, season 2026
 - schedule Akron 2026: using School athletics schedule page (https://gozips.com/sports/softball/schedule/2026), 62 games
@@ -27,9 +27,10 @@ Started Sat Dec 5, 2026 2:22 PM CT, finished 2:22 PM CT. Mode: full. Season: 202
 - x account Cal Poly: no softball account linked on the school's pages
 - x account Creighton: @BluejaySoftball (linked from https://gocreighton.com/sports/softball)
 - x account Georgia Tech: @GaTechSoftball (linked from https://ramblinwreck.com/sports/w-softbl/news/)
-- x account Northwestern: @NUCatsBaseball (linked from https://nusports.com/sports/softball/news)
+- x account Northwestern: https://nusports.com/sports/softball/schedule/season not read (https://nusports.com/sports/softball/schedule/season returned HTTP 404)
+- x account Northwestern: no softball account linked on the school's pages
 - x account Penn: no softball account linked on the school's pages
-- x account South Carolina: @GamecockBSB (linked from https://gamecocksonline.com/sports/softball/news/)
+- x account South Carolina: @GamecockSoftbll (linked from https://gamecocksonline.com/sports/softball/news/)
 - news South Carolina: read news page https://gamecocksonline.com/sports/softball/news/
 - news Georgia Tech: read news page https://ramblinwreck.com/sports/w-softbl/news/
 - news ACC: read conference RSS
