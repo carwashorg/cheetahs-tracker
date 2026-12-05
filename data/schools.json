@@ -280,7 +280,7 @@
       "#EE7623"
     ],
     "ncaa_logo": "",
-    "schedule_url": "https://rvcsports.com/sports/softball/schedule/{season}?print=true",
+    "schedule_url": "https://rvcsports.com/sports/softball/schedule/{season_span}?print=true",
     "stats_url": "",
     "news_pages": [
       "https://rvcsports.com/sports/softball",

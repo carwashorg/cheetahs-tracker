@@ -112,6 +112,11 @@ def get(url: str, *, use_cache: bool = True, ttl: int | None = None) -> Page:
         _wait_turn(domain)
         try:
             resp = _session.get(url, timeout=TIMEOUT_SECONDS * (attempt + 1))
+            if resp.status_code in (405, 503) and attempt < 2:
+                # Some sites (e.g. PrestoSports junior-college sites) turn visitors away
+                # now and then when busy. Wait a while and ask once or twice more.
+                time.sleep(20 * (attempt + 1))
+                continue
             break
         except requests.RequestException as exc:
             if attempt == 2:
