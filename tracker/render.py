@@ -164,6 +164,18 @@ def legend_cards() -> list[dict]:
     return cards
 
 
+PARTICLES = {"van", "von", "de", "del", "della", "da", "di", "la", "le", "st.", "st", "mac", "o'"}
+
+
+def last_name(name: str) -> str:
+    """Sort key: 'Makayla Van Dinther' -> 'van dinther' (sorts under V)."""
+    words = name.split()
+    i = len(words) - 1
+    while i > 1 and words[i - 1].lower() in PARTICLES:
+        i -= 1
+    return " ".join(words[i:]).lower()
+
+
 def next_and_last(games: list[dict], as_of: date):
     today = as_of.isoformat()
     upcoming = [g for g in games if g["date"] >= today and g["status"] in ("scheduled", "postponed")]
@@ -298,7 +310,7 @@ def render(season: int, settings: dict, log: list[str]) -> None:
 
     all_games = sorted((g for t in teams_in_use for g in games_for(t)), key=lambda g: (g["start_utc"] or g["date"] + "T99"))
     mon, sun, last_mon, last_sun = sch.week_bounds(as_of)
-    juco = {s["slug"] for s in schools.values() if s.get("junior_college") and "slug" in s}
+    juco = {s["slug"] for s in schools.values() if s.get("rpi") is False and "slug" in s}  # not in the D-I RPI
 
     def view(g):
         v = game_view(g, tracked_opponents, rpi_ranks, team_names)
@@ -367,7 +379,7 @@ def render(season: int, settings: dict, log: list[str]) -> None:
         if role:
             board_rows.append(card)
     # Player cards in alphabetical order by last name, then first name.
-    cards.sort(key=lambda c: (c["name"].split()[-1].lower(), c["name"].lower()))
+    cards.sort(key=lambda c: (last_name(c["name"]), c["name"].lower()))
 
     # Leaderboards
     shown = season if any_current else season - 1

@@ -303,5 +303,32 @@
     "home_city": "Rockford",
     "abbr": "RVC",
     "schedule_url_alt": "https://rvcsports.com/sports/softball/schedule/{season}?print=true"
+  },
+  "UW-Parkside": {
+    "slug": "uw-parkside",
+    "nickname": "Rangers",
+    "abbr": "UWP",
+    "conference": "GLIAC",
+    "division": "NCAA D-II",
+    "athletics_site": "https://parksiderangers.com",
+    "roster_url": "https://parksiderangers.com/sports/softball/roster",
+    "platform": "sidearm-classic",
+    "tz": "America/Chicago",
+    "colors": [
+      "#00573F",
+      "#B3B3B3"
+    ],
+    "ncaa_logo": "",
+    "schedule_url": "https://parksiderangers.com/sports/softball/schedule/{season}?print=true",
+    "stats_url": "https://parksiderangers.com/sports/softball/stats/{season}",
+    "news_pages": [
+      "https://parksiderangers.com/sports/softball",
+      "https://parksiderangers.com/sports/softball/archives"
+    ],
+    "rss": [
+      "https://parksiderangers.com/rss?path=softball"
+    ],
+    "rpi": false,
+    "home_city": "Kenosha"
   }
 }

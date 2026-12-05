@@ -69,7 +69,7 @@
         {{ logo(t.school, t.colors, 44) }}
         <div><h3><a href="teams/{{ t.slug }}.html">{{ t.name }}</a></h3>
         <p class="tcard__players">{% for p in t.players %}<a href="players/{{ p.slug }}.html">{{ p.name }}</a>{% if not loop.last %}, {% endif %}{% endfor %}</p></div>
-        {% if t.rpi and t.rpi.rank %}<span class="rpi-chip">RPI #{{ t.rpi.rank }}</span>{% elif t.school.junior_college %}<span class="rpi-chip" title="Junior college: not part of the NCAA RPI">{{ t.school.division }}</span>{% endif %}
+        {% if t.rpi and t.rpi.rank %}<span class="rpi-chip">RPI #{{ t.rpi.rank }}</span>{% elif t.school.rpi == false %}<span class="rpi-chip" title="Not part of the NCAA Division I RPI">{{ t.school.division }}</span>{% endif %}
       </header>
       <dl class="rec">
         <div><dt>Overall</dt><dd>{{ t.record.overall }}</dd></div>
