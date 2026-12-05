@@ -1,0 +1,74 @@
+[
+  {
+    "name": "Hannah Wulf",
+    "school": "South Carolina",
+    "division": "D1",
+    "roster_url": "",
+    "aliases": [],
+    "news_keywords": ["South Carolina softball", "Gamecocks"],
+    "active": true
+  },
+  {
+    "name": "Hayden Sujack",
+    "school": "South Carolina",
+    "division": "D1",
+    "roster_url": "",
+    "aliases": [],
+    "news_keywords": ["South Carolina softball", "Gamecocks"],
+    "active": true
+  },
+  {
+    "name": "Molly McAnally",
+    "school": "Georgia Tech",
+    "division": "D1",
+    "roster_url": "",
+    "aliases": [],
+    "news_keywords": ["Georgia Tech softball", "Yellow Jackets"],
+    "active": true
+  },
+  {
+    "name": "Hunter Lewis",
+    "school": "Northwestern",
+    "division": "D1",
+    "roster_url": "",
+    "aliases": [],
+    "news_keywords": ["Northwestern softball", "Wildcats"],
+    "active": true
+  },
+  {
+    "name": "Chiqui Vasquez",
+    "school": "Creighton",
+    "division": "D1",
+    "roster_url": "",
+    "aliases": ["Chiqui Vazquez"],
+    "news_keywords": ["Creighton softball", "Bluejays"],
+    "active": true
+  },
+  {
+    "name": "Karina Choi",
+    "school": "Cal Poly",
+    "division": "D1",
+    "roster_url": "",
+    "aliases": [],
+    "news_keywords": ["Cal Poly softball", "Mustangs"],
+    "active": true
+  },
+  {
+    "name": "Sam Lehnherr",
+    "school": "Toledo",
+    "division": "D1",
+    "roster_url": "",
+    "aliases": [],
+    "news_keywords": ["Toledo softball", "Rockets"],
+    "active": true
+  },
+  {
+    "name": "Ana Cisek",
+    "school": "Penn",
+    "division": "D1",
+    "roster_url": "",
+    "aliases": [],
+    "news_keywords": ["Penn softball", "Quakers"],
+    "active": true
+  }
+]

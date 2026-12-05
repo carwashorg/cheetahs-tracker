@@ -1,0 +1,46 @@
+# Checks every player in data/players.json against her school's official roster
+# and saves the results (data/players.resolved.json and reports/roster-check.md).
+# Runs when the player list changes, or any time from the Actions tab ("Run workflow").
+name: Roster check
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "data/players.json"
+      - "data/schools.json"
+      - "tracker/**"
+      - "scripts/discover_rosters.py"
+      - ".github/workflows/roster-check.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: roster-check-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  roster-check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Check rosters
+        run: python scripts/discover_rosters.py | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Save results
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/players.resolved.json reports/roster-check.md
+          if git diff --cached --quiet; then
+            echo "No changes to save."
+          else
+            git commit -m "Roster check results"
+            git push
+          fi
