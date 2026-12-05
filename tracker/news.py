@@ -134,7 +134,7 @@ def _near_dup(a: str, b: str) -> bool:
 
 
 def collect(players: list[dict], schools: dict, log: list[str], max_age_days: int,
-            per_source_limit: int = 20) -> list[dict]:
+            per_source_limit: int = 30) -> list[dict]:
     now = datetime.now(timezone.utc)
     cutoff = now - timedelta(days=max_age_days)
     by_school: dict[str, list[dict]] = {}
@@ -144,6 +144,7 @@ def collect(players: list[dict], schools: dict, log: list[str], max_age_days: in
     candidates: dict[str, dict] = {}  # url -> {title, date, source, school}
 
     def add(items, source, school_name):
+        items = sorted(items, key=lambda i: i["date"] or datetime.min.replace(tzinfo=timezone.utc), reverse=True)
         for it in items[:per_source_limit]:
             if it["date"] and it["date"] < cutoff:
                 continue

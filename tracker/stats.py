@@ -238,13 +238,24 @@ def conference_site(school_name: str, school: dict, season: int) -> tuple[list[d
         if "teamstats.aspx" in a["href"] and normalize_name(a.get_text(" ", strip=True)) in want:
             team_url = urljoin(page.url, a["href"])
             break
-    if not team_url:
-        raise fetch.FetchError(f"{school_name} not listed on {index_url}")
-    team_page = fetch.get(team_url)
-    players = parse_tables(team_page.text, team_page.url)
-    if not players:
-        raise fetch.FetchError(f"no player stats recognized on {team_url}")
-    return players, team_url
+    players = None
+    if team_url:
+        team_page = fetch.get(team_url)
+        players = parse_tables(team_page.text, team_page.url)
+        if players and any((p["hitting"] or p["pitching"]) for p in players):
+            return players, team_url
+    # The team page fills its tables in the browser on many conference sites. The
+    # conference-wide individual tables on the index page are plain HTML and list
+    # players as 'Name (School)'; keep this school's players.
+    every = parse_tables(page.text, page.url) or []
+    mine = []
+    for p in every:
+        m = re.search(r"\(([^)]*)\)\s*$", p["name"])
+        if m and normalize_name(m.group(1)) in want:
+            mine.append({**p, "name": p["name"][: m.start()].strip()})
+    if not mine:
+        raise fetch.FetchError(f"no {school_name} players in the stats on {index_url}")
+    return mine, index_url
 
 
 def team_stats(school_name: str, school: dict, season: int, log: list[str],

@@ -87,7 +87,8 @@
     "schedule_url": "https://gocreighton.com/sports/softball/schedule/{season}",
     "stats_url": "https://gocreighton.com/sports/softball/stats/{season}",
     "news_pages": [
-      "https://gocreighton.com/sports/softball/news"
+      "https://gocreighton.com/sports/softball",
+      "https://gocreighton.com/sports/softball/archives"
     ],
     "rss": [
       "https://gocreighton.com/rss?path=softball"
@@ -113,7 +114,8 @@
     "schedule_url": "https://gopoly.com/sports/softball/schedule/{season}",
     "stats_url": "https://gopoly.com/sports/softball/stats/{season}",
     "news_pages": [
-      "https://gopoly.com/sports/softball/news"
+      "https://gopoly.com/sports/softball",
+      "https://gopoly.com/sports/softball/archives"
     ],
     "rss": [
       "https://gopoly.com/rss?path=softball"
@@ -138,7 +140,10 @@
     "ncaa_logo": "toledo",
     "schedule_url": "https://utrockets.com/sports/softball/schedule/{season}",
     "stats_url": "https://utrockets.com/sports/softball/stats/{season}",
-    "news_pages": [],
+    "news_pages": [
+      "https://utrockets.com/sports/softball",
+      "https://utrockets.com/sports/softball/archives"
+    ],
     "rss": [
       "https://utrockets.com/rss?path=softball"
     ],
@@ -163,7 +168,8 @@
     "schedule_url": "https://pennathletics.com/sports/softball/schedule/{season}?print=true",
     "stats_url": "https://pennathletics.com/sports/softball/stats/{season}",
     "news_pages": [
-      "https://pennathletics.com/sports/softball/news"
+      "https://pennathletics.com/sports/softball",
+      "https://pennathletics.com/sports/softball/archives"
     ],
     "rss": [
       "https://pennathletics.com/rss?path=softball"
@@ -189,7 +195,8 @@
     "schedule_url": "https://gozips.com/sports/softball/schedule/{season}",
     "stats_url": "https://gozips.com/sports/softball/stats/{season}",
     "news_pages": [
-      "https://gozips.com/sports/softball/news"
+      "https://gozips.com/sports/softball",
+      "https://gozips.com/sports/softball/archives"
     ],
     "rss": [
       "https://gozips.com/rss?path=softball"

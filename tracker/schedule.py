@@ -168,12 +168,17 @@ def parse_nextgen(html: str, school: dict, team_slug: str, season: int, base_url
             result = {"status": "canceled"}
         media = d.get("media") if isinstance(d.get("media"), dict) else {}
         video = media.get("video") if isinstance(media.get("video"), dict) else {}
-        box = res.get("boxscore") or ""
+        tv = media.get("tv") if isinstance(media.get("tv"), str) else ""
+        tv = tv or (d.get("promotion") if isinstance(d.get("promotion"), str) else "")
+        box = res.get("boxscore") if isinstance(res.get("boxscore"), str) else ""
+        if not box and isinstance(res.get("boxscore"), dict):
+            box = res["boxscore"].get("url") or ""
         games.append(make_game(
             school, team_slug, day=local.date(), t=None if tbd else local.time(), tz_name=None,
-            home_away=home_away, opponent=d["opponent"].get("title") or "",
-            location=d.get("location") or "", tournament=d.get("tournament") or "",
-            tv=str(media.get("tv") or d.get("promotion") or ""), stream_url=video.get("url") or "",
+            home_away=home_away, opponent=str(d["opponent"].get("title") or ""),
+            location=d.get("location") if isinstance(d.get("location"), str) else "",
+            tournament=d.get("tournament") if isinstance(d.get("tournament"), str) else "",
+            tv=tv or "", stream_url=video.get("url") if isinstance(video.get("url"), str) else "",
             boxscore_url=urljoin(base_url, box) if box else "",
             conference=bool(d.get("conference")) if d.get("conference") is not None else None, **result))
     return games or None
