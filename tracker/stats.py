@@ -134,7 +134,7 @@ _HIT_COLS = {"gp-gs": "G-GS", "gp": "G", "g": "G", "avg": "BA", "ab": "AB", "r":
              "2b": "2B", "3b": "3B", "hr": "HR", "rbi": "RBI", "bb": "BB", "hbp": "HBP",
              "so": "SO", "k": "SO", "sb-att": "SB-ATT", "sb": "SB", "ob%": "OBP", "obp": "OBP",
              "slg%": "SLG", "slg": "SLG", "sf": "SF", "sh": "SH"}
-_PITCH_COLS = {"era": "ERA", "whip": "WHIP", "w-l": "W-L", "app-gs": "APP-GS", "gp-gs": "APP-GS",
+_PITCH_COLS = {"era": "ERA", "whip": "WHIP", "w-l": "W-L", "w": "W", "l": "L", "app-gs": "APP-GS", "gp-gs": "APP-GS",
                "app": "APP", "sv": "SV", "ip": "IP", "h": "H", "er": "ER", "bb": "BB", "so": "SO",
                "k": "SO"}
 
@@ -156,7 +156,7 @@ def _table_kind(headers: list[str], caption: str) -> str | None:
     cap = caption.lower()
     if "conference" in cap or "conf" in cap.split():
         return None
-    if "player" not in hs:
+    if "player" not in hs and "name" not in hs:  # Sidearm says Player, PrestoSports says Name
         return None
     if "era" in hs and "ip" in hs:
         return "pitching"
@@ -180,7 +180,7 @@ def parse_tables(html: str, base_url: str) -> list[dict] | None:
             continue  # first overall table of each kind wins
         found.add(kind)
         cols = _HIT_COLS if kind == "hitting" else _PITCH_COLS
-        pidx = headers.index("player")
+        pidx = headers.index("player") if "player" in headers else headers.index("name")
         for row in t.find_all("tr")[1:]:
             cells = row.find_all(["th", "td"])
             if len(cells) != len(headers):
@@ -202,7 +202,7 @@ def parse_tables(html: str, base_url: str) -> list[dict] | None:
                     "SLG": num(raw.get("SLG")),
                 })
             else:
-                w, l = split_pair(raw.get("W-L"))
+                w, l = split_pair(raw.get("W-L")) if "W-L" in raw else (num(raw.get("W")), num(raw.get("L")))
                 app, gs = split_pair(raw.get("APP-GS")) if "APP-GS" in raw else (num(raw.get("APP")), None)
                 so = split_pair(raw.get("SO"))[0] if raw.get("SO") else 0
                 rec["pitching"] = finish_pitching({
@@ -224,7 +224,7 @@ def school_site(school: dict, season: int) -> tuple[list[dict] | None, str]:
     page = fetch.get(url)
     players = parse_nextgen(page.text) or parse_tables(page.text, page.url)
     if not players:
-        raise fetch.FetchError(f"no player stats recognized on {url}")
+        raise fetch.FetchError(f"no player stats posted on {url}")
     return players, url
 
 
@@ -272,6 +272,8 @@ def team_stats(school_name: str, school: dict, season: int, log: list[str],
             players, url = fn()
         except fetch.FetchError as exc:
             log.append(f"stats {school_name} {season}: {label} failed: {exc}")
+            if re.search(r"robot check|refused the request", str(exc)):
+                result["blocked"] = True
             continue
         if "players" not in result:
             result = {"players": players, "source": label, "url": url}

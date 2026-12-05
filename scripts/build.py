@@ -52,7 +52,7 @@ def refresh_stats(players, schools, season, log, crosscheck=False) -> dict:
             log.append(f"stats {school_name}: no stats page configured")
             continue
         res = stats.team_stats(school_name, school, season, log, crosscheck=crosscheck)
-        out["teams"][school["slug"]] = {k: res.get(k) for k in ("source", "url", "error")}
+        out["teams"][school["slug"]] = {k: res.get(k) for k in ("source", "url", "error", "blocked")}
         for p in plist:
             old = previous["players"].get(p["slug"])
             if "players" not in res:

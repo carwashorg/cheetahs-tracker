@@ -266,7 +266,7 @@
     ],
     "ncaa_logo": "",
     "schedule_url": "https://mclennanathletics.com/sports/sball/{season_span}/schedule",
-    "stats_url": "",
+    "stats_url": "https://mclennanathletics.com/sports/sball/{season_span}/teams",
     "news_pages": [
       "https://mclennanathletics.com/sports/sball/{season_span}/releases"
     ],
@@ -291,7 +291,7 @@
     ],
     "ncaa_logo": "",
     "schedule_url": "https://rvcsports.com/sports/softball/schedule/{season_span}?print=true",
-    "stats_url": "",
+    "stats_url": "https://rvcsports.com/sports/softball/stats/{season}",
     "news_pages": [
       "https://rvcsports.com/sports/softball",
       "https://rvcsports.com/sports/softball/archives"

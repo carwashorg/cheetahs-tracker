@@ -353,9 +353,10 @@ def render(season: int, settings: dict, log: list[str]) -> None:
             **p, "school_info": school, "colors": school.get("colors", ["#333", "#999"]),
             "role": role, "stats_season": shown_season if role else None, "stats_final": shown_season != season, "rec": rec,
             "headline": headline(rec, role) if role else [], "qualified": qualified,
-            "freshman": not role and not (school.get("junior_college") and not school.get("stats_url")
-                                          and not str(p.get("class_year", "")).lower().startswith("fr")),
-            "no_stats_source": not role and school.get("junior_college") and not school.get("stats_url"),
+            "freshman": not role and str(p.get("class_year", "")).lower().startswith("fr")
+                        if school.get("junior_college") else not role,
+            "no_stats_source": not role and school.get("junior_college"),
+            "stats_blocked": not role and bool((cur_stats.get("teams") or {}).get(p["team"], {}).get("blocked")),
             "week": week, "hot": hot, "tiny_tyson": reasons,
             "record": sch.record(games), "next": view(nxt) if nxt else None, "last": view(last) if last else None,
             "opener": opener, "days_to_opener": (opener - as_of).days if opener else None, "state": state,

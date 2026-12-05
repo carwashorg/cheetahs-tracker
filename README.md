@@ -85,7 +85,8 @@ Known limits:
 
 - **Junior colleges (NJCAA)** work a bit differently. McLennan and Rock Valley are junior colleges:
   - Their schedules and results come from the school site, like everyone else. Exhibitions against four-year schools show on the schedule, but don't count in the record.
-  - Game stats aren't shown. Junior-college stats sites (the NJCAA and regional sites) block automated readers, so the card says so instead of showing numbers.
+  - Stats come from the school's own athletics site, like everyone else. The NJCAA and regional stats sites block automated readers, so they aren't used.
+  - If a school's site is blocking the tracker, the player's card says "School currently blocking this application from webpages. Will continue to retry." If the school hasn't posted stats, the card says so. Either way, the tracker keeps trying on every refresh.
   - They aren't in the NCAA RPI, so their team cards show "NJCAA" instead of an RPI rank.
   - To add a junior college, copy the McLennan or Rock Valley entry in `data/schools.json` and keep `"junior_college": true` and `"rpi": false`.
   - McLennan's site now shows automated readers an "are you a robot" check, and the tracker never gets around those. The site has McLennan's roster and 2027 schedule from Dec 5, 2026, when the site let the tracker in. Updates resume by themselves if McLennan lifts the check. Until then, the build log says "asked for a robot check," and the team keeps its last good copy.
