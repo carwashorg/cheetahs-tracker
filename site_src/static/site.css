@@ -122,10 +122,10 @@ section { margin-top: 36px; }
 .tcard h4 { margin: 14px 0 4px; font: 600 .85rem var(--head); text-transform: uppercase; letter-spacing: .08em; color: var(--muted); }
 .tcard__players { margin: 2px 0 0; font-size: .85rem; color: var(--muted); }
 .rpi-chip { font: 600 .8rem var(--head); background: var(--panel-2); border: 1px solid var(--line); padding: 3px 8px; border-radius: 999px; }
-.rec { display: grid; grid-template-columns: repeat(7, auto); gap: 4px; margin: 12px 0 0; }
+.rec { display: grid; grid-template-columns: repeat(auto-fill, minmax(58px, 1fr)); gap: 4px; margin: 12px 0 0; }
 .rec div { background: var(--panel-2); border-radius: 8px; padding: 4px 6px; text-align: center; }
 .rec dt { font-size: .62rem; color: var(--muted); text-transform: uppercase; letter-spacing: .06em; }
-.rec dd { margin: 0; font: 600 .95rem var(--head); font-variant-numeric: tabular-nums; }
+.rec dd { margin: 0; white-space: nowrap; font: 600 .95rem var(--head); font-variant-numeric: tabular-nums; }
 .tcard__links { margin: 12px 0 0; font-size: .9rem; }
 .tcard--page { margin-top: 10px; }
 .crumb { margin: 18px 0 0; }
@@ -219,3 +219,5 @@ details { margin-top: 10px; } summary { cursor: pointer; color: var(--gold-2); f
 .badge--legend { position: absolute; top: 18px; right: 12px; font-size: .7rem; font-weight: 700; background: var(--gold); color: #111; padding: 3px 8px; border-radius: 999px; }
 .pcard--legend .pcard__top { margin-top: 18px; }
 .stats tr.career td { font-weight: 700; color: var(--gold-2); border-top: 2px solid var(--line); }
+
+.rank { white-space: nowrap; }

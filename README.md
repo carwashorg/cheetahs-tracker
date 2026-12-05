@@ -77,6 +77,7 @@ After a refresh, open [`reports/roster-check.md`](reports/roster-check.md). Each
 | News | School and conference news feeds and news pages | — |
 | Rankings | NCAA.com official RPI | WarrenNolan.com RPI; before the NCAA releases RPI (mid-March), the national top-25 poll from NCAA.com |
 | Photos | The school's official roster page | Initials |
+| Team X (Twitter) link | The X link the school posts on its own softball pages | None, or add one by hand (below) |
 
 The tracker is a polite visitor. It names itself, waits 2 seconds between pages on the same site, follows each site's robots rules, and never gets around logins, paywalls or "are you a robot" checks. If every source is blocked, the site keeps the last good data and shows its "as of" date.
 
@@ -84,6 +85,10 @@ Known limits:
 
 - **Google News isn't used.** Google's robots rules ask automated readers to stay out of its news search. News comes from school and conference sites instead.
 - **NCAA's stats site** (stats.ncaa.org) blocks automated readers, so it can't be a backup.
+- **X (Twitter) is a link, not a feed.** X charges for its API and blocks automated readers, so the site doesn't show posts from X. Each team card has a "Follow on X" link to the team's official softball account, but only when the school links that account on its own softball pages. That way the site never guesses a handle. To add or fix one, put `"x_handle": "PennSoftball"` (for example) under the school in [`data/schools.json`](data/schools.json). That always wins.
+- **Home or neutral?** A "vs." game in the school's home city is a home game. If a team plays home games somewhere else, list the place under `home_venues` for that school in `data/schools.json`. Northwestern has "Rosemont" because its 2026 home series were played at The Ballpark at Rosemont. Penn has "Penn Park".
+- **Conference records** show for teams whose schedule page marks conference games. That covers most schools. Georgia Tech's and Northwestern's pages don't mark them, so their conference record shows "—".
+- **Next season's schedule** shows as soon as a school posts it. If a school's page for the new season still shows last year's games, the site ignores that page rather than relabel old games.
 - **News summaries are written by the site** from facts (who, which school, which source). Article text is never copied. Only articles that name the player and mention softball, her school, team or conference are kept.
 
 ## The fun parts

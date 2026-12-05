@@ -366,7 +366,7 @@ def render(season: int, settings: dict, log: list[str]) -> None:
             if kind == "pitching" and not (src.get("outs") or 0):
                 continue
             v = src.get(key)
-            if v is None:
+            if v is None or (key == "HR" and not v):  # a board of zeros isn't a leaderboard
                 continue
             items.append({"card": c, "value": v, "display": fmt(v),
                           "qualified": c["qualified"].get(qualify_key, True) if qualify_key else True})

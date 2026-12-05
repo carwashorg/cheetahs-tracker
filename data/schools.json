@@ -69,7 +69,11 @@
     "conference_site": "https://bigten.org",
     "conference_sidearm": true,
     "rpi_name": "Northwestern",
-    "home_city": "Evanston"
+    "home_city": "Evanston",
+    "home_venues": [
+      "Rosemont"
+    ],
+    "home_venues_note": "2026 home series were played at The Ballpark at Rosemont"
   },
   "Creighton": {
     "slug": "creighton",
@@ -177,7 +181,10 @@
     "conference_site": "https://ivyleague.com",
     "conference_sidearm": true,
     "rpi_name": "Penn",
-    "home_city": "Philadelphia"
+    "home_city": "Philadelphia",
+    "home_venues": [
+      "Penn Park"
+    ]
   },
   "Akron": {
     "slug": "akron",

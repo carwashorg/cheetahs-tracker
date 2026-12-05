@@ -86,6 +86,22 @@ def dedupe_words(text: str) -> str:
     return text
 
 
+CONF_TAG_RX = re.compile(r"\s*\((SEC|ACC|Big Ten|B1G|Big 12|Big East|Big West|MAC|Ivy|Ivy League)\)\s*$", re.I)
+
+
+def is_home_site(school: dict, location: str) -> bool:
+    """A "vs." game played in the home city, or at a park listed in the school's
+    "home_venues" (e.g. a temporary home field), is a home game, not neutral."""
+    loc = (location or "").strip().lower()
+    if not loc:
+        return False
+    city = loc.split("/")[0].strip()
+    if not city:  # "/ Penn Park": the school left the city blank, i.e. its own park
+        return True
+    marks = [school.get("home_city", "")] + list(school.get("home_venues", []))
+    return any(m and m.lower() in loc for m in marks)
+
+
 def make_game(school: dict, team_slug: str, *, day: date, t: time | None, tz_name: str | None,
               home_away: str, opponent: str, location: str = "", tournament: str = "",
               tv: str = "", stream_url: str = "", boxscore_url: str = "", conference: bool | None = None,
@@ -98,6 +114,13 @@ def make_game(school: dict, team_slug: str, *, day: date, t: time | None, tz_nam
     opponent = re.sub(r"\*", "", opponent)
     opponent = re.sub(r"^(no\.\s*\d+|#\s*\d+|\(\d+\))\s+", "", opponent.strip(), flags=re.I)  # rankings
     opponent = " ".join(opponent.split())
+    m = CONF_TAG_RX.search(opponent)  # WMT sites tag conference games: "Texas (SEC)"
+    if m:
+        opponent = opponent[:m.start()].strip()
+        if conference is None:
+            conference = True
+    if home_away == "neutral" and is_home_site(school, location):
+        home_away = "home"
     game = {
         "date": day.isoformat(),
         "start_utc": start_utc.isoformat().replace("+00:00", "Z") if start_utc else None,
