@@ -1,6 +1,6 @@
 {
   "season": 2027,
-  "fetched_at": "2026-12-05T21:31:17+00:00",
+  "fetched_at": "2026-12-05T21:36:07+00:00",
   "teams": {
     "akron": {
       "games": [
@@ -1057,7 +1057,7 @@
       ],
       "source": "School text-only schedule",
       "url": "https://gozips.com/sports/softball/schedule/text/2027",
-      "fetched_at": "2026-12-05T21:31:17+00:00"
+      "fetched_at": "2026-12-05T21:36:07+00:00"
     },
     "georgia-tech": {
       "games": [
@@ -2072,7 +2072,7 @@
       ],
       "source": "School athletics schedule page",
       "url": "https://ramblinwreck.com/sports/w-softbl/schedule/season/2026-27/",
-      "fetched_at": "2026-12-05T21:31:17+00:00"
+      "fetched_at": "2026-12-05T21:36:07+00:00"
     },
     "mclennan": {
       "games": [
@@ -4376,7 +4376,7 @@
       ],
       "source": "School athletics schedule page",
       "url": "https://gamecocksonline.com/sports/softball/schedule/season/2027/",
-      "fetched_at": "2026-12-05T21:31:17+00:00"
+      "fetched_at": "2026-12-05T21:36:07+00:00"
     }
   }
 }
