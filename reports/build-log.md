@@ -1,6 +1,145 @@
 # Build log
 
-Started Sat Dec 5, 2026 2:28 PM CT, finished 2:28 PM CT. Mode: render. Season: 2026.
+Started Sun Dec 6, 2026 3:59 PM CT, finished 5:11 PM CT. Mode: offseason. Season: 2027.
 
-- mode render, season 2026
-- site: built 8 player cards, 7 team cards, 12 news items, 392 games in calendars
+- mode offseason, season 2027
+- roster check: ok
+- schedule Akron 2027: School athletics schedule page had no games recognized (https://gozips.com/sports/softball/schedule/2027)
+- schedule Cal Poly 2027: School athletics schedule page had no games recognized (https://gopoly.com/sports/softball/schedule/2027)
+- schedule Creighton 2027: School athletics schedule page had no games recognized (https://gocreighton.com/sports/softball/schedule/2027)
+- schedule Georgia Tech 2027: using School athletics schedule page (https://ramblinwreck.com/sports/w-softbl/schedule/season/2026-27/), 48 games
+- schedule McLennan 2027: School athletics schedule page failed: mclennanathletics.com asked for a robot check, so it was not read (the site keeps its last good copy)
+- schedule McLennan: every source failed; kept schedule from 2026-12-05T20:50:00+00:00
+- schedule Northwestern 2027: School athletics schedule page had no games recognized (https://nusports.com/sports/softball/schedule/season/2027)
+- schedule Penn 2027: School athletics schedule page had no games recognized (https://pennathletics.com/sports/softball/schedule/2027?print=true)
+- schedule Penn 2027: School schedule grid view had no games recognized (https://pennathletics.com/sports/softball/schedule/2027?grid=true)
+- schedule Rock Valley 2027: School athletics schedule page had no games recognized (https://rvcsports.com/sports/softball/schedule/2026?print=true)
+- schedule Rock Valley 2027: School schedule page (other season label) had no games recognized (https://rvcsports.com/sports/softball/schedule/2026-27?print=true)
+- schedule Rock Valley 2027: School schedule grid view had no games recognized (https://rvcsports.com/sports/softball/schedule/2026?grid=true)
+- schedule South Carolina 2027: using School athletics schedule page (https://gamecocksonline.com/sports/softball/schedule/season/2027/), 55 games
+- schedule UIC 2027: School athletics schedule page had no games recognized (https://uicflames.com/sports/softball/schedule/2027?print=true)
+- schedule UIC 2027: School schedule grid view had no games recognized (https://uicflames.com/sports/softball/schedule/2027?grid=true)
+- schedule UW-Parkside 2027: using School athletics schedule page (https://parksiderangers.com/sports/softball/schedule/2027?print=true), 46 games
+- illinois stats Bradley 2026: using school site (https://bradleybraves.com/sports/softball/stats/2026)
+- illinois stats Colgate 2026: school site failed: could not reach gocolgateraiders.com after 3 tries: ConnectionError
+- illinois stats Colgate 2026: school site failed: could not reach gocolgateraiders.com after 3 tries: ConnectionError
+- illinois stats Colgate 2026: using conference site (https://patriotleague.org/stats.aspx?path=softball&year=2026)
+- illinois stats Creighton 2026: using school site (https://gocreighton.com/sports/softball/stats/2026)
+- illinois stats Eastern Illinois 2026: using school site (https://eiupanthers.com/sports/softball/stats/2026)
+- illinois stats Florida Atlantic 2026: using school site (https://fausports.com/sports/softball/stats/2026)
+- illinois stats Florida State 2026: using school site (https://seminoles.com/sports/softball/stats/2026)
+- illinois stats Georgia 2026: using school site (https://georgiadogs.com/sports/softball/stats/2026)
+- illinois stats Indiana State 2026: using school site (https://gosycamores.com/sports/softball/stats/2026)
+- illinois stats Iowa 2026: school site failed: https://hawkeyesports.com/sports/softball/stats/2026 returned HTTP 404
+- illinois stats Iowa 2026: school site failed: https://hawkeyesports.com/sports/softball/cumestats/season/2026/ returned HTTP 404
+- illinois stats Iowa 2026: using conference site (https://bigten.org/stats.aspx?path=softball&year=2026)
+- illinois stats Kiyah Chavez: not in Iowa's 2026 stats (may not have played)
+- illinois stats Lindenwood 2026: using school site (https://lindenwoodlions.com/sports/softball/stats/2026)
+- illinois stats Louisville 2026: using school site (https://gocards.com/sports/softball/stats/2026)
+- illinois stats Loyola Chicago 2026: using school site (https://loyolaramblers.com/sports/softball/stats/2026)
+- illinois stats Maryland-Eastern Shore 2026: using school site (https://easternshorehawks.com/sports/softball/stats/2026)
+- illinois stats Northern Illinois 2026: using school site (https://niuhuskies.com/sports/softball/stats/2026)
+- illinois stats Jamie Saran: not in Northern Illinois's 2026 stats (may not have played)
+- illinois stats Ava Falcone: not in Northern Illinois's 2026 stats (may not have played)
+- illinois stats Northwestern 2026: using school site (https://wmt.games/nusports/stats/season/613636)
+- illinois stats Ohio State 2026: using school site (https://ohiostatebuckeyes.com/sports/softball/stats/2026)
+- illinois stats Ole Miss 2026: using school site (https://olemisssports.com/sports/softball/stats/2026)
+- illinois stats Kaidance Till: not in Ole Miss's 2026 stats (may not have played)
+- illinois stats Penn State 2026: school site failed: https://gopsusports.com/sports/softball/stats/2026 returned HTTP 404
+- illinois stats Penn State 2026: school site failed: https://gopsusports.com/sports/softball/cumestats/season/2026/ returned HTTP 404
+- illinois stats Penn State 2026: using conference site (https://bigten.org/stats.aspx?path=softball&year=2026)
+- illinois stats Southern Illinois 2026: using school site (https://siusalukis.com/sports/softball/stats/2026)
+- illinois stats Hailey Lucas: not in Southern Illinois's 2026 stats (may not have played)
+- illinois stats Stanford 2026: school site failed: https://gostanford.com/sports/softball/stats/2026 returned HTTP 404
+- illinois stats Stanford 2026: school site failed: https://gostanford.com/sports/softball/cumestats/season/2026/ returned HTTP 404
+- illinois stats Stanford 2026: using conference site (https://theacc.com/stats.aspx?path=softball&year=2026)
+- illinois stats Elena Krause: not in Stanford's 2026 stats (may not have played)
+- illinois stats Stony Brook 2026: using school site (https://stonybrookathletics.com/sports/softball/stats/2026)
+- illinois stats Texas 2026: using school site (https://texassports.com/sports/softball/stats/2026)
+- illinois stats Western Michigan 2026: using school site (https://wmubroncos.com/sports/softball/stats/2026)
+- illinois stats 2026: 23 players with stats across 23 schools
+- legend Mary Connolly: photo found
+- x account Akron: no softball account linked on the school's pages
+- x account Cal Poly: no softball account linked on the school's pages
+- x account Creighton: @BluejaySoftball (linked from https://gocreighton.com/sports/softball)
+- x account Georgia Tech: @GaTechSoftball (linked from https://ramblinwreck.com/sports/w-softbl/news/)
+- x account McLennan: https://mclennanathletics.com/sports/sball/2026-27/releases not read (mclennanathletics.com asked for a robot check, so it was not read (the site keeps its last good copy))
+- x account McLennan: https://mclennanathletics.com/sports/sball not read (mclennanathletics.com asked for a robot check, so it was not read (the site keeps its last good copy))
+- x account McLennan: no softball account linked on the school's pages
+- x account Northwestern: https://nusports.com/sports/softball/schedule/season not read (https://nusports.com/sports/softball/schedule/season returned HTTP 404)
+- x account Northwestern: no softball account linked on the school's pages
+- x account Penn: no softball account linked on the school's pages
+- x account Rock Valley: no softball account linked on the school's pages
+- x account South Carolina: @GamecockSoftbll (linked from https://gamecocksonline.com/sports/softball/news/)
+- x account UIC: no softball account linked on the school's pages
+- x account UW-Parkside: no softball account linked on the school's pages
+- news South Carolina: read news page https://gamecocksonline.com/sports/softball/news/
+- news Georgia Tech: read news page https://ramblinwreck.com/sports/w-softbl/news/
+- news ACC: read conference RSS
+- news Northwestern: read RSS https://nusports.com/rss?path=softball
+- news Northwestern: read news page https://nusports.com/sports/softball/news
+- news Big Ten: read conference RSS
+- news Creighton: read RSS https://gocreighton.com/rss?path=softball
+- news Creighton: read news page https://gocreighton.com/sports/softball
+- news Creighton: read news page https://gocreighton.com/sports/softball/archives
+- news Big East: read conference RSS
+- news Cal Poly: read RSS https://gopoly.com/rss?path=softball
+- news Cal Poly: read news page https://gopoly.com/sports/softball
+- news Cal Poly: read news page https://gopoly.com/sports/softball/archives
+- news Big West: read conference RSS
+- news Akron: read RSS https://gozips.com/rss?path=softball
+- news Akron: read news page https://gozips.com/sports/softball
+- news Akron: read news page https://gozips.com/sports/softball/archives
+- news MAC: read conference RSS
+- news Penn: read RSS https://pennathletics.com/rss?path=softball
+- news Penn: read news page https://pennathletics.com/sports/softball
+- news Penn: read news page https://pennathletics.com/sports/softball/archives
+- news Ivy League: read conference RSS
+- news UIC: read RSS https://uicflames.com/rss?path=softball
+- news UIC: read news page https://uicflames.com/sports/softball
+- news UIC: read news page https://uicflames.com/sports/softball/archives
+- news MVC: read conference RSS
+- news McLennan: news page failed: mclennanathletics.com asked for a robot check, so it was not read (the site keeps its last good copy)
+- news Rock Valley: read RSS https://rvcsports.com/rss?path=softball
+- news Rock Valley: read news page https://rvcsports.com/sports/softball
+- news Rock Valley: read news page https://rvcsports.com/sports/softball/archives
+- news UW-Parkside: read RSS https://parksiderangers.com/rss?path=softball
+- news UW-Parkside: read news page https://parksiderangers.com/sports/softball
+- news UW-Parkside: read news page https://parksiderangers.com/sports/softball/archives
+- news Softball America: 21 listings, 21 new to check
+- news D1Softball: 25 listings, 25 new to check
+- news Softball on SI: 90 listings, 30 new to check
+- news ESPN: 50 listings, 30 new to check
+- news: article skipped (www.espn.com asked for a robot check, so it was not read (the site keeps its last good copy))
+- news: article skipped (www.espn.com asked for a robot check, so it was not read (the site keeps its last good copy))
+- news: article skipped (www.espn.com asked for a robot check, so it was not read (the site keeps its last good copy))
+- news: article skipped (www.espn.com asked for a robot check, so it was not read (the site keeps its last good copy))
+- news: article skipped (www.espn.com asked for a robot check, so it was not read (the site keeps its last good copy))
+- news: article skipped (www.espn.com asked for a robot check, so it was not read (the site keeps its last good copy))
+- news: article skipped (www.espn.com asked for a robot check, so it was not read (the site keeps its last good copy))
+- news: article skipped (www.espn.com asked for a robot check, so it was not read (the site keeps its last good copy))
+- news: article skipped (www.espn.com asked for a robot check, so it was not read (the site keeps its last good copy))
+- news: article skipped (www.espn.com asked for a robot check, so it was not read (the site keeps its last good copy))
+- news: article skipped (www.espn.com asked for a robot check, so it was not read (the site keeps its last good copy))
+- news: article skipped (www.espn.com asked for a robot check, so it was not read (the site keeps its last good copy))
+- news: article skipped (www.espn.com asked for a robot check, so it was not read (the site keeps its last good copy))
+- news: article skipped (www.espn.com asked for a robot check, so it was not read (the site keeps its last good copy))
+- news: article skipped (www.espn.com asked for a robot check, so it was not read (the site keeps its last good copy))
+- news: article skipped (www.espn.com asked for a robot check, so it was not read (the site keeps its last good copy))
+- news: article skipped (www.espn.com asked for a robot check, so it was not read (the site keeps its last good copy))
+- news: article skipped (www.espn.com asked for a robot check, so it was not read (the site keeps its last good copy))
+- news: article skipped (www.espn.com asked for a robot check, so it was not read (the site keeps its last good copy))
+- news: article skipped (www.espn.com asked for a robot check, so it was not read (the site keeps its last good copy))
+- news: article skipped (www.espn.com asked for a robot check, so it was not read (the site keeps its last good copy))
+- news: article skipped (www.espn.com asked for a robot check, so it was not read (the site keeps its last good copy))
+- news: article skipped (www.espn.com asked for a robot check, so it was not read (the site keeps its last good copy))
+- news: article skipped (www.espn.com asked for a robot check, so it was not read (the site keeps its last good copy))
+- news: article skipped (www.espn.com asked for a robot check, so it was not read (the site keeps its last good copy))
+- news: article skipped (www.espn.com asked for a robot check, so it was not read (the site keeps its last good copy))
+- news: article skipped (www.espn.com asked for a robot check, so it was not read (the site keeps its last good copy))
+- news: article skipped (www.espn.com asked for a robot check, so it was not read (the site keeps its last good copy))
+- news: article skipped (www.espn.com asked for a robot check, so it was not read (the site keeps its last good copy))
+- news: article skipped (www.espn.com asked for a robot check, so it was not read (the site keeps its last good copy))
+- news: 270 articles checked, 4 mention tracked players (Cal Poly Athletics: 1, Penn Athletics: 1, UIC Athletics: 1, Rock Valley Athletics: 1)
+- site: Illinois Players page with 64 players, 23 with stats
+- site: built 14 player cards, 11 team cards, 28 news items, 203 games in calendars
