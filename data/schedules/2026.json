@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "fetched_at": "2026-12-05T22:42:11+00:00",
+  "fetched_at": "2026-12-06T00:32:21+00:00",
   "teams": {
     "akron": {
       "games": [
@@ -1309,7 +1309,7 @@
       ],
       "source": "School athletics schedule page",
       "url": "https://gozips.com/sports/softball/schedule/2026",
-      "fetched_at": "2026-12-05T22:42:11+00:00"
+      "fetched_at": "2026-12-06T00:32:21+00:00"
     },
     "cal-poly": {
       "games": [
@@ -2387,7 +2387,7 @@
       ],
       "source": "School athletics schedule page",
       "url": "https://gopoly.com/sports/softball/schedule/2026",
-      "fetched_at": "2026-12-05T22:42:11+00:00"
+      "fetched_at": "2026-12-06T00:32:21+00:00"
     },
     "creighton": {
       "games": [
@@ -3654,7 +3654,7 @@
       ],
       "source": "School athletics schedule page",
       "url": "https://gocreighton.com/sports/softball/schedule/2026",
-      "fetched_at": "2026-12-05T22:42:11+00:00"
+      "fetched_at": "2026-12-06T00:32:21+00:00"
     },
     "georgia-tech": {
       "games": [
@@ -4963,7 +4963,7 @@
       ],
       "source": "School athletics schedule page",
       "url": "https://ramblinwreck.com/sports/w-softbl/schedule/season/2025-26/",
-      "fetched_at": "2026-12-05T22:42:11+00:00"
+      "fetched_at": "2026-12-06T00:32:21+00:00"
     },
     "mclennan": {
       "games": [
@@ -7372,7 +7372,7 @@
       ],
       "source": "School athletics schedule page",
       "url": "https://nusports.com/sports/softball/schedule/season/2026",
-      "fetched_at": "2026-12-05T22:42:11+00:00"
+      "fetched_at": "2026-12-06T00:32:21+00:00"
     },
     "penn": {
       "games": [
@@ -8324,7 +8324,7 @@
       ],
       "source": "School athletics schedule page",
       "url": "https://pennathletics.com/sports/softball/schedule/2026?print=true",
-      "fetched_at": "2026-12-05T22:42:11+00:00"
+      "fetched_at": "2026-12-06T00:32:21+00:00"
     },
     "south-carolina": {
       "games": [
@@ -9591,7 +9591,7 @@
       ],
       "source": "School athletics schedule page",
       "url": "https://gamecocksonline.com/sports/softball/schedule/season/2026/",
-      "fetched_at": "2026-12-05T22:42:11+00:00"
+      "fetched_at": "2026-12-06T00:32:21+00:00"
     },
     "uic": {
       "games": [
@@ -10774,7 +10774,7 @@
       ],
       "source": "School athletics schedule page",
       "url": "https://uicflames.com/sports/softball/schedule/2026?print=true",
-      "fetched_at": "2026-12-05T22:42:11+00:00"
+      "fetched_at": "2026-12-06T00:32:21+00:00"
     },
     "uw-parkside": {
       "games": [
@@ -12020,7 +12020,7 @@
       ],
       "source": "School athletics schedule page",
       "url": "https://parksiderangers.com/sports/softball/schedule/2026?print=true",
-      "fetched_at": "2026-12-05T22:42:11+00:00"
+      "fetched_at": "2026-12-06T00:32:21+00:00"
     }
   }
 }
