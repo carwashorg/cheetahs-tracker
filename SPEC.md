@@ -75,16 +75,24 @@ Rules:
 3. NCAA scoreboard.
 
 ### 3c. News
-1. **Google News RSS search** for each player: `"First Last" softball`, plus the school name.
-2. **School athletics news feed** (Sidearm RSS) filtered by the player's name.
+Check these sources in every weekly pull, in this order:
+1. **Google News RSS search** for each player: `"First Last" softball`, plus the school name. *(Not used while news.google.com's robots.txt asks robots to stay out.)*
+2. **School athletics news feed** (Sidearm RSS) and softball news page, filtered by the player's name.
 3. Conference awards and weekly honors pages.
-4. Other sports and news sites found in results (local papers, Softball America, D1Softball, etc.).
+4. **Softball America** (https://www.on3.com/softball/). No public feed or search, so filter its softball listing page by player name (backfill: its monthly article sitemaps). Some articles are On3+ (members-only).
+5. **D1Softball** (https://d1softball.com/). Its RSS feed plus each player's tag feed (`/tag/first-last/feed/`); backfill also uses its site search (exact phrase: player name plus school or nickname). Honor its robots.txt crawl-delay (10 seconds).
+6. **Softball on SI** (https://www.si.com/onsi/softball/). Use its RSS feed (`/onsi/softball/feed`).
+7. **ESPN college softball** (https://www.espn.com/college-softball/, which currently returns "not found"). Use ESPN's college softball news list and the search behind espn.com's search box, by player name.
+8. Other sports and news sites found in results (local papers, etc.).
 
 Rules:
-- **Name disambiguation is required.** Several of these names are common (for example "Hunter Lewis"). Keep an item only if it mentions the player's name **and** at least one of: softball, the school, the team nickname or the conference.
+- **Be polite.** Follow robots.txt (including any crawl-delay), identify the tracker, and never get around paywalls, logins or "are you a robot" checks. For a members-only article (for example On3+), keep the headline and link and write the summary only from what is publicly visible. If a site blocks the tracker, log it and keep going.
+- **Name disambiguation is required.** Several of these names are common (for example "Hunter Lewis"). Keep an item only if it mentions the player's name (or a roster alias) **and** at least one of: softball, the school, the team nickname or the conference. For the national softball outlets (items 4 to 7), "softball" is on every page, so the second match must be the school, nickname or conference.
 - Remove duplicates by URL and by near-identical headline.
 - Store the headline, source, date, link, a 1–2 sentence summary written by the build (never copied article text) and which player(s) the item is about.
-- Keep the newest 50 items across all players, newest first.
+- **Keep the archive.** Every item stays in `data/news.json`, newest first. Nothing is dropped.
+- **News box:** shows the newest 25 items, with a "Load more" button for the next 25, and the filter by player (the filter also shows 25 at a time).
+- **One-time backfill (December 2026):** search every source above for every tracked player back to November 1, 2025 (12 months, plus November so National Signing Day is included) and add every relevant item. For incoming freshmen that's mostly high school, travel ball, signing and commitment news, which counts. Run it again any time from the "News backfill (one-time)" workflow.
 
 ### 3d. RPI
 1. NCAA official Division I softball RPI (ncaa.com).

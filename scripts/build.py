@@ -3,6 +3,9 @@
   python scripts/build.py              full refresh: rosters, stats, schedules, news, RPI, site
   python scripts/build.py --schedule   schedule-only refresh: schedules, results, calendars, site
   python scripts/build.py --render     rebuild the site from the data already saved (no web requests)
+  python scripts/build.py --news-backfill 2025-12-01
+                                       one-time deep news search back to that date, then rebuild
+                                       (add --news-sources school,"Softball on SI" to limit it)
 
 Settings: data/settings.json. For testing, environment variables override:
   SEASON=2026          which college season to show
@@ -97,14 +100,16 @@ def refresh_schedules(players, schools, season, log) -> dict:
     return out
 
 
-def refresh_news(players, schools, settings, log) -> dict:
+def refresh_news(players, schools, settings, log, backfill_since=None, only_sources=None) -> dict:
     active = [p for p in players if p.get("active", True)]
-    items = news.collect(active, schools, log, settings.get("news_max_age_days", 450))
+    items = news.collect(active, schools, log, settings.get("news_max_age_days", 450),
+                         backfill_since=backfill_since, only_sources=only_sources)
+    # The archive keeps every item ever found (SPEC 3c); the page shows the newest 25.
     previous = load_json(DATA / "news.json", {"items": []})["items"]
     merged = {i["url"]: i for i in previous}
-    merged.update({i["url"]: i for i in items})
+    for i in items:
+        merged[i["url"]] = {**merged.get(i["url"], {}), **i}
     keep = sorted(merged.values(), key=lambda i: i.get("date") or "", reverse=True)
-    keep = keep[: settings.get("news_max_items", 50)]
     out = {"fetched_at": datetime.now(timezone.utc).isoformat(timespec="seconds"), "items": keep}
     save_json(DATA / "news.json", out)
     return out
@@ -168,6 +173,10 @@ def main() -> int:
     ap.add_argument("--schedule", action="store_true", help="schedule-only refresh")
     ap.add_argument("--offseason", action="store_true", help="monthly off-season refresh: rosters, schedules, news (no stats)")
     ap.add_argument("--render", action="store_true", help="rebuild the site from saved data only")
+    ap.add_argument("--news-backfill", metavar="YYYY-MM-DD",
+                    help="one-time deep news search back to this date (no other refreshes)")
+    ap.add_argument("--news-sources", default=None,
+                    help='with --news-backfill: comma list of "school" and/or national outlet names')
     ap.add_argument("--crosscheck", action="store_true", help="also read the fallback stats source and log differences")
     args = ap.parse_args()
 
@@ -177,6 +186,7 @@ def main() -> int:
     log: list[str] = []
     started = datetime.now(CENTRAL)
     mode = ("render" if args.render else "schedule" if args.schedule
+            else "news-backfill" if args.news_backfill
             else "offseason" if args.offseason else "full")
     log.append(f"mode {mode}, season {season}")
 
@@ -218,6 +228,11 @@ def main() -> int:
         stage("legends", refresh_legends, log)
         stage("x accounts", refresh_social, schools, players, log)
         stage("news", refresh_news, players, schools, settings, log)
+    if mode == "news-backfill":
+        since = datetime.fromisoformat(args.news_backfill).replace(tzinfo=timezone.utc)
+        only = {x.strip() for x in args.news_sources.split(",")} if args.news_sources else None
+        stage("news backfill", refresh_news, players, schools, settings, log,
+              backfill_since=since, only_sources=only)
     if mode == "full":
         stage("rpi", refresh_rpi, players, schools, season, sched, log)
 

@@ -527,7 +527,8 @@ def render(season: int, settings: dict, log: list[str]) -> None:
         **next_updates(settings, now_ct),
         "cards": cards, "boards": boards, "board_groups": board_groups, "boards_count": len(rows), "team_cards": team_cards,
         "this_week": strip, "week_label": f"{mon.strftime('%b %-d')} – {sun.strftime('%b %-d')}",
-        "news": news_data["items"][: settings.get("news_max_items", 50)],
+        "news": news_data["items"],  # the whole archive; the page shows 25 at a time
+        "news_page_size": settings.get("news_page_size", 25),
         "players_by_slug": {c["slug"]: c for c in cards}, "rpi": rpi_data, "tt_pick": tt_pick,
         "site_url": settings.get("site_url", ""), "fmt_avg": fmt_avg, "fmt_era": fmt_era, "fmt_int": fmt_int,
         "legends": legend_cards(),

@@ -12,6 +12,6 @@
   "timezone": "America/Chicago",
   "site_title": "Cheetahs Alumni Tracker",
   "site_url": "https://carwashorg.github.io/cheetahs-tracker/",
-  "news_max_items": 50,
+  "news_page_size": 25,
   "news_max_age_days": 450
 }

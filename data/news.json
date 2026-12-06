@@ -1,6 +1,18 @@
 {
-  "fetched_at": "2026-12-06T00:43:45+00:00",
+  "fetched_at": "2026-12-06T15:06:46+00:00",
   "items": [
+    {
+      "title": "D1 Fall Report: South Carolina",
+      "url": "https://d1softball.com/2026-d1-fall-report-south-carolina/",
+      "source": "D1Softball",
+      "date": "2026-10-12T13:47:25+00:00",
+      "players": [
+        "hannah-wulf",
+        "hayden-sujack"
+      ],
+      "summary": "D1Softball's fall look at South Carolina, which tags freshmen Hannah Wulf and Hayden Sujack. Members-only article; the headline and link are shown.",
+      "honor": false
+    },
     {
       "title": "Penn Softball Welcomes Six Newcomers",
       "url": "https://pennathletics.com/news/2026/9/25/penn-softball-welcomes-six-newcomers.aspx",
@@ -13,6 +25,31 @@
       "honor": false
     },
     {
+      "title": "OC Batbusters, Texas Bombers win AFCS Tier 1 Titles",
+      "url": "https://www.on3.com/softball/news/oc-batbusters-texas-bombers-win-afcs-tier-1-titles/",
+      "source": "Softball America",
+      "date": "2026-07-28T19:45:42+00:00",
+      "players": [
+        "alyssa-shimanski",
+        "ashley-ellevog",
+        "aubrey-mazza"
+      ],
+      "summary": "Softball America's AFCS wrap-up: Chicago Cheetahs Connolly took the 18U Tier 3 title, with UIC signees Ashley Ellevog and Alyssa Shimanski and McLennan signee Aubrey Mazza each collecting two hits.",
+      "honor": true
+    },
+    {
+      "title": "Softball: Fox Valley All-Area captain Sujack blasts her way into IHSA record books",
+      "url": "https://www.dailyherald.com/2026/06/17/softball-fox-valley-all-area-captain-sujack-blasts-her-way-into-ihsa-record-books/",
+      "source": "Daily Herald",
+      "date": "2026-06-17T09:30:38-05:00",
+      "players": [
+        "hayden-sujack",
+        "hannah-wulf"
+      ],
+      "summary": "Hayden Sujack (St. Charles East, now South Carolina) is captain of the Daily Herald's Fox Valley All-Area team after 18 home runs this spring and 58 in four years. The story also mentions her battery mate and fellow Gamecock, Hannah Wulf.",
+      "honor": true
+    },
+    {
       "title": "NFCA First Team All-American Nyah Allen Transfers to UIC",
       "url": "https://uicflames.com/news/2026/6/16/softball-nfca-first-team-all-american-nyah-allen-transfers-to-uic.aspx",
       "source": "UIC Athletics",
@@ -22,6 +59,41 @@
         "ashley-ellevog"
       ],
       "summary": "UIC Athletics honor that mentions Alyssa Shimanski and Ashley Ellevog (UIC).",
+      "honor": true
+    },
+    {
+      "title": "Hannah Wulf pitches St. Charles East softball to sectional title; Geneva, St. Charles N baseball win regionals",
+      "url": "https://www.shawlocal.com/kane-county-chronicle/2026/05/30/hannah-wulf-pitches-st-charles-east-softball-to-sectional-title-geneva-st-charles-n-baseball-win-regionals/",
+      "source": "Kane County Chronicle",
+      "date": "2026-05-30T12:00:00-05:00",
+      "players": [
+        "hannah-wulf"
+      ],
+      "summary": "Hannah Wulf (St. Charles East, now South Carolina) threw a one-hitter with eight strikeouts as the Saints won the Class 4A Bartlett Sectional title, 1-0 over Fremd.",
+      "honor": false
+    },
+    {
+      "title": "St. Charles East plates six in first inning, takes down Glenbard East to advance to sectional title game",
+      "url": "https://www.shawlocal.com/kane-county-chronicle/2026/05/28/st-charles-east-plates-six-in-first-inning-takes-down-glenbard-east-to-advance-to-sectional-title-game/",
+      "source": "Kane County Chronicle",
+      "date": "2026-05-28T12:00:00-05:00",
+      "players": [
+        "hannah-wulf",
+        "hayden-sujack",
+        "makayla-van-dinther"
+      ],
+      "summary": "St. Charles East beat Glenbard East in a Class 4A sectional semifinal. Hannah Wulf struck out nine, Hayden Sujack homered and Makayla Van Dinther drove in a run.",
+      "honor": false
+    },
+    {
+      "title": "Kane County Chronicle Athlete of the Week: St. Charles East's Hannah Wulf, senior, softball",
+      "url": "https://www.shawlocal.com/kane-county-chronicle/2026/05/21/kane-county-chronicle-athlete-of-the-week-st-charles-easts-hannah-wulf-senior-softball/",
+      "source": "Kane County Chronicle",
+      "date": "2026-05-21T12:00:00-05:00",
+      "players": [
+        "hannah-wulf"
+      ],
+      "summary": "Hannah Wulf (St. Charles East, now South Carolina) was named Athlete of the Week after 13 scoreless innings with 27 strikeouts.",
       "honor": true
     },
     {
@@ -56,6 +128,18 @@
       ],
       "summary": "Creighton Athletics honor that mentions Chiqui Vasquez (Creighton).",
       "honor": true
+    },
+    {
+      "title": "Makayla Van Dinther tosses 5-hit gem to lead St. Charles East softball: Tuesday's KCC sports roundup",
+      "url": "https://www.shawlocal.com/kane-county-chronicle/2026/04/22/makayla-van-dinther-tosses-5-hit-gem-to-lead-st-charles-east-softball-tuesdays-kcc-sports-roundup/",
+      "source": "Kane County Chronicle",
+      "date": "2026-04-22T12:00:00-05:00",
+      "players": [
+        "makayla-van-dinther",
+        "hayden-sujack"
+      ],
+      "summary": "Makayla Van Dinther (St. Charles East, now UW-Parkside) threw a five-hit shutout with seven strikeouts in an 8-0 win over Wheaton Warrenville South. Hayden Sujack drove in three runs.",
+      "honor": false
     },
     {
       "title": "Mustangs Visit Hawai’i April 24-25 for Final Road Series of 2026",
@@ -124,6 +208,31 @@
       "honor": false
     },
     {
+      "title": "Softball: Stevenson tops Libertyville to stay unbeaten",
+      "url": "https://www.dailyherald.com/2026/03/31/softball-stevenson-tops-libertyville-to-stay-unbeaten/",
+      "source": "Daily Herald",
+      "date": "2026-03-31T05:53:18-05:00",
+      "players": [
+        "ava-potempa",
+        "alyssa-shimanski"
+      ],
+      "summary": "Stevenson stayed unbeaten with a 6-0 win at Libertyville behind a shutout from Ava Potempa (now McLennan). Alyssa Shimanski (now UIC) scored for the Patriots.",
+      "honor": false
+    },
+    {
+      "title": "Lexi Majkszak jump-starts offense in 1st inning, leads St. Charles East past Lincoln-Way Central",
+      "url": "https://www.shawlocal.com/kane-county-chronicle/2026/03/25/lexi-majkszak-jump-starts-offense-in-1st-inning-leads-st-charles-east-past-lincoln-way-central",
+      "source": "Kane County Chronicle",
+      "date": "2026-03-25T12:00:00-05:00",
+      "players": [
+        "hannah-wulf",
+        "hayden-sujack",
+        "makayla-van-dinther"
+      ],
+      "summary": "St. Charles East won by run rule over Lincoln-Way Central. Hayden Sujack had the game-ending single, and Makayla Van Dinther and Hannah Wulf combined on the mound.",
+      "honor": false
+    },
+    {
       "title": "Mustangs Earn First Big West Win to Split Saturday Doubleheader",
       "url": "https://gopoly.com/news/2026/3/21/softball-mustangs-earn-first-big-west-win-to-spit-saturday-doubleheader",
       "source": "Cal Poly Athletics",
@@ -135,10 +244,32 @@
       "honor": false
     },
     {
+      "title": "Athlete of the Week: 10 questions with Hunter Lewis, Loyola softball",
+      "url": "https://www.therecordnorthshore.org/2026/03/20/athlete-of-the-week-10-questions-with-hunter-lewis-loyola-softball/",
+      "source": "The Record (North Shore)",
+      "date": "2026-03-20T09:35:51-05:00",
+      "players": [
+        "hunter-lewis"
+      ],
+      "summary": "The Record's Athlete of the Week Q&A with Loyola Academy pitcher and Northwestern commit Hunter Lewis.",
+      "honor": true
+    },
+    {
       "title": "Mustangs Fall in Series Finale to UC Santa Barbara",
       "url": "https://gopoly.com/news/2026/3/15/softball-mustangs-fall-in-series-finale-to-uc-santa-barbara-9-2",
       "source": "Cal Poly Athletics",
       "date": "2026-03-15T12:00:00+00:00",
+      "players": [
+        "karina-choi"
+      ],
+      "summary": "Cal Poly Athletics story that mentions Karina Choi (Cal Poly).",
+      "honor": false
+    },
+    {
+      "title": "Mustangs Drop Saturday Pair to UC Santa Barbara",
+      "url": "https://gopoly.com/news/2026/3/14/softball-mustangs-drop-saturday-pair-to-uc-santa-barbara",
+      "source": "Cal Poly Athletics",
+      "date": "2026-03-14T12:00:00+00:00",
       "players": [
         "karina-choi"
       ],
@@ -154,6 +285,40 @@
         "kylee-sisco"
       ],
       "summary": "Rock Valley Athletics story that mentions Kylee Sisco (Rock Valley).",
+      "honor": false
+    },
+    {
+      "title": "Signing Day Recap: Six Thoughts on the Class of 2026",
+      "url": "https://d1softball.com/signing-day-recap-six-thoughts-on-the-class-of-2026/",
+      "source": "D1Softball",
+      "date": "2025-11-14T14:01:13+00:00",
+      "players": [
+        "hunter-lewis"
+      ],
+      "summary": "D1Softball's Signing Day recap for the Class of 2026, which mentions Northwestern signee Hunter Lewis. Members-only article; the headline and link are shown.",
+      "honor": false
+    },
+    {
+      "title": "These 9 SEC Softball Programs Dominated 2026 National Signing Day",
+      "url": "https://www.si.com/onsi/softball/recruiting/these-9-sec-softball-programs-dominated-2026-national-signing-day",
+      "source": "Softball on SI",
+      "date": "2025-11-13T21:28:01+00:00",
+      "players": [
+        "hannah-wulf",
+        "hayden-sujack"
+      ],
+      "summary": "Softball on SI's National Signing Day roundup lists Hayden Sujack and Hannah Wulf in South Carolina's signing class.",
+      "honor": true
+    },
+    {
+      "title": "South Carolina Softball Commit Opens Up About Reality of Recruitment",
+      "url": "https://www.si.com/onsi/softball/college/south-carolina-softball-commit-opens-up-about-reality-of-recruitment",
+      "source": "Softball on SI",
+      "date": "2025-11-13T16:21:53+00:00",
+      "players": [
+        "hannah-wulf"
+      ],
+      "summary": "Softball on SI story on Hannah Wulf signing with South Carolina and her honest take on the recruiting process.",
       "honor": false
     }
   ]
