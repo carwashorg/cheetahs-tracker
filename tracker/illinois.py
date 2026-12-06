@@ -19,6 +19,7 @@ from .util import DATA, load_json, save_json, slugify
 STATS_PATTERNS = [
     "{site}/sports/softball/stats/{season}",               # Sidearm (most schools)
     "{site}/sports/softball/cumestats/season/{season}/",   # WMT (some Power 4 sites)
+    "{site}/sports/softball/stats/season/{season_span}",   # WMT, e.g. Iowa: .../season/2025-26
 ]
 
 
@@ -62,16 +63,47 @@ def team_stats(name: str, school: dict, season: int, log: list[str]) -> dict:
     return {"error": "all sources failed"}
 
 
-def refresh(season: int, log: list[str]) -> dict:
+def schools_to_recheck(season: int) -> set[str] | None:
+    """For a finished season: which schools to fetch again.
+
+    None means the season's file doesn't exist yet (fetch every school).
+    Otherwise: schools of players with no stats in the file, where that school
+    was never fetched or its stats didn't come from the school's own site
+    (conference pages can leave out part-time players). Players at schools
+    whose own stats page was read and who still aren't in it simply didn't play.
+    """
+    path = DATA / "illinois" / f"stats-{season}.json"
+    if not path.exists():
+        return None
+    saved = load_json(path, {"players": {}, "teams": {}})
+    players, _ = load()
+    out = set()
+    for p in players:
+        if p["class"] >= season or p["slug"] in saved.get("players", {}):
+            continue
+        name = school_for(p, season)
+        team = saved.get("teams", {}).get(name) or {}
+        if team.get("source") != "School athletics site":
+            out.add(name)
+    return out
+
+
+def refresh(season: int, log: list[str], only: set[str] | None = None) -> dict:
+    """Fetch a season's stats. With `only`, fetch just those schools and keep the rest of the saved file."""
     players, schools = load()
     path = DATA / "illinois" / f"stats-{season}.json"
-    previous = load_json(path, {"players": {}})
+    previous = load_json(path, {"players": {}, "teams": {}})
     out = {"season": season, "fetched_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
            "teams": {}, "players": {}}
     by_school: dict[str, list] = {}
     for p in players:
         if p["class"] < season:  # the class of 2026 plays its first season in 2027
             by_school.setdefault(school_for(p, season), []).append(p)
+    if only is not None:
+        by_school = {k: v for k, v in by_school.items() if k in only}
+        refetched = {p["slug"] for plist in by_school.values() for p in plist}
+        out["teams"] = {k: v for k, v in previous.get("teams", {}).items() if k not in by_school}
+        out["players"] = {k: v for k, v in previous.get("players", {}).items() if k not in refetched}
     total = len(by_school)
     for i, (name, plist) in enumerate(sorted(by_school.items()), 1):
         print(f"  illinois stats {season}: school {i} of {total}: {name}", flush=True)

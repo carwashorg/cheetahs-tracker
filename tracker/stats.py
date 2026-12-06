@@ -273,7 +273,9 @@ def parse_wmt(batting_html: str, pitching_html: str | None) -> list[dict] | None
 
 
 def wmt_stats(page_html: str) -> tuple[list[dict], str] | None:
-    m = _WMT_FRAME.search(page_html)
+    # Some pages carry the frame address only in their embedded data, with
+    # slashes escaped as \u002F.
+    m = _WMT_FRAME.search(page_html.replace("\\u002F", "/"))
     if not m:
         return None
     frame = m.group(0)

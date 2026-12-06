@@ -240,10 +240,17 @@ def main() -> int:
     if mode == "full":
         from tracker import illinois
         stage("illinois stats", illinois.refresh, season, log)
-    if mode in ("full", "offseason") and not (DATA / "illinois" / f"stats-{season - 1}.json").exists():
+    if mode in ("full", "offseason"):
         # Last season's final stats for the Illinois Players page: fetched once, then kept.
+        # Later runs refetch only schools with players still missing stats (a newly
+        # added player, or a school whose stats came from a conference page).
         from tracker import illinois
-        stage("illinois last season stats", illinois.refresh, season - 1, log)
+        recheck = illinois.schools_to_recheck(season - 1)
+        if recheck is None:
+            stage("illinois last season stats", illinois.refresh, season - 1, log)
+        elif recheck:
+            log.append("illinois last season stats: rechecking " + ", ".join(sorted(recheck)))
+            stage("illinois last season stats", illinois.refresh, season - 1, log, only=recheck)
     if mode in ("full", "offseason"):
         # Off season: no stats (fall games don't count) and no RPI, just rosters, news and links.
         stage("legends", refresh_legends, log)
