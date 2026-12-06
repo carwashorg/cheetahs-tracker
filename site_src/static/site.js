@@ -106,4 +106,27 @@
     document.body.appendChild(img);
     setTimeout(function () { img.remove(); }, 4200);
   });
+
+  // Illinois Players: sort the table by player (last name), college or class.
+  var ilTable = document.querySelector("[data-il-table]");
+  if (ilTable) {
+    var body = ilTable.tBodies[0];
+    var sortIl = function (key) {
+      var rows = Array.prototype.slice.call(body.rows);
+      rows.sort(function (a, b) {
+        var pa = a.getAttribute("data-player"), pb = b.getAttribute("data-player");
+        if (key === "player") return pa.localeCompare(pb);
+        var ka = a.getAttribute("data-" + key), kb = b.getAttribute("data-" + key);
+        return ka.localeCompare(kb) || pa.localeCompare(pb);
+      });
+      rows.forEach(function (r) { body.appendChild(r); });
+      document.querySelectorAll(".il-sort [data-sort]").forEach(function (b) {
+        b.classList.toggle("is-on", b.getAttribute("data-sort") === key);
+      });
+    };
+    document.querySelectorAll(".il [data-sort]").forEach(function (b) {
+      b.addEventListener("click", function () { sortIl(b.getAttribute("data-sort")); });
+    });
+    sortIl("player");
+  }
 })();

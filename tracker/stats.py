@@ -214,6 +214,78 @@ def parse_tables(html: str, base_url: str) -> list[dict] | None:
     return list(players.values()) if players else None
 
 
+# --- 1c. WMT stats pages (wmt.games) --------------------------------------
+# WMT athletics sites (e.g. gamecocksonline.com) show their cumulative stats in
+# a frame from wmt.games. That page embeds its tables as Nuxt data. Batting is
+# in the first page; pitching needs the pitching tab's URL.
+
+_WMT_FRAME = re.compile(r"https://wmt\.games/[\w-]+/stats/season/\d+")
+_WMT_HIT = {"cGames": "G", "sGamesStarted": "GS", "sAtBats": "AB", "sRuns": "R", "sHits": "H",
+            "sDoubles": "2B", "sTriples": "3B", "sHomeRuns": "HR", "sRunsBattedIn": "RBI",
+            "sWalks": "BB", "sHitByPitch": "HBP", "sStrikeoutsHitting": "SO", "sSacrificeFlies": "SF",
+            "sSacrificeBunts": "SH", "sBattingAverage": "BA", "sOnBasePct": "OBP", "sSluggingPct": "SLG"}
+_WMT_PITCH = {"sPitchingAppearances": "APP", "sPitcherGamesStarted": "GS", "sInningsPitched": "IP",
+              "sIndWon": "W", "sIndLost": "L", "sSaves": "SV", "sHitsAllowed": "H", "sEarnedRuns": "ER",
+              "sBasesOnBallsAllowed": "BB", "sStrikeouts": "SO", "sERA": "ERA", "sWHIP": "WHIP"}
+
+
+def _wmt_table(html: str, marker: str) -> list[dict] | None:
+    """Rows (key -> cell) of the first non-empty table whose columns include `marker`."""
+    data = nuxt.page_data(html)
+    if data is None:
+        return None
+    for d in nuxt.walk(data):
+        head, body = d.get("head"), d.get("body")
+        if not (isinstance(head, list) and isinstance(body, list) and body):
+            continue
+        if any(isinstance(h, dict) and h.get("key") == marker for h in head):
+            return [{c.get("key"): c for c in row if isinstance(c, dict)} for row in body if isinstance(row, list)]
+    return None
+
+
+def parse_wmt(batting_html: str, pitching_html: str | None) -> list[dict] | None:
+    players: dict[str, dict] = {}
+
+    def rec(row):
+        name = str((row.get("name") or {}).get("value") or "").strip()
+        if not re.search(r"[A-Za-z]", name) or name.lower() in ("totals", "opponents", "team"):
+            return None
+        return players.setdefault(normalize_name(name), {"name": name, "url": None,
+                                                          "hitting": None, "pitching": None})
+
+    def val(row, key):
+        return (row.get(key) or {}).get("value")
+
+    for row in _wmt_table(batting_html, "sBattingAverage") or []:
+        if (r := rec(row)) is None:
+            continue
+        h = {out: num(val(row, k), 0 if out in ("AB", "R", "H", "2B", "3B", "HR", "RBI", "BB", "HBP", "SO", "SF", "SH") else None)
+             for k, out in _WMT_HIT.items()}
+        h["SB"] = split_pair(val(row, "cStolenBasesAndAttempts"))[0] or 0
+        r["hitting"] = finish_hitting(h)
+    for row in (_wmt_table(pitching_html, "sERA") if pitching_html else None) or []:
+        if (r := rec(row)) is None:
+            continue
+        p = {out: (val(row, k) if out == "IP" else num(val(row, k), 0 if out not in ("ERA", "WHIP") else None))
+             for k, out in _WMT_PITCH.items()}
+        r["pitching"] = finish_pitching(p)
+    return list(players.values()) or None
+
+
+def wmt_stats(page_html: str) -> tuple[list[dict], str] | None:
+    m = _WMT_FRAME.search(page_html)
+    if not m:
+        return None
+    frame = m.group(0)
+    batting = fetch.get(frame)
+    try:
+        pitching = fetch.get(frame + "?tab=individual;overall;pitching").text
+    except fetch.FetchError:
+        pitching = None
+    players = parse_wmt(batting.text, pitching)
+    return (players, frame) if players else None
+
+
 # --- sources --------------------------------------------------------------
 
 def school_site(school: dict, season: int) -> tuple[list[dict] | None, str]:
@@ -224,6 +296,9 @@ def school_site(school: dict, season: int) -> tuple[list[dict] | None, str]:
     page = fetch.get(url)
     players = parse_nextgen(page.text) or parse_tables(page.text, page.url)
     if not players:
+        wmt = wmt_stats(page.text)
+        if wmt:
+            return wmt
         raise fetch.FetchError(f"no player stats posted on {url}")
     return players, url
 

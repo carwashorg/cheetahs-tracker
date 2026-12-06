@@ -574,6 +574,11 @@ def render(season: int, settings: dict, log: list[str]) -> None:
             env.get_template("player.html").render(**ctx, card=c, page="player", root="../",
                                                    team=next(t for t in team_cards if t["slug"] == c["team"])))
 
+    from . import illinois
+    il_rows = illinois.rows(season)
+    (SITE / "illinois.html").write_text(env.get_template("illinois.html").render(
+        **ctx, rows=il_rows, page="illinois", root=""))
+
     seq_path = DATA / "calendar-sequence.json"
     seq_store = load_json(seq_path, {})
     write_ics(SITE / "calendar" / "all.ics", "Cheetahs Alumni — all games", all_games, players_by_team,
@@ -584,5 +589,7 @@ def render(season: int, settings: dict, log: list[str]) -> None:
     if not ctx["test_mode"]:
         save_json(seq_path, seq_store)
     (SITE / ".nojekyll").write_text("")
+    log.append(f"site: Illinois Players page with {len(il_rows)} players, "
+               f"{sum(1 for r in il_rows if r['rec'])} with stats")
     log.append(f"site: built {len(cards)} player cards, {len(team_cards)} team cards, "
                f"{len(ctx['news'])} news items, {len(all_games)} games in calendars")

@@ -1,0 +1,402 @@
+{
+  "Arizona State": {
+    "slug": "arizona-state",
+    "athletics_site": "https://thesundevils.com",
+    "roster_url": "https://thesundevils.com/sports/softball/roster",
+    "conference": "Big 12",
+    "conference_site": "https://big12sports.com",
+    "conference_sidearm": true
+  },
+  "Bradley": {
+    "slug": "bradley",
+    "athletics_site": "https://bradleybraves.com",
+    "roster_url": "https://bradleybraves.com/sports/softball/roster",
+    "conference": "MVC",
+    "conference_site": "https://mvc-sports.com",
+    "conference_sidearm": true
+  },
+  "Central Connecticut State": {
+    "slug": "central-connecticut-state",
+    "athletics_site": "https://ccsubluedevils.com",
+    "roster_url": "https://ccsubluedevils.com/sports/softball/roster",
+    "conference": "NEC",
+    "conference_site": "https://northeastconference.org",
+    "conference_sidearm": true
+  },
+  "Clemson": {
+    "slug": "clemson",
+    "athletics_site": "https://clemsontigers.com",
+    "roster_url": "https://clemsontigers.com/sports/softball/roster",
+    "conference": "ACC",
+    "conference_site": "https://theacc.com",
+    "conference_sidearm": true
+  },
+  "Colgate": {
+    "slug": "colgate",
+    "athletics_site": "https://gocolgateraiders.com",
+    "roster_url": "https://gocolgateraiders.com/sports/softball/roster",
+    "conference": "Patriot",
+    "conference_site": "https://patriotleague.org",
+    "conference_sidearm": true
+  },
+  "Creighton": {
+    "slug": "creighton",
+    "athletics_site": "https://gocreighton.com",
+    "roster_url": "https://gocreighton.com/sports/softball/roster",
+    "conference": "Big East",
+    "conference_site": "https://www.bigeast.com",
+    "conference_sidearm": true
+  },
+  "DePaul": {
+    "slug": "depaul",
+    "athletics_site": "https://depaulbluedemons.com",
+    "roster_url": "https://depaulbluedemons.com/sports/softball/roster",
+    "conference": "Big East",
+    "conference_site": "https://www.bigeast.com",
+    "conference_sidearm": true
+  },
+  "Eastern Illinois": {
+    "slug": "eastern-illinois",
+    "athletics_site": "https://eiupanthers.com",
+    "roster_url": "https://eiupanthers.com/sports/softball/roster",
+    "conference": "OVC",
+    "conference_site": "https://ovcsports.com",
+    "conference_sidearm": true
+  },
+  "Florida Atlantic": {
+    "slug": "florida-atlantic",
+    "athletics_site": "https://fausports.com",
+    "roster_url": "https://fausports.com/sports/softball/roster",
+    "conference": "AAC",
+    "conference_site": "https://theamerican.org",
+    "conference_sidearm": true
+  },
+  "Florida State": {
+    "slug": "florida-state",
+    "athletics_site": "https://seminoles.com",
+    "roster_url": "https://seminoles.com/sports/softball/roster",
+    "conference": "ACC",
+    "conference_site": "https://theacc.com",
+    "conference_sidearm": true
+  },
+  "Georgia": {
+    "slug": "georgia",
+    "athletics_site": "https://georgiadogs.com",
+    "roster_url": "https://georgiadogs.com/sports/softball/roster",
+    "conference": "SEC",
+    "conference_site": "https://www.secsports.com",
+    "conference_sidearm": false
+  },
+  "Georgia State": {
+    "slug": "georgia-state",
+    "athletics_site": "https://georgiastatesports.com",
+    "roster_url": "https://georgiastatesports.com/sports/softball/roster",
+    "conference": "Sun Belt",
+    "conference_site": "https://sunbeltsports.org",
+    "conference_sidearm": true
+  },
+  "Illinois": {
+    "slug": "illinois",
+    "athletics_site": "https://fightingillini.com",
+    "roster_url": "https://fightingillini.com/sports/softball/roster",
+    "conference": "Big Ten",
+    "conference_site": "https://bigten.org",
+    "conference_sidearm": true
+  },
+  "Indiana": {
+    "slug": "indiana",
+    "athletics_site": "https://iuhoosiers.com",
+    "roster_url": "https://iuhoosiers.com/sports/softball/roster",
+    "conference": "Big Ten",
+    "conference_site": "https://bigten.org",
+    "conference_sidearm": true
+  },
+  "Indiana State": {
+    "slug": "indiana-state",
+    "athletics_site": "https://gosycamores.com",
+    "roster_url": "https://gosycamores.com/sports/softball/roster",
+    "conference": "MVC",
+    "conference_site": "https://mvc-sports.com",
+    "conference_sidearm": true
+  },
+  "Iowa": {
+    "slug": "iowa",
+    "athletics_site": "https://hawkeyesports.com",
+    "roster_url": "https://hawkeyesports.com/sports/softball/roster",
+    "conference": "Big Ten",
+    "conference_site": "https://bigten.org",
+    "conference_sidearm": true
+  },
+  "Kentucky": {
+    "slug": "kentucky",
+    "athletics_site": "https://ukathletics.com",
+    "roster_url": "https://ukathletics.com/sports/softball/roster",
+    "conference": "SEC",
+    "conference_site": "https://www.secsports.com",
+    "conference_sidearm": false
+  },
+  "Lindenwood": {
+    "slug": "lindenwood",
+    "athletics_site": "https://lindenwoodlions.com",
+    "roster_url": "https://lindenwoodlions.com/sports/softball/roster",
+    "conference": "OVC",
+    "conference_site": "https://ovcsports.com",
+    "conference_sidearm": true
+  },
+  "Lipscomb": {
+    "slug": "lipscomb",
+    "athletics_site": "https://lipscombsports.com",
+    "roster_url": "https://lipscombsports.com/sports/softball/roster",
+    "conference": "ASUN",
+    "conference_site": "https://asunsports.org",
+    "conference_sidearm": true
+  },
+  "Louisville": {
+    "slug": "louisville",
+    "athletics_site": "https://gocards.com",
+    "roster_url": "https://gocards.com/sports/softball/roster",
+    "conference": "ACC",
+    "conference_site": "https://theacc.com",
+    "conference_sidearm": true
+  },
+  "Loyola Chicago": {
+    "slug": "loyola-chicago",
+    "athletics_site": "https://loyolaramblers.com",
+    "roster_url": "https://loyolaramblers.com/sports/softball/roster",
+    "conference": "A-10",
+    "conference_site": "https://atlantic10.com",
+    "conference_sidearm": true
+  },
+  "Maryland-Eastern Shore": {
+    "slug": "maryland-eastern-shore",
+    "athletics_site": "https://easternshorehawks.com",
+    "roster_url": "https://easternshorehawks.com/sports/softball/roster",
+    "conference": "MEAC",
+    "conference_site": "https://meacsports.com",
+    "conference_sidearm": true
+  },
+  "Miami (OH)": {
+    "slug": "miami-oh",
+    "athletics_site": "https://miamiredhawks.com",
+    "roster_url": "https://miamiredhawks.com/sports/softball/roster",
+    "conference": "MAC",
+    "conference_site": "https://getsomemaction.com",
+    "conference_sidearm": true
+  },
+  "Minnesota": {
+    "slug": "minnesota",
+    "athletics_site": "https://gophersports.com",
+    "roster_url": "https://gophersports.com/sports/softball/roster",
+    "conference": "Big Ten",
+    "conference_site": "https://bigten.org",
+    "conference_sidearm": true
+  },
+  "NC State": {
+    "slug": "nc-state",
+    "athletics_site": "https://gopack.com",
+    "roster_url": "https://gopack.com/sports/softball/roster",
+    "conference": "ACC",
+    "conference_site": "https://theacc.com",
+    "conference_sidearm": true
+  },
+  "Northern Illinois": {
+    "slug": "northern-illinois",
+    "athletics_site": "https://niuhuskies.com",
+    "roster_url": "https://niuhuskies.com/sports/softball/roster",
+    "conference": "MAC",
+    "conference_site": "https://getsomemaction.com",
+    "conference_sidearm": true
+  },
+  "Northern Iowa": {
+    "slug": "northern-iowa",
+    "athletics_site": "https://unipanthers.com",
+    "roster_url": "https://unipanthers.com/sports/softball/roster",
+    "conference": "MVC",
+    "conference_site": "https://mvc-sports.com",
+    "conference_sidearm": true
+  },
+  "Northwestern": {
+    "slug": "northwestern",
+    "athletics_site": "https://nusports.com",
+    "roster_url": "https://nusports.com/sports/softball/roster",
+    "conference": "Big Ten",
+    "conference_site": "https://bigten.org",
+    "conference_sidearm": true
+  },
+  "Notre Dame": {
+    "slug": "notre-dame",
+    "athletics_site": "https://fightingirish.com",
+    "roster_url": "https://fightingirish.com/sports/softball/roster",
+    "conference": "ACC",
+    "conference_site": "https://theacc.com",
+    "conference_sidearm": true
+  },
+  "Ohio State": {
+    "slug": "ohio-state",
+    "athletics_site": "https://ohiostatebuckeyes.com",
+    "roster_url": "https://ohiostatebuckeyes.com/sports/softball/roster",
+    "conference": "Big Ten",
+    "conference_site": "https://bigten.org",
+    "conference_sidearm": true
+  },
+  "Oklahoma State": {
+    "slug": "oklahoma-state",
+    "athletics_site": "https://okstate.com",
+    "roster_url": "https://okstate.com/sports/softball/roster",
+    "conference": "Big 12",
+    "conference_site": "https://big12sports.com",
+    "conference_sidearm": true
+  },
+  "Ole Miss": {
+    "slug": "ole-miss",
+    "athletics_site": "https://olemisssports.com",
+    "roster_url": "https://olemisssports.com/sports/softball/roster",
+    "conference": "SEC",
+    "conference_site": "https://www.secsports.com",
+    "conference_sidearm": false
+  },
+  "Penn State": {
+    "slug": "penn-state",
+    "athletics_site": "https://gopsusports.com",
+    "roster_url": "https://gopsusports.com/sports/softball/roster",
+    "conference": "Big Ten",
+    "conference_site": "https://bigten.org",
+    "conference_sidearm": true
+  },
+  "Purdue": {
+    "slug": "purdue",
+    "athletics_site": "https://purduesports.com",
+    "roster_url": "https://purduesports.com/sports/softball/roster",
+    "conference": "Big Ten",
+    "conference_site": "https://bigten.org",
+    "conference_sidearm": true
+  },
+  "Purdue Fort Wayne": {
+    "slug": "purdue-fort-wayne",
+    "athletics_site": "https://gomastodons.com",
+    "roster_url": "https://gomastodons.com/sports/softball/roster",
+    "conference": "Horizon",
+    "conference_site": "https://horizonleague.org",
+    "conference_sidearm": true
+  },
+  "Seton Hall": {
+    "slug": "seton-hall",
+    "athletics_site": "https://shupirates.com",
+    "roster_url": "https://shupirates.com/sports/softball/roster",
+    "conference": "Big East",
+    "conference_site": "https://www.bigeast.com",
+    "conference_sidearm": true
+  },
+  "South Dakota": {
+    "slug": "south-dakota",
+    "athletics_site": "https://goyotes.com",
+    "roster_url": "https://goyotes.com/sports/softball/roster",
+    "conference": "Summit",
+    "conference_site": "https://thesummitleague.org",
+    "conference_sidearm": true
+  },
+  "Southern Indiana": {
+    "slug": "southern-indiana",
+    "athletics_site": "https://gousieagles.com",
+    "roster_url": "https://gousieagles.com/sports/softball/roster",
+    "conference": "OVC",
+    "conference_site": "https://ovcsports.com",
+    "conference_sidearm": true
+  },
+  "St. Thomas": {
+    "slug": "st-thomas",
+    "athletics_site": "https://tommiesports.com",
+    "roster_url": "https://tommiesports.com/sports/softball/roster",
+    "conference": "Summit",
+    "conference_site": "https://thesummitleague.org",
+    "conference_sidearm": true
+  },
+  "Stanford": {
+    "slug": "stanford",
+    "athletics_site": "https://gostanford.com",
+    "roster_url": "https://gostanford.com/sports/softball/roster",
+    "conference": "ACC",
+    "conference_site": "https://theacc.com",
+    "conference_sidearm": true
+  },
+  "Stony Brook": {
+    "slug": "stony-brook",
+    "athletics_site": "https://stonybrookathletics.com",
+    "roster_url": "https://stonybrookathletics.com/sports/softball/roster",
+    "conference": "CAA",
+    "conference_site": "https://caasports.com",
+    "conference_sidearm": true
+  },
+  "Texas": {
+    "slug": "texas",
+    "athletics_site": "https://texassports.com",
+    "roster_url": "https://texassports.com/sports/softball/roster",
+    "conference": "SEC",
+    "conference_site": "https://www.secsports.com",
+    "conference_sidearm": false
+  },
+  "Texas State": {
+    "slug": "texas-state",
+    "athletics_site": "https://txst.com",
+    "roster_url": "https://txst.com/sports/softball/roster",
+    "conference": "Sun Belt",
+    "conference_site": "https://sunbeltsports.org",
+    "conference_sidearm": true
+  },
+  "Texas Tech": {
+    "slug": "texas-tech",
+    "athletics_site": "https://texastech.com",
+    "roster_url": "https://texastech.com/sports/softball/roster",
+    "conference": "Big 12",
+    "conference_site": "https://big12sports.com",
+    "conference_sidearm": true
+  },
+  "UT Martin": {
+    "slug": "ut-martin",
+    "athletics_site": "https://utmsports.com",
+    "roster_url": "https://utmsports.com/sports/softball/roster",
+    "conference": "OVC",
+    "conference_site": "https://ovcsports.com",
+    "conference_sidearm": true
+  },
+  "Valparaiso": {
+    "slug": "valparaiso",
+    "athletics_site": "https://valpoathletics.com",
+    "roster_url": "https://valpoathletics.com/sports/softball/roster",
+    "conference": "MVC",
+    "conference_site": "https://mvc-sports.com",
+    "conference_sidearm": true
+  },
+  "Virginia Tech": {
+    "slug": "virginia-tech",
+    "athletics_site": "https://hokiesports.com",
+    "roster_url": "https://hokiesports.com/sports/softball/roster",
+    "conference": "ACC",
+    "conference_site": "https://theacc.com",
+    "conference_sidearm": true
+  },
+  "Western Illinois": {
+    "slug": "western-illinois",
+    "athletics_site": "https://goleathernecks.com",
+    "roster_url": "https://goleathernecks.com/sports/softball/roster",
+    "conference": "OVC",
+    "conference_site": "https://ovcsports.com",
+    "conference_sidearm": true
+  },
+  "Western Michigan": {
+    "slug": "western-michigan",
+    "athletics_site": "https://wmubroncos.com",
+    "roster_url": "https://wmubroncos.com/sports/softball/roster",
+    "conference": "MAC",
+    "conference_site": "https://getsomemaction.com",
+    "conference_sidearm": true
+  },
+  "Wichita State": {
+    "slug": "wichita-state",
+    "athletics_site": "https://goshockers.com",
+    "roster_url": "https://goshockers.com/sports/softball/roster",
+    "conference": "AAC",
+    "conference_site": "https://theamerican.org",
+    "conference_sidearm": true
+  }
+}

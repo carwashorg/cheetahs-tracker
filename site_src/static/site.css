@@ -253,3 +253,15 @@ details { margin-top: 10px; } summary { cursor: pointer; color: var(--gold-2); f
   .tk a { padding: 10px 14px; }
   .ticker__label { padding: 0 10px; }
 }
+
+/* Illinois Players page */
+.il-sort { margin: 0 0 12px; color: var(--muted); font-size: .9rem; display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+.il-sort .chip { background: transparent; color: var(--gold-2); border: 1px solid var(--line); border-radius: 999px; padding: 4px 12px; font: inherit; cursor: pointer; }
+.il-sort .chip.is-on { background: var(--gold); color: #111; border-color: var(--gold); font-weight: 700; }
+.il-table th button { background: none; border: 0; color: inherit; font: inherit; cursor: pointer; padding: 0; text-decoration: underline dotted; }
+.il-table .il-name, .il-table .il-left { text-align: left; }
+.il-table .il-name a { font-weight: 600; }
+.il-table .il-name small { display: block; color: var(--muted); font-size: .75rem; }
+.il-table .il-status { font-style: italic; }
+.il-table .il-split { border-left: 2px solid var(--line); }
+.small { font-size: .8rem; }
