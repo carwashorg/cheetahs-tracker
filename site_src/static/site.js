@@ -136,4 +136,25 @@
     });
     sortIl("player");
   }
+
+  // Throwback photos: tapping a card photo that has them opens a small gallery.
+  document.querySelectorAll("[data-tb-open]").forEach(function (btn) {
+    var dlg = document.getElementById(btn.getAttribute("data-tb-open"));
+    if (!dlg || !dlg.showModal) return;
+    var slides = dlg.querySelectorAll(".tb__slide"), count = dlg.querySelector("[data-tb-count]"), i = 0;
+    function show(n) {
+      i = (n + slides.length) % slides.length;
+      slides.forEach(function (s, k) { s.hidden = k !== i; });
+      if (count) count.textContent = (i + 1) + " / " + slides.length;
+    }
+    btn.addEventListener("click", function () { show(0); dlg.showModal(); });
+    dlg.querySelectorAll("[data-tb-step]").forEach(function (b) {
+      b.addEventListener("click", function () { show(i + parseInt(b.getAttribute("data-tb-step"), 10)); });
+    });
+    dlg.querySelector("[data-tb-close]").addEventListener("click", function () { dlg.close(); });
+    dlg.addEventListener("click", function (e) { if (e.target === dlg) dlg.close(); });  // tap outside closes
+    dlg.addEventListener("keydown", function (e) {
+      if (slides.length > 1 && (e.key === "ArrowLeft" || e.key === "ArrowRight")) show(i + (e.key === "ArrowRight" ? 1 : -1));
+    });
+  });
 })();
