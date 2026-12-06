@@ -1,0 +1,37 @@
+# Quick check on every push to a work branch: rebuild the website from the data already
+# saved in the repo (no school sites are read) and fail if the build breaks.
+# Takes about a minute. The slow live refresh ("Test build") only runs when scrapers or
+# sources change.
+name: Site check
+
+on:
+  push:
+    branches: ["claude/**"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: site-check-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Build the site from saved data
+        run: |
+          python scripts/build.py --render
+          cat reports/build-log.md >> "$GITHUB_STEP_SUMMARY"
+      - name: Check the pages were made
+        run: |
+          for f in site/index.html site/calendar.html; do test -s "$f" || { echo "Missing $f"; exit 1; }; done
+          n=$(ls site/players/*.html | wc -l); echo "$n player pages"; test "$n" -gt 0
