@@ -23,14 +23,6 @@
     "conference_site": "https://northeastconference.org",
     "conference_sidearm": true
   },
-  "Clemson": {
-    "slug": "clemson",
-    "athletics_site": "https://clemsontigers.com",
-    "roster_url": "https://clemsontigers.com/sports/softball/roster",
-    "conference": "ACC",
-    "conference_site": "https://theacc.com",
-    "conference_sidearm": true
-  },
   "Colgate": {
     "slug": "colgate",
     "athletics_site": "https://gocolgateraiders.com",
@@ -87,14 +79,6 @@
     "conference_site": "https://www.secsports.com",
     "conference_sidearm": false
   },
-  "Georgia State": {
-    "slug": "georgia-state",
-    "athletics_site": "https://georgiastatesports.com",
-    "roster_url": "https://georgiastatesports.com/sports/softball/roster",
-    "conference": "Sun Belt",
-    "conference_site": "https://sunbeltsports.org",
-    "conference_sidearm": true
-  },
   "Illinois": {
     "slug": "illinois",
     "athletics_site": "https://fightingillini.com",
@@ -127,28 +111,12 @@
     "conference_site": "https://bigten.org",
     "conference_sidearm": true
   },
-  "Kentucky": {
-    "slug": "kentucky",
-    "athletics_site": "https://ukathletics.com",
-    "roster_url": "https://ukathletics.com/sports/softball/roster",
-    "conference": "SEC",
-    "conference_site": "https://www.secsports.com",
-    "conference_sidearm": false
-  },
   "Lindenwood": {
     "slug": "lindenwood",
     "athletics_site": "https://lindenwoodlions.com",
     "roster_url": "https://lindenwoodlions.com/sports/softball/roster",
     "conference": "OVC",
     "conference_site": "https://ovcsports.com",
-    "conference_sidearm": true
-  },
-  "Lipscomb": {
-    "slug": "lipscomb",
-    "athletics_site": "https://lipscombsports.com",
-    "roster_url": "https://lipscombsports.com/sports/softball/roster",
-    "conference": "ASUN",
-    "conference_site": "https://asunsports.org",
     "conference_sidearm": true
   },
   "Louisville": {
@@ -239,14 +207,6 @@
     "conference_site": "https://bigten.org",
     "conference_sidearm": true
   },
-  "Oklahoma State": {
-    "slug": "oklahoma-state",
-    "athletics_site": "https://okstate.com",
-    "roster_url": "https://okstate.com/sports/softball/roster",
-    "conference": "Big 12",
-    "conference_site": "https://big12sports.com",
-    "conference_sidearm": true
-  },
   "Ole Miss": {
     "slug": "ole-miss",
     "athletics_site": "https://olemisssports.com",
@@ -271,14 +231,6 @@
     "conference_site": "https://bigten.org",
     "conference_sidearm": true
   },
-  "Purdue Fort Wayne": {
-    "slug": "purdue-fort-wayne",
-    "athletics_site": "https://gomastodons.com",
-    "roster_url": "https://gomastodons.com/sports/softball/roster",
-    "conference": "Horizon",
-    "conference_site": "https://horizonleague.org",
-    "conference_sidearm": true
-  },
   "Seton Hall": {
     "slug": "seton-hall",
     "athletics_site": "https://shupirates.com",
@@ -293,6 +245,14 @@
     "roster_url": "https://goyotes.com/sports/softball/roster",
     "conference": "Summit",
     "conference_site": "https://thesummitleague.org",
+    "conference_sidearm": true
+  },
+  "Southern Illinois": {
+    "slug": "southern-illinois",
+    "athletics_site": "https://siusalukis.com",
+    "roster_url": "https://siusalukis.com/sports/softball/roster",
+    "conference": "MVC",
+    "conference_site": "https://mvc-sports.com",
     "conference_sidearm": true
   },
   "Southern Indiana": {
@@ -335,22 +295,6 @@
     "conference_site": "https://www.secsports.com",
     "conference_sidearm": false
   },
-  "Texas State": {
-    "slug": "texas-state",
-    "athletics_site": "https://txst.com",
-    "roster_url": "https://txst.com/sports/softball/roster",
-    "conference": "Sun Belt",
-    "conference_site": "https://sunbeltsports.org",
-    "conference_sidearm": true
-  },
-  "Texas Tech": {
-    "slug": "texas-tech",
-    "athletics_site": "https://texastech.com",
-    "roster_url": "https://texastech.com/sports/softball/roster",
-    "conference": "Big 12",
-    "conference_site": "https://big12sports.com",
-    "conference_sidearm": true
-  },
   "UT Martin": {
     "slug": "ut-martin",
     "athletics_site": "https://utmsports.com",
@@ -365,22 +309,6 @@
     "roster_url": "https://valpoathletics.com/sports/softball/roster",
     "conference": "MVC",
     "conference_site": "https://mvc-sports.com",
-    "conference_sidearm": true
-  },
-  "Virginia Tech": {
-    "slug": "virginia-tech",
-    "athletics_site": "https://hokiesports.com",
-    "roster_url": "https://hokiesports.com/sports/softball/roster",
-    "conference": "ACC",
-    "conference_site": "https://theacc.com",
-    "conference_sidearm": true
-  },
-  "Western Illinois": {
-    "slug": "western-illinois",
-    "athletics_site": "https://goleathernecks.com",
-    "roster_url": "https://goleathernecks.com/sports/softball/roster",
-    "conference": "OVC",
-    "conference_site": "https://ovcsports.com",
     "conference_sidearm": true
   },
   "Western Michigan": {
