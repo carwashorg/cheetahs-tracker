@@ -93,6 +93,10 @@ def refresh_schedules(players, schools, season, log) -> dict:
         old = previous["teams"].get(school["slug"])
         if "games" in res:
             out["teams"][school["slug"]] = {**res, "fetched_at": out["fetched_at"]}
+        elif old and schedule.home_mismatch(old.get("games", []), school):
+            # A saved copy that turns out to be another school's schedule is dropped, not kept.
+            log.append(f"schedule {school_name}: saved schedule dropped, "
+                       f"{schedule.home_mismatch(old.get('games', []), school)}")
         elif old:
             out["teams"][school["slug"]] = {**old, "stale": True}
             log.append(f"schedule {school_name}: every source failed; kept schedule from {old.get('fetched_at')}")

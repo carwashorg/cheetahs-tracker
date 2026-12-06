@@ -78,7 +78,7 @@ After a refresh, open [`reports/roster-check.md`](reports/roster-check.md). Each
 | Data | First choice | Backup |
 |---|---|---|
 | Stats | The school's athletics website | The conference website's stats tables |
-| Schedules and scores | The school's schedule page | The same school's text-only or grid schedule |
+| Schedules and scores | The school's schedule page | The same school's grid schedule (some sites only) |
 | News | School and conference news feeds and news pages | Then four national softball outlets: Softball America, D1Softball, Softball on SI and ESPN (see "News" below) |
 | Rankings | NCAA.com official RPI | WarrenNolan.com RPI; before the NCAA releases RPI (mid-March), the national top-25 poll from NCAA.com |
 | Photos | The school's official roster page | Initials |
@@ -101,7 +101,7 @@ Known limits:
 - **X (Twitter) is a link, not a feed.** X charges for its API and blocks automated readers, so the site doesn't show posts from X. Each team card has a "Follow on X" link to the team's official softball account, but only when the school links that account on its own softball pages. That way the site never guesses a handle. To add or fix one, put `"x_handle": "PennSoftball"` (for example) under the school in [`data/schools.json`](data/schools.json). That always wins.
 - **Home or neutral?** A "vs." game in the school's home city is a home game. If a team plays home games somewhere else, list the place under `home_venues` for that school in `data/schools.json`. Northwestern has "Rosemont" because its 2026 home series were played at The Ballpark at Rosemont. Penn has "Penn Park".
 - **Conference records** show for teams whose schedule page marks conference games. That covers most schools. Georgia Tech's and Northwestern's pages don't mark them, so their conference record shows "—".
-- **Next season's schedule** shows as soon as a school posts it. If a school's page for the new season still shows last year's games, the site ignores that page rather than relabel old games.
+- **Next season's schedule** shows as soon as a school posts it. If a school's page for the new season still shows last year's games, the site ignores that page rather than relabel old games. It also checks that the page really is that school's: the page title must name the school, and its home games must be in the school's home town (or a listed home park). A page that fails is skipped, and so is a saved copy that fails. Sidearm's "text-only" schedule pages aren't used at all, because in December 2026 they sometimes showed a different school's schedule (Akron's showed Kansas's).
 - **News summaries are written by the site** from facts (who, which school, which source). Article text is never copied. Only articles that name the player and mention softball, her school, team or conference are kept. On the national softball sites, where every page says "softball," the article must name her school, team or conference.
 
 ## News
