@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "fetched_at": "2026-12-06T22:13:20+00:00",
+  "fetched_at": "2026-12-06T23:24:24+00:00",
   "teams": {
     "Bradley": {
       "source": "School athletics site",
@@ -40,11 +40,6 @@
     "Indiana State": {
       "source": "School athletics site",
       "url": "https://gosycamores.com/sports/softball/stats/2026",
-      "error": null
-    },
-    "Iowa": {
-      "source": "Conference website",
-      "url": "https://bigten.org/stats.aspx?path=softball&year=2026",
       "error": null
     },
     "Lindenwood": {
@@ -97,11 +92,6 @@
       "url": "https://siusalukis.com/sports/softball/stats/2026",
       "error": null
     },
-    "Stanford": {
-      "source": "Conference website",
-      "url": "https://theacc.com/stats.aspx?path=softball&year=2026",
-      "error": null
-    },
     "Stony Brook": {
       "source": "School athletics site",
       "url": "https://stonybrookathletics.com/sports/softball/stats/2026",
@@ -115,6 +105,16 @@
     "Western Michigan": {
       "source": "School athletics site",
       "url": "https://wmubroncos.com/sports/softball/stats/2026",
+      "error": null
+    },
+    "Iowa": {
+      "source": "School athletics site",
+      "url": "https://wmt.games/iowa/stats/season/613837",
+      "error": null
+    },
+    "Stanford": {
+      "source": "Conference website",
+      "url": "https://theacc.com/stats.aspx?path=softball&year=2026",
       "error": null
     }
   },
@@ -791,6 +791,35 @@
       "source": "School athletics site",
       "url": "https://wmubroncos.com/sports/softball/stats/2026",
       "as_of": "2026-12-06T22:13:20+00:00"
+    },
+    "kiyah-chavez": {
+      "school": "Iowa",
+      "hitting": {
+        "G": 28.0,
+        "GS": 17.0,
+        "AB": 53.0,
+        "R": 11.0,
+        "H": 18.0,
+        "2B": 0,
+        "3B": 0,
+        "HR": 0,
+        "RBI": 5.0,
+        "BB": 6.0,
+        "HBP": 0,
+        "SO": 1.0,
+        "SB": 1.0,
+        "SF": 0,
+        "SH": 0,
+        "BA": 0.34,
+        "OBP": 0.407,
+        "SLG": 0.34,
+        "PA": 59.0
+      },
+      "pitching": null,
+      "profile_url": null,
+      "source": "School athletics site",
+      "url": "https://wmt.games/iowa/stats/season/613837",
+      "as_of": "2026-12-06T23:24:24+00:00"
     }
   }
 }
