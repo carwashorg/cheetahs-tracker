@@ -1,11 +1,24 @@
-# Used while building: on pushes to work branches, run a full refresh against the
+# Used while building: on pushes to work branches, run a full live refresh against the
 # 2026 season so the results can be checked before anything is published.
+# Only runs when code or data that READS the school sites changes (scrapers, sources,
+# settings, the player and school lists). Display-only changes (templates, CSS, site JS,
+# tracker/render.py) get the quick "Site check" instead, which uses the saved data.
 name: Test build (2026 season)
 
 on:
   push:
     branches: ["claude/**"]
-    paths: ["tracker/**", "scripts/build.py", "data/schools.json", "data/players.json", ".github/workflows/test-build.yml"]
+    paths:
+      - "tracker/**"
+      - "!tracker/render.py"
+      - "!tracker/abbr.py"
+      - "scripts/build.py"
+      - "scripts/discover_rosters.py"
+      - "data/schools.json"
+      - "data/players.json"
+      - "data/settings.json"
+      - "requirements.txt"
+      - ".github/workflows/test-build.yml"
   workflow_dispatch:
 
 permissions:
