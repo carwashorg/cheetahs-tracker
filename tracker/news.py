@@ -34,7 +34,7 @@ from bs4 import BeautifulSoup
 from . import fetch
 from .rosters import normalize_name
 
-ARTICLE_RX = re.compile(r"/news/(20\d\d)/(\d{1,2})/(\d{1,2})/[^/?#]+")
+ARTICLE_RX = re.compile(r"/news/(20\d\d)/(\d{{1,2}})/(\d{1,2})/[^/?#]+")
 # PrestoSports (junior colleges): /sports/sball/2025-26/releases/20250602nof4qp
 PRESTO_RX = re.compile(r"/sports/sball/20\d\d-\d\d/releases/(20\d\d)(\d\d)(\d\d)[a-z0-9]+$")
 CONF_RSS = {
@@ -105,6 +105,10 @@ def listing_items(url: str) -> list[dict]:
 def article(url: str) -> dict:
     page = fetch.get(url, ttl=30 * 86400)  # articles rarely change
     soup = BeautifulSoup(page.text, "html.parser")
+    # The article's public topic tags (e.g. D1Softball tags each story with the players
+    # and teams in it). They're shown on the page, even when the story is members-only.
+    tags = [m["content"] for m in soup.find_all("meta", property="article:tag") if m.get("content")]
+    tags += [a.get_text(" ", strip=True) for a in soup.select('a[rel~="tag"], a[href*="/tag/"]')]
     for tag in soup(["script", "style", "nav", "header", "footer", "aside", "noscript"]):
         tag.decompose()
     title = ""
@@ -120,7 +124,10 @@ def article(url: str) -> dict:
             when = _parse_date(m["content"])
             break
     main = soup.find("article") or soup.find("main") or soup.body or soup
-    return {"title": htmllib.unescape(title), "text": " ".join(main.get_text(" ", strip=True).split()), "date": when}
+    text = " ".join(main.get_text(" ", strip=True).split())
+    if tags:
+        text += " Tags: " + " ; ".join(dict.fromkeys(t for t in tags if t))
+    return {"title": htmllib.unescape(title), "text": text, "date": when}
 
 
 def player_names(player: dict) -> list[str]:
@@ -152,41 +159,73 @@ NATIONAL = [SOFTBALL_AMERICA, D1SOFTBALL, SOFTBALL_ON_SI, ESPN]
 ON3_ARTICLE_RX = re.compile(r"^/softball/news/[^/]+/?$")
 
 
+ON3_SOFTBALL_SITE = "401"  # On3's id for Softball America in its sitemap paths
+
+
 def _softball_america(players, schools, cutoff, backfill, log) -> list[dict]:
-    """No feed or search is open to robots, so read the softball listing pages."""
-    pages = ["https://www.on3.com/softball/", "https://www.on3.com/softball/news/"]
-    if backfill:
-        pages += [f"https://www.on3.com/softball/news/page/{n}/" for n in range(2, 16)]
+    """No feed or search is open to robots, so read the softball listing page every
+    week; for the backfill, Softball America's monthly article sitemaps."""
     items, seen = [], set()
-    for url in pages:
-        try:
-            page = fetch.get(url)
-        except fetch.FetchError as exc:
-            log.append(f"news {SOFTBALL_AMERICA}: listing not read ({exc})")
-            break  # a robot check on one page means the rest will be refused too
+    try:
+        page = fetch.get("https://www.on3.com/softball/")
         soup = BeautifulSoup(page.text, "html.parser")
-        found = 0
         for a in soup.find_all("a", href=True):
             full = urljoin(page.url, a["href"]).split("#")[0].split("?")[0]
             if urlparse(full).netloc.endswith("on3.com") and ON3_ARTICLE_RX.match(urlparse(full).path) \
                     and full not in seen:
                 seen.add(full)
-                found += 1
                 items.append({"title": a.get_text(" ", strip=True), "url": full, "date": None})
-        if not found:
-            break
+    except fetch.FetchError as exc:
+        log.append(f"news {SOFTBALL_AMERICA}: listing not read ({exc})")
+        return items  # a robot check here means the sitemaps will be refused too
+    if backfill:
+        try:
+            index = BeautifulSoup(fetch.get("https://www.on3.com/sitemap.xml").text, "xml")
+        except fetch.FetchError as exc:
+            log.append(f"news {SOFTBALL_AMERICA}: sitemap not read ({exc})")
+            return items
+        rx = re.compile(rf"/sitemap-articles/{ON3_SOFTBALL_SITE}/(20\d\d)/(\d{{1,2}})/\d+\.xml$")
+        for loc in index.find_all("loc"):
+            m = rx.search(loc.get_text(strip=True))
+            if not m or (int(m.group(1)), int(m.group(2))) < (cutoff.year, cutoff.month):
+                continue
+            try:
+                sm = BeautifulSoup(fetch.get(loc.get_text(strip=True)).text, "xml")
+            except fetch.FetchError as exc:
+                log.append(f"news {SOFTBALL_AMERICA}: monthly sitemap not read ({exc})")
+                continue
+            for u in sm.find_all("url"):
+                l, mod = u.find("loc"), u.find("lastmod")
+                if l and l.get_text(strip=True) not in seen:
+                    seen.add(l.get_text(strip=True))
+                    items.append({"title": "", "url": l.get_text(strip=True),
+                                  "date": _parse_date(mod.get_text(strip=True)) if mod else None})
     return items
 
 
 def _d1softball(players, schools, cutoff, backfill, log) -> list[dict]:
-    """D1Softball runs WordPress, whose public site search matches exact phrases.
-    Search for the player's name together with her school, so a hit already
-    passes the name rule even when the article itself is for members only."""
-    items = []
+    """D1Softball runs WordPress. Every week: its main feed plus the feed of stories
+    tagged with each player's name. For the backfill, also its public site search,
+    which matches exact phrases: her name together with her school or nickname, so a
+    hit already passes the name rule even when the story itself is for members only.
+    The site asks robots to wait 10 seconds between pages, so searches are kept few."""
+    try:
+        items = rss_items("https://d1softball.com/feed/")
+    except fetch.FetchError as exc:
+        log.append(f"news {D1SOFTBALL}: feed not read ({exc})")
+        return []
     after = cutoff.strftime("%Y-%m-%dT%H:%M:%S")
     for p in players:
         school = schools.get(p["school"], {})
         for name in player_names(p):
+            # Stories tagged with her name. No tag yet just means nothing to read.
+            tag = re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-")
+            try:
+                items += rss_items(f"https://d1softball.com/tag/{tag}/feed/")
+            except fetch.FetchError:
+                pass
+            if not backfill:
+                continue
             for ctx in {p["school"], school.get("nickname", "")} - {""}:
                 q = quote(f'"{name}" "{ctx}"')
                 url = (f"https://d1softball.com/wp-json/wp/v2/posts?search={q}&after={after}"

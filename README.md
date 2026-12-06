@@ -110,14 +110,14 @@ Every weekly (and monthly) refresh checks, in this order: school news feeds and 
 
 | Outlet | How the tracker reads it |
 |---|---|
-| Softball America (on3.com/softball) | Its softball listing pages, checked for player names. Members-only (On3+) stories keep only the headline and link. On3 currently shows automated readers an "are you a robot" check, so this source is skipped until that changes. The build log says so each time. |
-| D1Softball | Its own site search, for each player's name plus her school. Many stories are members-only: those show the headline and link, marked "Members-only article." |
+| Softball America (on3.com/softball) | It has no feed or search open to automated readers, so the tracker reads its softball page and checks each story for player names. Members-only (On3+) stories keep only the headline and link, with a summary from what anyone can see. If On3 ever shows an "are you a robot" check, this source is skipped and the build log says so. |
+| D1Softball | Its news feed, plus the feed of stories tagged with each player's name. Many stories are members-only: those show the headline and link, marked "Members-only article." D1Softball asks robots to wait 10 seconds between pages, so this part of the refresh takes a few minutes. |
 | Softball on SI | Its softball news feed. |
-| ESPN | ESPN's college softball news list and its site search, by player name. |
+| ESPN | ESPN's college softball news list and its site search, by player name. (The address espn.com/college-softball currently shows "page not found", so the tracker reads the list that feeds ESPN's own pages.) |
 
 **The archive keeps everything.** Every story ever found stays in [`data/news.json`](data/news.json). The News box shows the newest 25, with a **Load more** button for 25 more. The player buttons above it filter the list, also 25 at a time.
 
-**One-time backfill.** In December 2026 every source was searched back to December 1, 2025, for every tracked player, including high school, travel ball and commitment news for the freshmen. Stories from local papers found during that search (Daily Herald, Kane County Chronicle, The Record) are in the archive too. To run the backfill again, open **Actions → News backfill (one-time) → Run workflow**, pick a start date and leave "sources" blank for all of them. It only adds stories; it never removes any.
+**One-time backfill.** In December 2026 every source was searched back to December 1, 2025, for every tracked player, including high school, travel ball and commitment news for the freshmen. For that search the tracker also read each national outlet's full archive for the year (Softball America's and SI's article lists, and D1Softball's site search). Stories from local papers found by a person searching the web (Daily Herald, Kane County Chronicle, The Record) were checked by hand and added too. To run the backfill again, open **Actions → News backfill (one-time) → Run workflow**, pick a start date and leave "sources" blank for all of them. It only adds stories; it never removes any.
 
 ## The fun parts
 

@@ -79,10 +79,10 @@ Check these sources in every weekly pull, in this order:
 1. **Google News RSS search** for each player: `"First Last" softball`, plus the school name. *(Not used while news.google.com's robots.txt asks robots to stay out.)*
 2. **School athletics news feed** (Sidearm RSS) and softball news page, filtered by the player's name.
 3. Conference awards and weekly honors pages.
-4. **Softball America** (https://www.on3.com/softball/). No public feed or search, so filter its softball listing pages by player name. Some articles are On3+ (members-only).
-5. **D1Softball** (https://d1softball.com/). Use its site search (WordPress search, exact-phrase, player name plus school). Honor its robots.txt crawl-delay.
+4. **Softball America** (https://www.on3.com/softball/). No public feed or search, so filter its softball listing page by player name (backfill: its monthly article sitemaps). Some articles are On3+ (members-only).
+5. **D1Softball** (https://d1softball.com/). Its RSS feed plus each player's tag feed (`/tag/first-last/feed/`); backfill also uses its site search (exact phrase: player name plus school or nickname). Honor its robots.txt crawl-delay (10 seconds).
 6. **Softball on SI** (https://www.si.com/onsi/softball/). Use its RSS feed (`/onsi/softball/feed`).
-7. **ESPN college softball** (https://www.espn.com/college-softball/). Use ESPN's college softball news list and the search behind espn.com's search box, by player name.
+7. **ESPN college softball** (https://www.espn.com/college-softball/, which currently returns "not found"). Use ESPN's college softball news list and the search behind espn.com's search box, by player name.
 8. Other sports and news sites found in results (local papers, etc.).
 
 Rules:
