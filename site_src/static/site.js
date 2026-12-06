@@ -29,17 +29,44 @@
     nums.forEach(function (n) { io.observe(n); });
   }
 
-  // News filter by player.
-  document.querySelectorAll(".news .filters").forEach(function (bar) {
-    bar.hidden = false;
-    bar.addEventListener("click", function (e) {
-      var b = e.target.closest("[data-filter]"); if (!b) return;
-      bar.querySelectorAll(".chip").forEach(function (c) { c.classList.toggle("is-on", c === b); });
-      var f = b.getAttribute("data-filter");
-      document.querySelectorAll(".feed__item").forEach(function (it) {
-        it.hidden = f !== "all" && (" " + it.getAttribute("data-players") + " ").indexOf(" " + f + " ") < 0;
+  // News: the newest 25 items (for everyone, or for the chosen player), with
+  // "Load more" for the next 25. The whole archive is in the page, so it works offline too.
+  document.querySelectorAll(".news").forEach(function (box) {
+    var feed = box.querySelector(".feed"); if (!feed) return;
+    var bar = box.querySelector(".filters");
+    var more = box.querySelector(".more-btn");
+    var step = parseInt(feed.getAttribute("data-page"), 10) || 25;
+    var items = Array.prototype.slice.call(feed.querySelectorAll(".feed__item"));
+    var filter = "all", shown = step;
+    function matches(it) {
+      return filter === "all" || (" " + it.getAttribute("data-players") + " ").indexOf(" " + filter + " ") >= 0;
+    }
+    function draw() {
+      var n = 0, total = 0;
+      items.forEach(function (it) {
+        var ok = matches(it);
+        if (ok) total++;
+        it.hidden = !ok || n >= shown;
+        if (ok && n < shown) n++;
       });
-    });
+      if (more) {
+        more.hidden = total <= shown;
+        more.textContent = "Load more (" + (total - n) + " more)";
+      }
+    }
+    if (bar) {
+      bar.hidden = false;
+      bar.addEventListener("click", function (e) {
+        var b = e.target.closest("[data-filter]"); if (!b) return;
+        bar.querySelectorAll(".chip").forEach(function (c) { c.classList.toggle("is-on", c === b); });
+        filter = b.getAttribute("data-filter");
+        shown = step;
+        feed.scrollTop = 0;
+        draw();
+      });
+    }
+    if (more) more.addEventListener("click", function () { shown += step; draw(); });
+    draw();
   });
 
   // Schedule filter on team pages.
@@ -58,7 +85,9 @@
   // Tiny Tyson: a piece of Cheetahs history. He shows up on ONE standout card or
   // news item per visit (picked at random from everything that qualifies; see README).
   var tpl = document.getElementById("tt-template");
-  var spots = Array.prototype.slice.call(document.querySelectorAll("[data-tt]"));
+  // Only spots a visitor can see (older news beyond "Load more" doesn't count).
+  var spots = Array.prototype.slice.call(document.querySelectorAll("[data-tt]"))
+    .filter(function (el) { return !el.hidden; });
   if (tpl && spots.length) {
     var spot = spots[Math.floor(Math.random() * spots.length)];
     var tt = tpl.content.firstElementChild.cloneNode(true);

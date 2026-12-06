@@ -82,6 +82,6 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          for p in data/stats data/schedules data/news.json data/rpi.json data/legends.resolved.json data/social.json reports/test-build-output.txt reports/fallback-test.md reports/test-2027-schedule.txt; do git add -f "$p" 2>/dev/null || true; done
+          for p in data/stats data/schedules data/rpi.json data/legends.resolved.json data/social.json reports/test-build-output.txt reports/fallback-test.md reports/test-2027-schedule.txt; do git add -f "$p" 2>/dev/null || true; done
           git commit -qm "Test build results (2026 season)" || exit 0
           for i in 1 2 3; do git pull -q --rebase --autostash -X theirs && git push && break; sleep 5; done
