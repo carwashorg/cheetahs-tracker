@@ -201,16 +201,6 @@
     "active": true
   },
   {
-    "name": "Kylie Black",
-    "class": 2026,
-    "school": "Lipscomb",
-    "position": "LHP/1B",
-    "hometown": "Peoria",
-    "club": "Peoria Sluggers",
-    "aliases": [],
-    "active": true
-  },
-  {
     "name": "Lydia Hammond",
     "class": 2026,
     "school": "Loyola Chicago",
@@ -331,16 +321,6 @@
     "active": true
   },
   {
-    "name": "Nicole Edmiaston",
-    "class": 2026,
-    "school": "Florida State",
-    "position": "",
-    "hometown": "Freeburg",
-    "club": "",
-    "aliases": [],
-    "active": true
-  },
-  {
     "name": "Sutton Centoni",
     "class": 2026,
     "school": "Illinois",
@@ -371,44 +351,17 @@
     "active": true
   },
   {
-    "name": "Kendra Lewis",
-    "class": 2026,
-    "school": "Oklahoma State",
-    "position": "",
-    "hometown": "Milan",
-    "club": "",
-    "aliases": [],
-    "active": true
-  },
-  {
     "name": "Hailey Lucas",
-    "class": 2026,
+    "class": 2025,
     "school": "Ole Miss",
     "position": "",
     "hometown": "Palatine",
     "club": "",
     "aliases": [],
-    "active": true
-  },
-  {
-    "name": "Payton Brown",
-    "class": 2026,
-    "school": "Texas State",
-    "position": "",
-    "hometown": "Taylor Ridge",
-    "club": "",
-    "aliases": [],
-    "active": true
-  },
-  {
-    "name": "Emma Kavanagh",
-    "class": 2026,
-    "school": "Virginia Tech",
-    "position": "",
-    "hometown": "Barrington",
-    "club": "",
-    "aliases": [],
-    "active": true
+    "active": true,
+    "past_schools": {
+      "2026": "Southern Illinois"
+    }
   },
   {
     "name": "Bella Dimitrijevic",
@@ -523,7 +476,7 @@
   {
     "name": "Sara Tarr",
     "class": 2025,
-    "school": "Miami (OH)",
+    "school": "Ohio State",
     "position": "UTL",
     "hometown": "North Aurora",
     "club": "Silver Hawks",
@@ -625,23 +578,15 @@
     "active": true
   },
   {
-    "name": "Melissa Saldana",
-    "class": 2025,
-    "school": "Purdue Fort Wayne",
-    "position": "UTL",
-    "hometown": "Lombard",
-    "club": "Iowa Premier",
-    "aliases": [],
-    "active": true
-  },
-  {
-    "name": "Audrey Jepson",
+    "name": "Aubrey Jepson",
     "class": 2025,
     "school": "Stony Brook",
     "position": "RHP/1B",
     "hometown": "Vernon Hills",
     "club": "Chicago Cheetahs",
-    "aliases": [],
+    "aliases": [
+      "Audrey Jepson"
+    ],
     "active": true
   },
   {
@@ -661,86 +606,6 @@
     "position": "RHP/1B",
     "hometown": "Morrison",
     "club": "Unity",
-    "aliases": [],
-    "active": true
-  },
-  {
-    "name": "Abby Dunning",
-    "class": 2025,
-    "school": "Clemson",
-    "position": "",
-    "hometown": "Burr Ridge",
-    "club": "",
-    "aliases": [],
-    "active": true
-  },
-  {
-    "name": "Karson Davey",
-    "class": 2025,
-    "school": "Florida Atlantic",
-    "position": "",
-    "hometown": "Montgomery",
-    "club": "",
-    "aliases": [],
-    "active": true
-  },
-  {
-    "name": "Briana Bower",
-    "class": 2025,
-    "school": "Georgia State",
-    "position": "",
-    "hometown": "Lake in the Hills",
-    "club": "",
-    "aliases": [],
-    "active": true
-  },
-  {
-    "name": "Eden Echevarria",
-    "class": 2025,
-    "school": "Illinois",
-    "position": "",
-    "hometown": "Antioch",
-    "club": "",
-    "aliases": [],
-    "active": true
-  },
-  {
-    "name": "McKenzie Oslanzi",
-    "class": 2025,
-    "school": "Kentucky",
-    "position": "",
-    "hometown": "Marseilles",
-    "club": "",
-    "aliases": [],
-    "active": true
-  },
-  {
-    "name": "Taylor Pannell",
-    "class": 2025,
-    "school": "Texas Tech",
-    "position": "",
-    "hometown": "Milan",
-    "club": "",
-    "aliases": [],
-    "active": true
-  },
-  {
-    "name": "Addison Foster",
-    "class": 2025,
-    "school": "Virginia Tech",
-    "position": "",
-    "hometown": "Lockport",
-    "club": "",
-    "aliases": [],
-    "active": true
-  },
-  {
-    "name": "Lizzie Stiverson",
-    "class": 2025,
-    "school": "Eastern Illinois",
-    "position": "",
-    "hometown": "Monticello",
-    "club": "",
     "aliases": [],
     "active": true
   },
@@ -767,13 +632,12 @@
   {
     "name": "Reese Cullen",
     "class": 2025,
-    "school": "Miami (OH)",
+    "school": "Ohio State",
     "position": "INF/C",
     "hometown": "Barrington",
     "club": "Illinois Chill Gold",
     "aliases": [],
-    "active": true,
-    "note": "Source lists only 'Miami'; assumed Miami (OH)"
+    "active": true
   },
   {
     "name": "Natalie Pacyga",
@@ -788,7 +652,7 @@
   {
     "name": "Anna Kiel",
     "class": 2025,
-    "school": "Lipscomb",
+    "school": "Loyola Chicago",
     "position": "LHP/UTL",
     "hometown": "South Elgin",
     "club": "New Lenox Lightning",
