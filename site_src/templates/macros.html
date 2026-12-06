@@ -25,9 +25,16 @@
 <article class="pcard{% if c.freshman %} pcard--fresh{% endif %}" id="p-{{ c.slug }}" data-player="{{ c.slug }}" style="--c1: {{ c.colors[0] }}; --c2: {{ c.colors[1] }}"{% if c.tiny_tyson %} data-tt="{{ c.tiny_tyson|join('; ') }}"{% endif %}>
   <div class="pcard__band"></div>
   <div class="pcard__top">
+    {% if c.throwbacks %}
+    <button type="button" class="pcard__photo pcard__photo--tb" data-tb-open="tb-{{ c.slug }}" title="Tap for a throwback photo" aria-label="Throwback photos of {{ c.name }}">
+      <span class="initials">{{ c.initials }}</span>{% if c.headshot_url %}<img src="{{ c.headshot_url if c.headshot_url.startswith('http') else root ~ c.headshot_url }}" alt="{{ c.name }}" loading="lazy" onerror="this.remove()">{% endif %}
+      <span class="tb-badge" aria-hidden="true">📸</span>
+    </button>
+    {% else %}
     <a class="pcard__photo" href="{{ c.roster_url or '#' }}" title="Photo from the {{ c.school }} roster">
       <span class="initials">{{ c.initials }}</span>{% if c.headshot_url %}<img src="{{ c.headshot_url if c.headshot_url.startswith('http') else root ~ c.headshot_url }}" alt="{{ c.name }}" loading="lazy" onerror="this.remove()">{% endif %}
     </a>
+    {% endif %}
     <div class="pcard__id">
       <h3 class="pcard__name"><a href="{{ root }}players/{{ c.slug }}.html">{{ c.name }}</a></h3>
       <p class="pcard__school">{{ logo(c.school_info, c.colors, 22) }} {{ c.school }}</p>
@@ -65,6 +72,21 @@
   </div>
   <a class="pcard__more" href="{{ root }}players/{{ c.slug }}.html">Full stats and schedule →</a>
   {% if c.rec and c.rec.source %}<p class="source">Source: <a href="{{ c.rec.url }}">{{ c.rec.source }}</a>{% if c.rec.stale %} · as of {{ c.rec.as_of[:10] }}{% endif %}</p>{% endif %}
+  {% if c.throwbacks %}
+  <dialog class="tb" id="tb-{{ c.slug }}" aria-label="Throwback photos of {{ c.name }}">
+    <button type="button" class="tb__close" data-tb-close aria-label="Close">✕</button>
+    <h4 class="tb__title">Throwback: {{ c.name }}</h4>
+    {% for t in c.throwbacks %}
+    <figure class="tb__slide"{% if not loop.first %} hidden{% endif %}>
+      <img src="{{ root ~ t.photo }}" alt="{{ c.name }} as a young player{% if t.caption %}: {{ t.caption }}{% endif %}" loading="lazy">
+      {% if t.caption %}<figcaption>{{ t.caption }}</figcaption>{% endif %}
+    </figure>
+    {% endfor %}
+    {% if c.throwbacks|length > 1 %}
+    <div class="tb__nav"><button type="button" data-tb-step="-1" aria-label="Previous photo">‹</button><span data-tb-count></span><button type="button" data-tb-step="1" aria-label="Next photo">›</button></div>
+    {% endif %}
+  </dialog>
+  {% endif %}
 </article>
 {%- endmacro %}
 

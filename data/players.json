@@ -9,7 +9,13 @@
       "South Carolina softball",
       "Gamecocks"
     ],
-    "active": true
+    "active": true,
+    "throwbacks": [
+      {
+        "photo": "static/throwbacks/hannah-wulf-1.jpg",
+        "caption": ""
+      }
+    ]
   },
   {
     "name": "Hayden Sujack",

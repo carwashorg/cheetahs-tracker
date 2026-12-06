@@ -58,6 +58,8 @@ What the other lines mean:
 - **aliases**: other spellings the school uses, such as `["Chiqui Vazquez"]`. Use `[]` if there are none.
 - **active**: `true` shows her. `false` hides her but keeps her history.
 - **photo**: optional. A photo kept in this repository, for a player whose school hasn't posted a roster photo. Put the image in `site_src/static/photos/` and set `"photo": "static/photos/her-name.jpg"`. Makayla Van Dinther has one. The official roster photo replaces it as soon as the school posts one.
+- **throwbacks**: optional. Childhood or travel-ball photos that open when someone taps her card photo (a 📸 marks cards that have them). Put each image in `site_src/static/throwbacks/` and list them in order, with an optional caption:
+  `"throwbacks": [{"photo": "static/throwbacks/her-name-1.jpg", "caption": "10U, first season pitching"}]`. With more than one, the gallery gets arrows. Ask the player's family before adding photos of her.
 - **overrides**: optional. It fixes a roster detail the school's website has wrong. Sammy Lehnherr has one: Akron's site still shows its 2026 roster, so her class is set to Sophomore. It stops applying once Akron posts its 2027 roster.
 
 **A player at a new school:** the school also needs a block in `data/schools.json` with its website links. That takes some technical setup. Ask whoever maintains the code, or open an issue on GitHub.
