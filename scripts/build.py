@@ -19,6 +19,7 @@ import argparse
 import os
 import subprocess
 import sys
+import time
 from datetime import date, datetime, timezone
 from pathlib import Path
 
@@ -195,6 +196,7 @@ def main() -> int:
     log.append(f"mode {mode}, season {season}")
 
     if mode in ("full", "offseason") and not os.environ.get("SKIP_ROSTER_CHECK"):
+        print(f"[{datetime.now():%H:%M:%S}] start: roster check", flush=True)
         r = subprocess.run([sys.executable, str(ROOT / "scripts" / "discover_rosters.py")],
                            capture_output=True, text=True)
         log.append("roster check: " + ("ok" if r.returncode == 0 else "failed: " + r.stderr[-300:]))
@@ -203,13 +205,21 @@ def main() -> int:
     failures: list[str] = []
 
     def stage(name, fn, *a, **kw):
-        """Run one part of the refresh. A crash is logged; the rest still runs."""
+        """Run one part of the refresh. A crash is logged; the rest still runs.
+
+        Prints a line when each part starts and ends, so a running job's log
+        shows progress (the full report still prints at the end)."""
+        started = time.monotonic()
+        print(f"[{datetime.now():%H:%M:%S}] start: {name}", flush=True)
         try:
-            return fn(*a, **kw)
+            result = fn(*a, **kw)
+            print(f"[{datetime.now():%H:%M:%S}] done: {name} ({time.monotonic() - started:.0f}s)", flush=True)
+            return result
         except Exception:  # noqa: BLE001
             import traceback
             failures.append(name)
             log.append(f"ERROR in {name}:\n\n```\n{traceback.format_exc()}```")
+            print(f"[{datetime.now():%H:%M:%S}] FAILED: {name} ({time.monotonic() - started:.0f}s)", flush=True)
             return None
 
     if mode in ("full", "schedule", "offseason"):
