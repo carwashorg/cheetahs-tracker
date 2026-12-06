@@ -72,7 +72,9 @@ def refresh(season: int, log: list[str]) -> dict:
     for p in players:
         if p["class"] < season:  # the class of 2026 plays its first season in 2027
             by_school.setdefault(school_for(p, season), []).append(p)
-    for name, plist in sorted(by_school.items()):
+    total = len(by_school)
+    for i, (name, plist) in enumerate(sorted(by_school.items()), 1):
+        print(f"  illinois stats {season}: school {i} of {total}: {name}", flush=True)
         school = schools.get(name)
         if not school:
             log.append(f"illinois stats {name}: school missing from data/illinois-schools.json")
