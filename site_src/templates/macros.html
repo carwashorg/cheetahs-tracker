@@ -28,7 +28,6 @@
     {% if c.throwbacks %}
     <button type="button" class="pcard__photo pcard__photo--tb" data-tb-open="tb-{{ c.slug }}" title="Tap for a throwback photo" aria-label="Throwback photos of {{ c.name }}">
       <span class="initials">{{ c.initials }}</span>{% if c.headshot_url %}<img src="{{ c.headshot_url if c.headshot_url.startswith('http') else root ~ c.headshot_url }}" alt="{{ c.name }}" loading="lazy" onerror="this.remove()">{% endif %}
-      <span class="tb-badge" aria-hidden="true">📸</span>
     </button>
     {% else %}
     <a class="pcard__photo" href="{{ c.roster_url or '#' }}" title="Photo from the {{ c.school }} roster">
@@ -36,7 +35,7 @@
     </a>
     {% endif %}
     <div class="pcard__id">
-      <h3 class="pcard__name"><a href="{{ root }}players/{{ c.slug }}.html">{{ c.name }}</a></h3>
+      <h3 class="pcard__name"><a href="{{ root }}players/{{ c.slug }}.html">{{ c.name }}</a>{% if c.throwbacks %} <button type="button" class="tb-cam" data-tb-open="tb-{{ c.slug }}" title="Throwback photos" aria-label="Throwback photos of {{ c.name }}">📷</button>{% endif %}</h3>
       <p class="pcard__school">{{ logo(c.school_info, c.colors, 22) }} {{ c.school }}</p>
       <p class="pcard__meta">{% if c.jersey %}<span>#{{ c.jersey }}</span>{% endif %}{% if c.position %}<span>{{ c.position }}</span>{% endif %}{% if c.class_year %}<span>{{ c.class_year }}</span>{% endif %}</p>
     </div>

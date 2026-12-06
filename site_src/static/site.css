@@ -276,7 +276,6 @@ details { margin-top: 10px; } summary { cursor: pointer; color: var(--gold-2); f
 
 /* Throwback photos */
 .pcard__photo--tb { border: 0; padding: 0; cursor: pointer; font: inherit; }
-.tb-badge { position: absolute; z-index: 2; right: 3px; bottom: 3px; font-size: .8rem; background: rgba(0,0,0,.55); border-radius: 999px; padding: 1px 4px; line-height: 1.3; }
 .pcard__photo--tb:hover img, .pcard__photo--tb:focus-visible img { filter: brightness(1.08); }
 .tb { border: 0; border-radius: 14px; padding: 14px; background: var(--panel); color: inherit; max-width: min(92vw, 560px); width: 100%; }
 .tb::backdrop { background: rgba(0,0,0,.75); }
@@ -287,3 +286,7 @@ details { margin-top: 10px; } summary { cursor: pointer; color: var(--gold-2); f
 .tb__slide figcaption { margin-top: 8px; color: var(--muted); font-size: .9rem; text-align: center; }
 .tb__nav { display: flex; justify-content: center; align-items: center; gap: 16px; margin-top: 10px; }
 .tb__nav button { background: none; border: 1px solid var(--line); color: inherit; border-radius: 999px; width: 36px; height: 36px; font-size: 1.3rem; cursor: pointer; }
+.pcard__photo--tb:focus:not(:focus-visible) { outline: none; }
+.tb-cam { background: none; border: 0; padding: 0 2px; font-size: .75em; line-height: 1; vertical-align: 3px; cursor: pointer; opacity: .8; transition: transform .2s, opacity .2s; }
+.tb-cam:hover, .tb-cam:focus-visible { opacity: 1; transform: rotate(-8deg) scale(1.1); }
+.tb-cam:focus:not(:focus-visible) { outline: none; }
