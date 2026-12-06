@@ -1,0 +1,28 @@
+# Temporary: read-only audit of what each school's schedule pages hold. Remove after the audit.
+name: Schedule audit (temporary)
+on:
+  push:
+    branches: ["claude/project-thread-uwz1v1"]
+    paths: [".github/workflows/schedule-audit.yml", "scripts/audit_schedules.py"]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - run: pip install -r requirements.txt
+      - run: python scripts/audit_schedules.py
+      - uses: actions/upload-artifact@v4
+        with: { name: audit-raw, path: audit-raw/, retention-days: 7 }
+      - name: Save summary to the branch
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f reports/audit/schedule-audit.json
+          git commit -qm "Schedule audit results" || exit 0
+          for i in 1 2 3; do git pull -q --rebase && git push && break; sleep 5; done
