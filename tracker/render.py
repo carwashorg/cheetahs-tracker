@@ -531,7 +531,10 @@ def render(season: int, settings: dict, log: list[str]) -> None:
         "news_page_size": settings.get("news_page_size", 25),
         "players_by_slug": {c["slug"]: c for c in cards}, "rpi": rpi_data, "tt_pick": tt_pick,
         "site_url": settings.get("site_url", ""), "fmt_avg": fmt_avg, "fmt_era": fmt_era, "fmt_int": fmt_int,
-        "legends": legend_cards(),
+        "legends": (legends := legend_cards()),
+        # Players grid: coach card(s) sit in alphabetical order with the players (not on leaderboards).
+        "grid": sorted([("player", c) for c in cards] + [("legend", lg) for lg in legends],
+                       key=lambda kv: (last_name(kv[1]["name"]), kv[1]["name"].lower())),
         "test_mode": bool(os.environ.get("AS_OF") or os.environ.get("SEASON")),
     }
 

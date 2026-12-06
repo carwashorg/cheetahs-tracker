@@ -2,7 +2,7 @@
 {% from "macros.html" import legend_card %}
 {% block title %}{{ lg.name }} · {{ settings.site_title }}{% endblock %}
 {% block main %}
-<p class="crumb"><a href="../index.html#coach">← Back</a></p>
+<p class="crumb"><a href="../index.html#p-{{ lg.slug }}">← Back</a></p>
 <div class="detail">
   <div class="detail__card">{{ legend_card(lg, root) }}</div>
   <div class="detail__body">

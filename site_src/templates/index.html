@@ -50,15 +50,8 @@
 
 <section id="players" aria-labelledby="players-h">
   <h2 id="players-h" class="section-h">Players</h2>
-  <div class="pgrid">{% for c in cards %}{{ player_card(c, root) }}{% endfor %}</div>
+  <div class="pgrid">{% for kind, c in grid %}{% if kind == "legend" %}{{ legend_card(c, root) }}{% else %}{{ player_card(c, root) }}{% endif %}{% endfor %}</div>
 </section>
-
-{% if legends %}
-<section id="coach" aria-labelledby="coach-h">
-  <h2 id="coach-h" class="section-h">Where it started <span>The coach's college career</span></h2>
-  <div class="pgrid">{% for lg in legends %}{{ legend_card(lg, root) }}{% endfor %}</div>
-</section>
-{% endif %}
 
 <section id="teams" aria-labelledby="teams-h">
   <h2 id="teams-h" class="section-h">Teams</h2>
