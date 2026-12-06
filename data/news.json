@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-06T14:45:29+00:00",
+  "fetched_at": "2026-12-06T15:01:51+00:00",
   "items": [
     {
       "title": "D1 Fall Report: South Carolina",
@@ -259,6 +259,17 @@
       "url": "https://gopoly.com/news/2026/3/15/softball-mustangs-fall-in-series-finale-to-uc-santa-barbara-9-2",
       "source": "Cal Poly Athletics",
       "date": "2026-03-15T12:00:00+00:00",
+      "players": [
+        "karina-choi"
+      ],
+      "summary": "Cal Poly Athletics story that mentions Karina Choi (Cal Poly).",
+      "honor": false
+    },
+    {
+      "title": "Mustangs Drop Saturday Pair to UC Santa Barbara",
+      "url": "https://gopoly.com/news/2026/3/14/softball-mustangs-drop-saturday-pair-to-uc-santa-barbara",
+      "source": "Cal Poly Athletics",
+      "date": "2026-03-14T12:00:00+00:00",
       "players": [
         "karina-choi"
       ],
