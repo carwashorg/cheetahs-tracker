@@ -27,7 +27,8 @@ TT_WEEK_IP, TT_WEEK_ER = 10, 1
 HOT_WEEK_BA, HOT_WEEK_AB, HOT_WEEK_IP, HOT_WEEK_ERA = 0.400, 6, 7, 2.00
 
 
-# Must match the cron lines in .github/workflows/refresh-daily.yml and refresh-weekly.yml.
+# Must match the cron lines in .github/workflows/refresh-daily.yml and refresh-weekly.yml
+# (and the monthly rule in scripts/check_window.py).
 DAILY_UTC_HOUR = 12             # every day, 12:00 UTC (6 am CST / 7 am CDT)
 WEEKLY_UTC = (1, 1)             # Tuesday (weekday 1) 01:00 UTC = Monday evening Central
 
@@ -49,7 +50,9 @@ def next_updates(settings: dict, now: datetime) -> dict:
         daily = t.hour == DAILY_UTC_HOUR and _in_window(d_ct, sched_win)
         weekly = (t.weekday(), t.hour) == WEEKLY_UTC
         weekly_full = weekly and _in_window(d_ct, full_win)
-        if nxt_any is None and (daily or (weekly and _in_window(d_ct, sched_win))):
+        monthly = (weekly and d_ct.day <= 7
+                   and sched_win[1] < d_ct.strftime("%m-%d") <= "12-31")  # off season, first Monday
+        if nxt_any is None and (daily or monthly or (weekly and _in_window(d_ct, sched_win))):
             nxt_any = t
         if nxt_stats is None and weekly_full:
             nxt_stats = t

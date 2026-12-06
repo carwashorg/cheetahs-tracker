@@ -15,11 +15,13 @@ The site updates itself. You don't need to do anything during the season.
 | Weekly refresh | Monday evenings, Feb 1 to Jun 15 | Everything: rosters, stats, schedules, news, rankings |
 | Weekly refresh | Monday evenings, Jan 1 to Jan 31 | Schedules only, so calendars fill in before opening day |
 | Daily refresh | Every morning about 6 am Central, Jan 1 to Jun 15 | Schedules, final scores, the score ticker and calendars |
-| Rest of the year | — | Nothing changes. The site keeps the final season's data. |
+| Monthly refresh | First Monday evening of each month, Jun 16 to Dec 31 | Rosters, schedules and news. No stats, since fall games don't count. Last season's stats stay up. |
 
 Each refresh saves the new data in this repository and republishes the website. Scores aren't live: a game played Saturday afternoon shows up after Sunday morning's refresh (or sooner if you click "Run now").
 
-The top of every page shows when it was last updated and when the next scheduled update will happen, worked out from the table above. "Next stats update" appears when the next full refresh (stats, rosters, news) comes later than the next schedule-and-scores refresh. GitHub can start a scheduled run a little late, so the times say "about".
+The top of every page shows when it was last updated and when the next scheduled update will happen, worked out from the table above. "Next stats update" appears when the next stats refresh comes later than the next update of any kind.
+
+Every weekly and monthly run also saves a small note (`data/last-refresh.json`). That keeps the repository active, because GitHub pauses scheduled runs on a repository that goes 60 days without a change. GitHub can start a scheduled run a little late, so the times say "about".
 
 ### Refresh right now ("Run now")
 
@@ -27,7 +29,7 @@ The top of every page shows when it was last updated and when the next scheduled
 2. Click **Weekly refresh** on the left.
 3. Click **Run workflow**, keep "full", then click the green **Run workflow** button.
 
-It takes about 10 to 15 minutes. A manual run works any time of year.
+It takes about 10 to 15 minutes. A manual run works any time of year. Outside Feb 1 to Jun 15, "full" skips stats and runs like the monthly refresh.
 
 ## Add a player
 

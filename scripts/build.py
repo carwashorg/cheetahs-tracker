@@ -166,6 +166,7 @@ def snapshot(season: int, stats_data: dict) -> None:
 def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--schedule", action="store_true", help="schedule-only refresh")
+    ap.add_argument("--offseason", action="store_true", help="monthly off-season refresh: rosters, schedules, news (no stats)")
     ap.add_argument("--render", action="store_true", help="rebuild the site from saved data only")
     ap.add_argument("--crosscheck", action="store_true", help="also read the fallback stats source and log differences")
     args = ap.parse_args()
@@ -175,10 +176,11 @@ def main() -> int:
     season = pick_season(settings, real_today)
     log: list[str] = []
     started = datetime.now(CENTRAL)
-    mode = "render" if args.render else ("schedule" if args.schedule else "full")
+    mode = ("render" if args.render else "schedule" if args.schedule
+            else "offseason" if args.offseason else "full")
     log.append(f"mode {mode}, season {season}")
 
-    if mode == "full" and not os.environ.get("SKIP_ROSTER_CHECK"):
+    if mode in ("full", "offseason") and not os.environ.get("SKIP_ROSTER_CHECK"):
         r = subprocess.run([sys.executable, str(ROOT / "scripts" / "discover_rosters.py")],
                            capture_output=True, text=True)
         log.append("roster check: " + ("ok" if r.returncode == 0 else "failed: " + r.stderr[-300:]))
@@ -196,7 +198,7 @@ def main() -> int:
             log.append(f"ERROR in {name}:\n\n```\n{traceback.format_exc()}```")
             return None
 
-    if mode in ("full", "schedule"):
+    if mode in ("full", "schedule", "offseason"):
         sched = stage("schedules", refresh_schedules, players, schools, season, log) \
             or load_json(DATA / "schedules" / f"{season}.json", {"teams": {}})
     else:
@@ -211,9 +213,12 @@ def main() -> int:
             stage("last season stats", refresh_stats, players, schools, season - 1, log)
         if not (DATA / "schedules" / f"{season - 1}.json").exists():
             stage("last season schedules", refresh_schedules, players, schools, season - 1, log)
+    if mode in ("full", "offseason"):
+        # Off season: no stats (fall games don't count) and no RPI, just rosters, news and links.
         stage("legends", refresh_legends, log)
         stage("x accounts", refresh_social, schools, players, log)
         stage("news", refresh_news, players, schools, settings, log)
+    if mode == "full":
         stage("rpi", refresh_rpi, players, schools, season, sched, log)
 
     stage("site", render, season=season, settings=settings, log=log)
