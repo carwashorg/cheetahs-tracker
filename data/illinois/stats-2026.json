@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "fetched_at": "2026-12-06T23:24:24+00:00",
+  "fetched_at": "2026-12-06T23:39:38+00:00",
   "teams": {
     "Bradley": {
       "source": "School athletics site",
@@ -113,8 +113,8 @@
       "error": null
     },
     "Stanford": {
-      "source": "Conference website",
-      "url": "https://theacc.com/stats.aspx?path=softball&year=2026",
+      "source": "School athletics site",
+      "url": "https://wmt.games/stanford/stats/season/613682",
       "error": null
     }
   },
@@ -820,6 +820,49 @@
       "source": "School athletics site",
       "url": "https://wmt.games/iowa/stats/season/613837",
       "as_of": "2026-12-06T23:24:24+00:00"
+    },
+    "elena-krause": {
+      "school": "Stanford",
+      "hitting": {
+        "G": 14.0,
+        "GS": 9.0,
+        "AB": 0,
+        "R": 0.0,
+        "H": 0,
+        "2B": 0,
+        "3B": 0,
+        "HR": 0,
+        "RBI": 0.0,
+        "BB": 1.0,
+        "HBP": 0,
+        "SO": 0.0,
+        "SB": 0,
+        "SF": 0,
+        "SH": 0,
+        "BA": 0.0,
+        "OBP": 1.0,
+        "SLG": 0.0,
+        "PA": 1.0
+      },
+      "pitching": {
+        "APP": 14.0,
+        "GS": 9.0,
+        "IP": "34.2",
+        "W": 4.0,
+        "L": 3.0,
+        "SV": 0,
+        "H": 47.0,
+        "ER": 34.0,
+        "BB": 29.0,
+        "SO": 16.0,
+        "ERA": 6.87,
+        "WHIP": 2.19,
+        "outs": 104
+      },
+      "profile_url": null,
+      "source": "School athletics site",
+      "url": "https://wmt.games/stanford/stats/season/613682",
+      "as_of": "2026-12-06T23:39:38+00:00"
     }
   }
 }

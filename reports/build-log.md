@@ -1,6 +1,6 @@
 # Build log
 
-Started Sun Dec 6, 2026 5:24 PM CT, finished 5:26 PM CT. Mode: offseason. Season: 2027.
+Started Sun Dec 6, 2026 5:39 PM CT, finished 5:41 PM CT. Mode: offseason. Season: 2027.
 
 - mode offseason, season 2027
 - roster check: ok
@@ -20,16 +20,9 @@ Started Sun Dec 6, 2026 5:24 PM CT, finished 5:26 PM CT. Mode: offseason. Season
 - schedule UIC 2027: School athletics schedule page had no games recognized (https://uicflames.com/sports/softball/schedule/2027?print=true)
 - schedule UIC 2027: School schedule grid view had no games recognized (https://uicflames.com/sports/softball/schedule/2027?grid=true)
 - schedule UW-Parkside 2027: using School athletics schedule page (https://parksiderangers.com/sports/softball/schedule/2027?print=true), 46 games
-- illinois last season stats: rechecking Iowa, Stanford
-- illinois stats Iowa 2026: school site failed: https://hawkeyesports.com/sports/softball/stats/2026 returned HTTP 404
-- illinois stats Iowa 2026: school site failed: https://hawkeyesports.com/sports/softball/cumestats/season/2026/ returned HTTP 404
-- illinois stats Iowa 2026: using school site (https://wmt.games/iowa/stats/season/613837)
-- illinois stats Stanford 2026: school site failed: https://gostanford.com/sports/softball/stats/2026 returned HTTP 404
-- illinois stats Stanford 2026: school site failed: https://gostanford.com/sports/softball/cumestats/season/2026/ returned HTTP 404
-- illinois stats Stanford 2026: school site failed: https://gostanford.com/sports/softball/stats/season/2025-26 returned HTTP 404
-- illinois stats Stanford 2026: using conference site (https://theacc.com/stats.aspx?path=softball&year=2026)
-- illinois stats Elena Krause: not in Stanford's 2026 stats (may not have played)
-- illinois stats 2026: 24 players with stats across 23 schools
+- illinois last season stats: rechecking Stanford
+- illinois stats Stanford 2026: using school site (https://wmt.games/stanford/stats/season/613682)
+- illinois stats 2026: 25 players with stats across 23 schools
 - legend Mary Connolly: photo found
 - x account Akron: no softball account linked on the school's pages
 - x account Cal Poly: no softball account linked on the school's pages
@@ -113,5 +106,5 @@ Started Sun Dec 6, 2026 5:24 PM CT, finished 5:26 PM CT. Mode: offseason. Season
 - news: article skipped (www.espn.com asked for a robot check, so it was not read (the site keeps its last good copy))
 - news: article skipped (www.espn.com asked for a robot check, so it was not read (the site keeps its last good copy))
 - news: 270 articles checked, 4 mention tracked players (Cal Poly Athletics: 1, Penn Athletics: 1, UIC Athletics: 1, Rock Valley Athletics: 1)
-- site: Illinois Players page with 64 players, 24 with stats
+- site: Illinois Players page with 64 players, 25 with stats
 - site: built 14 player cards, 11 team cards, 28 news items, 203 games in calendars
