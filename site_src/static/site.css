@@ -265,3 +265,10 @@ details { margin-top: 10px; } summary { cursor: pointer; color: var(--gold-2); f
 .il-table .il-status { font-style: italic; }
 .il-table .il-split { border-left: 2px solid var(--line); }
 .small { font-size: .8rem; }
+
+/* Cheetanooga grill (Easter egg) */
+.egg-grill { text-align: center; margin: 40px 0 8px; }
+.egg-grill a { display: inline-block; transition: transform .2s; }
+.egg-grill a:hover, .egg-grill a:focus { transform: rotate(-4deg) scale(1.06); }
+.egg-grill img { height: 120px; width: auto; display: block; }
+.egg-grill p { margin: 6px 0 0; color: var(--muted); font-size: .85rem; font-style: italic; }
