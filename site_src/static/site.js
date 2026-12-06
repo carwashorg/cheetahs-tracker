@@ -138,16 +138,19 @@
   }
 
   // Throwback photos: tapping a card photo that has them opens a small gallery.
+  var tbWired = {};
   document.querySelectorAll("[data-tb-open]").forEach(function (btn) {
-    var dlg = document.getElementById(btn.getAttribute("data-tb-open"));
+    var id = btn.getAttribute("data-tb-open"), dlg = document.getElementById(id);
     if (!dlg || !dlg.showModal) return;
+    if (tbWired[id]) { btn.addEventListener("click", tbWired[id]); return; }  // camera icon and photo share one gallery
     var slides = dlg.querySelectorAll(".tb__slide"), count = dlg.querySelector("[data-tb-count]"), i = 0;
     function show(n) {
       i = (n + slides.length) % slides.length;
       slides.forEach(function (s, k) { s.hidden = k !== i; });
       if (count) count.textContent = (i + 1) + " / " + slides.length;
     }
-    btn.addEventListener("click", function () { show(0); dlg.showModal(); });
+    tbWired[id] = function () { show(0); dlg.showModal(); };
+    btn.addEventListener("click", tbWired[id]);
     dlg.querySelectorAll("[data-tb-step]").forEach(function (b) {
       b.addEventListener("click", function () { show(i + parseInt(b.getAttribute("data-tb-step"), 10)); });
     });
