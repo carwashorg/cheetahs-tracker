@@ -459,6 +459,8 @@ def render(season: int, settings: dict, log: list[str]) -> None:
     # can move him to any other honoree or honored news item on each visit.
     tt_pick = None  # chosen in the browser (site.js) so he moves around between visits
 
+    team_cards.sort(key=lambda t: t["name"].lower())  # alphabetical by school
+
     # Score ticker: each team's last final score and next game, as short names.
     from .abbr import abbreviate
     abbr_extra = load_json(DATA / "abbreviations.json", {})
