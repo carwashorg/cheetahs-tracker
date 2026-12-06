@@ -117,7 +117,7 @@ Every weekly (and monthly) refresh checks, in this order: school news feeds and 
 
 **The archive keeps everything.** Every story ever found stays in [`data/news.json`](data/news.json). The News box shows the newest 25, with a **Load more** button for 25 more. The player buttons above it filter the list, also 25 at a time.
 
-**One-time backfill.** In December 2026 every source was searched back to December 1, 2025, for every tracked player, including high school, travel ball and commitment news for the freshmen. For that search the tracker also read each national outlet's full archive for the year (Softball America's and SI's article lists, and D1Softball's site search). Stories from local papers found by a person searching the web (Daily Herald, Kane County Chronicle, The Record) were checked by hand and added too. To run the backfill again, open **Actions → News backfill (one-time) → Run workflow**, pick a start date and leave "sources" blank for all of them. It only adds stories; it never removes any.
+**One-time backfill.** In December 2026 every source was searched back to November 1, 2025 (so National Signing Day is included), for every tracked player, including high school, travel ball and commitment news for the freshmen. For that search the tracker also read each national outlet's full archive for the year (Softball America's and SI's article lists, and D1Softball's site search). Stories from local papers found by a person searching the web (Daily Herald, Kane County Chronicle, The Record) were checked by hand and added too. To run the backfill again, open **Actions → News backfill (one-time) → Run workflow**, pick a start date and leave "sources" blank for all of them. It only adds stories; it never removes any.
 
 ## The fun parts
 

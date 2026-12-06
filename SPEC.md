@@ -92,7 +92,7 @@ Rules:
 - Store the headline, source, date, link, a 1–2 sentence summary written by the build (never copied article text) and which player(s) the item is about.
 - **Keep the archive.** Every item stays in `data/news.json`, newest first. Nothing is dropped.
 - **News box:** shows the newest 25 items, with a "Load more" button for the next 25, and the filter by player (the filter also shows 25 at a time).
-- **One-time backfill (December 2026):** search every source above for every tracked player back 12 months (to December 1, 2025) and add every relevant item. For incoming freshmen that's mostly high school, travel ball, signing and commitment news, which counts. Run it again any time from the "News backfill (one-time)" workflow.
+- **One-time backfill (December 2026):** search every source above for every tracked player back to November 1, 2025 (12 months, plus November so National Signing Day is included) and add every relevant item. For incoming freshmen that's mostly high school, travel ball, signing and commitment news, which counts. Run it again any time from the "News backfill (one-time)" workflow.
 
 ### 3d. RPI
 1. NCAA official Division I softball RPI (ncaa.com).
