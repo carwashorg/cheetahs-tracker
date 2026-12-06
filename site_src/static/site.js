@@ -107,21 +107,28 @@
     setTimeout(function () { img.remove(); }, 4200);
   });
 
-  // Illinois Players: sort the table by player (last name), college or class.
+  // Illinois Players: sort by player (last name), college or class. Clicking the
+  // same choice again flips A-Z / Z-A; an arrow shows the current direction.
   var ilTable = document.querySelector("[data-il-table]");
   if (ilTable) {
-    var body = ilTable.tBodies[0];
+    var body = ilTable.tBodies[0], curKey = null, curDir = 1;
     var sortIl = function (key) {
+      curDir = key === curKey ? -curDir : 1;
+      curKey = key;
       var rows = Array.prototype.slice.call(body.rows);
       rows.sort(function (a, b) {
         var pa = a.getAttribute("data-player"), pb = b.getAttribute("data-player");
-        if (key === "player") return pa.localeCompare(pb);
+        if (key === "player") return curDir * pa.localeCompare(pb);
         var ka = a.getAttribute("data-" + key), kb = b.getAttribute("data-" + key);
-        return ka.localeCompare(kb) || pa.localeCompare(pb);
+        return curDir * ka.localeCompare(kb) || pa.localeCompare(pb);
       });
       rows.forEach(function (r) { body.appendChild(r); });
-      document.querySelectorAll(".il-sort [data-sort]").forEach(function (b) {
-        b.classList.toggle("is-on", b.getAttribute("data-sort") === key);
+      document.querySelectorAll(".il [data-sort]").forEach(function (b) {
+        var on = b.getAttribute("data-sort") === key;
+        if (b.classList.contains("chip")) b.classList.toggle("is-on", on);
+        b.setAttribute("data-dir", on ? (curDir === 1 ? "asc" : "desc") : "");
+        var th = b.closest("th");
+        if (th) th.setAttribute("aria-sort", on ? (curDir === 1 ? "ascending" : "descending") : "none");
       });
     };
     document.querySelectorAll(".il [data-sort]").forEach(function (b) {

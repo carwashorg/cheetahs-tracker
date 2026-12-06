@@ -270,3 +270,6 @@ details { margin-top: 10px; } summary { cursor: pointer; color: var(--gold-2); f
 .egg-grill { white-space: nowrap; }
 .egg-grill img { height: 20px; width: auto; vertical-align: -5px; margin-right: 3px; opacity: .85; transition: transform .2s, opacity .2s; }
 .egg-grill:hover img, .egg-grill:focus img { opacity: 1; transform: rotate(-6deg); }
+
+.il [data-sort][data-dir="asc"]::after { content: " ▲"; font-size: .7em; }
+.il [data-sort][data-dir="desc"]::after { content: " ▼"; font-size: .7em; }
