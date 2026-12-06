@@ -272,20 +272,48 @@ def parse_wmt(batting_html: str, pitching_html: str | None) -> list[dict] | None
     return list(players.values()) or None
 
 
-def wmt_stats(page_html: str) -> tuple[list[dict], str] | None:
+def wmt_stats(page_html: str, season: int | None = None) -> tuple[list[dict], str] | None:
+    """Read stats from a wmt.games frame linked from a school's stats page.
+
+    A page can name several seasons' frames (Stanford's lists a dozen). With a
+    season given, use the frame whose page title names that season, e.g.
+    "WMT Stats // WSB // 2025-26" for 2026. If no frame page shows a season in
+    its title at all, fall back to the first frame, as before.
+    """
     # Some pages carry the frame address only in their embedded data, with
     # slashes escaped as \u002F.
-    m = _WMT_FRAME.search(page_html.replace("\\u002F", "/"))
-    if not m:
+    frames = list(dict.fromkeys(_WMT_FRAME.findall(page_html.replace("\\u002F", "/"))))
+    if not frames:
         return None
-    frame = m.group(0)
-    batting = fetch.get(frame)
+    chosen = batting = None
+    if season is None:
+        chosen, batting = frames[0], fetch.get(frames[0]).text
+    else:
+        span = f"{season - 1}-{str(season)[2:]}"
+        any_titled = False
+        first_text = None
+        for frame in frames[:15]:
+            try:
+                text = fetch.get(frame).text
+            except fetch.FetchError:
+                continue
+            first_text = first_text or text
+            title = re.search(r"<title[^>]*>([^<]*)</title>", text)
+            if title and re.search(r"\d{4}-\d{2}", title.group(1)):
+                any_titled = True
+                if span in title.group(1):
+                    chosen, batting = frame, text
+                    break
+        if chosen is None and not any_titled:
+            chosen, batting = frames[0], first_text
+    if chosen is None or batting is None:
+        return None
     try:
-        pitching = fetch.get(frame + "?tab=individual;overall;pitching").text
+        pitching = fetch.get(chosen + "?tab=individual;overall;pitching").text
     except fetch.FetchError:
         pitching = None
-    players = parse_wmt(batting.text, pitching)
-    return (players, frame) if players else None
+    players = parse_wmt(batting, pitching)
+    return (players, chosen) if players else None
 
 
 # --- sources --------------------------------------------------------------
@@ -298,7 +326,7 @@ def school_site(school: dict, season: int) -> tuple[list[dict] | None, str]:
     page = fetch.get(url)
     players = parse_nextgen(page.text) or parse_tables(page.text, page.url)
     if not players:
-        wmt = wmt_stats(page.text)
+        wmt = wmt_stats(page.text, season)
         if wmt:
             return wmt
         raise fetch.FetchError(f"no player stats posted on {url}")

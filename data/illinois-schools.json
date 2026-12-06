@@ -277,7 +277,8 @@
     "roster_url": "https://gostanford.com/sports/softball/roster",
     "conference": "ACC",
     "conference_site": "https://theacc.com",
-    "conference_sidearm": true
+    "conference_sidearm": true,
+    "stats_url": "https://gostanford.com/sports/softball/stats"
   },
   "Stony Brook": {
     "slug": "stony-brook",
