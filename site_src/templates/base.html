@@ -41,7 +41,7 @@
 </main>
 <footer class="footer wrap">
   <p>A family fan site. Stats, schedules and photos come from each school's official athletics website, conference sites and NCAA.com. Every number links back to where it came from.</p>
-  <p><a href="{{ root }}calendar.html">Add games to your calendar</a> · <a href="https://github.com/carwashorg/cheetahs-tracker">How this site works</a></p>
+  <p><a href="{{ root }}calendar.html">Add games to your calendar</a> · <a href="https://github.com/carwashorg/cheetahs-tracker">How this site works</a>{% if page == "home" %} · <a class="egg-grill" href="https://youtu.be/DLzxrzFCyOs" target="_blank" rel="noopener" title="IYKYK"><img src="{{ root }}static/cheetanooga-grill.png" alt="" width="18" height="20">Built by Cheetanooga. IYKYK.</a>{% endif %}</p>
   <button class="tt-secret" type="button" aria-label="A bit of Cheetahs history" data-tt-secret><img src="{{ root }}static/tiny-tyson.png" alt="" width="18" height="28"></button>
 </footer>
 <template id="tt-template"><span class="tt" role="img" aria-label="Tiny Tyson approves"><img src="{{ root }}static/tiny-tyson.png" alt="Tiny Tyson" width="54" height="85"><span class="tt__bubble"></span></span></template>
