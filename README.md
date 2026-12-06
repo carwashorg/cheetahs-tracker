@@ -19,6 +19,8 @@ The site updates itself. You don't need to do anything during the season.
 
 Each refresh saves the new data in this repository and republishes the website. Scores aren't live: a game played Saturday afternoon shows up after Sunday morning's refresh (or sooner if you click "Run now").
 
+The top of every page shows when it was last updated and when the next scheduled update will happen, worked out from the table above. "Next stats update" appears when the next full refresh (stats, rosters, news) comes later than the next schedule-and-scores refresh. GitHub can start a scheduled run a little late, so the times say "about".
+
 ### Refresh right now ("Run now")
 
 1. Open the **Actions** tab at the top of this page on GitHub.
