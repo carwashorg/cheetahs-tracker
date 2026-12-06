@@ -290,8 +290,8 @@
       "#EE7623"
     ],
     "ncaa_logo": "",
-    "schedule_url": "https://rvcsports.com/sports/softball/schedule/{season_span}?print=true",
-    "stats_url": "https://rvcsports.com/sports/softball/stats/{season}",
+    "schedule_url": "https://rvcsports.com/sports/softball/schedule/{season_minus_1}?print=true",
+    "stats_url": "https://rvcsports.com/sports/softball/stats/{season_minus_1}",
     "news_pages": [
       "https://rvcsports.com/sports/softball",
       "https://rvcsports.com/sports/softball/archives"
@@ -302,7 +302,9 @@
     "rpi": false,
     "home_city": "Rockford",
     "abbr": "RVC",
-    "schedule_url_alt": "https://rvcsports.com/sports/softball/schedule/{season}?print=true"
+    "schedule_url_alt": "https://rvcsports.com/sports/softball/schedule/{season_span}?print=true",
+    "season_label_note": "Rock Valley labels seasons by the fall they start in: its '2025' pages are the 2025-26 year (spring 2026).",
+    "season_label": "fall"
   },
   "UW-Parkside": {
     "slug": "uw-parkside",

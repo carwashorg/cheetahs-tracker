@@ -356,13 +356,15 @@ def schedule_urls(school: dict, season: int) -> list[tuple[str, str]]:
     return urls
 
 
-def _wrong_season(html: str, games: list[dict], season: int) -> str | None:
+def _wrong_season(html: str, games: list[dict], season: int, school: dict | None = None) -> str | None:
     """Schools often show their latest season when the one asked for isn't posted yet.
     Catch that so last year's games are never relabeled as next year's."""
     from .util import today_central
     today = today_central().isoformat()
     if any(g.get("result") and g["date"] > today for g in games or []):
         return "page shows results for future dates, so it is really another season"
+    if (school or {}).get("season_label") == "fall":
+        return None  # this school names a season by the fall it starts in; dates are checked above
     m = re.search(r"<title>(.*?)</title>", html or "", re.S | re.I)
     years = set(re.findall(r"20\d\d", m.group(1))) if m else set()
     if years and str(season) not in years and f"{season - 1}-{str(season)[2:]}" not in (m.group(1) if m else ""):
@@ -381,7 +383,7 @@ def team_schedule(school_name: str, school: dict, season: int, log: list[str]) -
         games = parse_nextgen(page.text, school, slug, season, page.url) \
             or parse_presto(page.text, school, slug, season, page.url) \
             or parse_table(page.text, school, slug, season, page.url)
-        wrong = _wrong_season(page.text, games, season) if games else None
+        wrong = _wrong_season(page.text, games, season, school) if games else None
         if games and wrong:
             log.append(f"schedule {school_name} {season}: {label} skipped, {wrong} ({url})")
             continue

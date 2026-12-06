@@ -1,5 +1,0 @@
-URL https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/rockvalley.sidearmsports.com/stats/softball/2026/pdf/cume.pdf
-RAW status=404 headers={'x-amz-request-id': 'BQ7BCTWJPWAW5FD9', 'x-amz-id-2': 'R6Hh/JK33JCu425LGagbX7j0b+HmFxJa4jKqq1u/DJrvBYDqiF7HtvOZ3ipQipdsPLDdQkl2siP0urIpfBTf/zzOooU9JIGs', 'Date': 'Sun, 06 Dec 2026 00:30:20 GMT', 'Content-Type': 'application/xml', 'Server': 'AmazonS3', 'Transfer-Encoding': 'chunked'}
-<?xml version="1.0" encoding="UTF-8"?>
-<Error><Code>NoSuchKey</Code><Message>The specified key does not exist.</Message><Key>rockvalley.sidearmsports.com/stats/softball/2026/pdf/cume.pdf</Key><RequestId>BQ7BCTWJPWAW5FD9</RequestId><HostId>R6Hh/JK33JCu425LGagbX7j0b+HmFxJa4jKqq1u/DJrvBYDqiF7HtvOZ3ipQipdsPLDdQkl2siP0urIpfBTf/zzOooU9JIGs</HostId></Error>
-ERROR https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/rockvalley.sidearmsports.com/stats/softball/2026/pdf/cume.pdf returned HTTP 404
