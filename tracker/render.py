@@ -27,6 +27,39 @@ TT_WEEK_IP, TT_WEEK_ER = 10, 1
 HOT_WEEK_BA, HOT_WEEK_AB, HOT_WEEK_IP, HOT_WEEK_ERA = 0.400, 6, 7, 2.00
 
 
+# Must match the cron lines in .github/workflows/refresh-daily.yml and refresh-weekly.yml.
+DAILY_UTC_HOUR = 12             # every day, 12:00 UTC (6 am CST / 7 am CDT)
+WEEKLY_UTC = (1, 1)             # Tuesday (weekday 1) 01:00 UTC = Monday evening Central
+
+
+def _in_window(d: date, window) -> bool:
+    return window[0] <= d.strftime("%m-%d") <= window[1]
+
+
+def next_updates(settings: dict, now: datetime) -> dict:
+    """When the scheduled refreshes will next change the site, worked out from the
+    workflow schedules and the season windows in data/settings.json (Central dates)."""
+    now_utc = now.astimezone(timezone.utc)
+    sched_win, full_win = settings["schedule_refresh_window"], settings["full_refresh_window"]
+    nxt_any = nxt_stats = None
+    start = now_utc.replace(minute=0, second=0, microsecond=0)
+    for h in range(1, 24 * 400):
+        t = start + timedelta(hours=h)
+        d_ct = t.astimezone(CENTRAL).date()
+        daily = t.hour == DAILY_UTC_HOUR and _in_window(d_ct, sched_win)
+        weekly = (t.weekday(), t.hour) == WEEKLY_UTC
+        weekly_full = weekly and _in_window(d_ct, full_win)
+        if nxt_any is None and (daily or (weekly and _in_window(d_ct, sched_win))):
+            nxt_any = t
+        if nxt_stats is None and weekly_full:
+            nxt_stats = t
+        if nxt_any and nxt_stats:
+            break
+    fmt = lambda t: t.astimezone(CENTRAL).strftime("%a %b %-d, %Y · about %-I %p CT") if t else None
+    return {"next_update": fmt(nxt_any),
+            "next_stats": fmt(nxt_stats) if nxt_stats and nxt_stats != nxt_any else None}
+
+
 def fmt_avg(v):
     if v is None:
         return "—"
@@ -488,6 +521,7 @@ def render(season: int, settings: dict, log: list[str]) -> None:
         "ticker": ticker,
         "settings": settings, "season": season, "as_of": as_of, "state": state, "opener": opener,
         "updated": now_ct.strftime("%a %b %-d, %Y · %-I:%M %p CT"), "stats_season": shown,
+        **next_updates(settings, now_ct),
         "cards": cards, "boards": boards, "board_groups": board_groups, "boards_count": len(rows), "team_cards": team_cards,
         "this_week": strip, "week_label": f"{mon.strftime('%b %-d')} – {sun.strftime('%b %-d')}",
         "news": news_data["items"][: settings.get("news_max_items", 50)],

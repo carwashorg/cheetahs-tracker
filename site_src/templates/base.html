@@ -30,7 +30,7 @@
       <a href="{{ root }}index.html#news">News</a>
       <a href="{{ root }}calendar.html">Calendar</a>
     </nav>
-    <p class="updated">Last updated <time>{{ updated }}</time></p>
+    <p class="updated">Last updated <time>{{ updated }}</time>{% if next_update %}<span class="updated__next"> · Next update <time>{{ next_update }}</time>{% if next_stats %} · Next stats update <time>{{ next_stats }}</time>{% endif %}</span>{% endif %}</p>
   </div>
   <svg class="seams" viewBox="0 0 1200 40" preserveAspectRatio="none" aria-hidden="true"><path d="M0 20 Q 150 -5 300 20 T 600 20 T 900 20 T 1200 20" fill="none" stroke="#e33b2e" stroke-width="2" stroke-dasharray="6 7"/></svg>
 </header>
