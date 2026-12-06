@@ -1,7 +1,10 @@
 # Weekly refresh: every Monday evening (Central). Also the "Run now" button.
 #   Feb 1 - Jun 15: full refresh (rosters, stats, schedules, news, RPI)
 #   Jan 1 - Jan 31: schedule-only refresh (so calendars fill in before opening day)
-#   Rest of the year: does nothing, so the site keeps its final season data.
+#   Jun 16 - Dec 31: monthly, on the first Monday of each month: rosters, schedules,
+#     news (no stats). It always saves a small "last refresh" note, so the repo never
+#     goes 60 days without a change (GitHub pauses scheduled runs after that).
+#   Other Mondays in the off season: nothing.
 name: Weekly refresh
 
 on:
@@ -12,7 +15,7 @@ on:
       mode:
         description: "What to refresh"
         type: choice
-        options: [full, schedule]
+        options: [full, schedule, offseason]
         default: full
       pretend_date:
         description: "Testing only: pretend today is this date (YYYY-MM-DD) and obey the season dates"
@@ -50,11 +53,18 @@ jobs:
           FORCE=false
           if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ -z "$PRETEND_DATE" ]; then FORCE=true; fi
           WANT="${{ inputs.mode || 'full' }}"
-          FULL=$(FORCE=$FORCE python scripts/check_window.py full | tee /dev/stderr | grep -q "running" && echo yes || echo no)
-          SCHED=$(FORCE=$FORCE python scripts/check_window.py schedule | tee /dev/stderr | grep -q "running" && echo yes || echo no)
-          if [ "$FULL" = yes ] && [ "$WANT" = full ]; then echo "mode=full" >> "$GITHUB_OUTPUT"; echo "ran=true" >> "$GITHUB_OUTPUT";
-          elif [ "$SCHED" = yes ]; then echo "mode=schedule" >> "$GITHUB_OUTPUT"; echo "ran=true" >> "$GITHUB_OUTPUT";
-          else echo "mode=none" >> "$GITHUB_OUTPUT"; echo "ran=false" >> "$GITHUB_OUTPUT"; echo "Outside the season dates. Nothing to do."; fi
+          inwin() { python scripts/check_window.py "$1" | tee /dev/stderr | grep -q "Inside the window" && echo yes || echo no; }
+          FULL=$(inwin full); SCHED=$(inwin schedule); MONTHLY=$(inwin monthly)
+          if [ "$FORCE" = true ]; then
+            # "Run now": do what was picked, but a full refresh outside Feb 1 - Jun 15 skips
+            # stats (fall games don't count), so it runs as an off-season refresh instead.
+            if [ "$WANT" = full ] && [ "$FULL" = no ]; then MODE=offseason; else MODE=$WANT; fi
+          elif [ "$FULL" = yes ]; then MODE=full
+          elif [ "$SCHED" = yes ]; then MODE=schedule
+          elif [ "$MONTHLY" = yes ]; then MODE=offseason
+          else MODE=none; echo "Not a refresh week. Nothing to do."; fi
+          echo "mode=$MODE" >> "$GITHUB_OUTPUT"
+          if [ "$MODE" = none ]; then echo "ran=false" >> "$GITHUB_OUTPUT"; else echo "ran=true" >> "$GITHUB_OUTPUT"; fi
       - uses: actions/cache@v4
         if: steps.mode.outputs.mode != 'none'
         with:
@@ -64,13 +74,19 @@ jobs:
       - name: Refresh data and build the site
         if: steps.mode.outputs.mode != 'none'
         run: |
-          if [ "${{ steps.mode.outputs.mode }}" = schedule ]; then python scripts/build.py --schedule; else python scripts/build.py --crosscheck; fi
+          case "${{ steps.mode.outputs.mode }}" in
+            schedule) python scripts/build.py --schedule ;;
+            offseason) python scripts/build.py --offseason ;;
+            *) python scripts/build.py --crosscheck ;;
+          esac
           cat reports/build-log.md >> "$GITHUB_STEP_SUMMARY"
       - name: Save refreshed data to the repo
         if: steps.mode.outputs.mode != 'none'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          # Always changes, so every run makes a commit and GitHub never pauses the schedule.
+          printf '{\n  "last_refresh": "%s",\n  "mode": "%s"\n}\n' "$(TZ=America/Chicago date '+%F %H:%M %Z')" "${{ steps.mode.outputs.mode }}" > data/last-refresh.json
           git add data reports
           if git diff --cached --quiet; then echo "No data changes."; else
             git commit -m "Refresh (${{ steps.mode.outputs.mode }}) $(TZ=America/Chicago date +%F)"
