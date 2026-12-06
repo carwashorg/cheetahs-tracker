@@ -311,14 +311,6 @@
     "conference_site": "https://mvc-sports.com",
     "conference_sidearm": true
   },
-  "Western Illinois": {
-    "slug": "western-illinois",
-    "athletics_site": "https://goleathernecks.com",
-    "roster_url": "https://goleathernecks.com/sports/softball/roster",
-    "conference": "OVC",
-    "conference_site": "https://ovcsports.com",
-    "conference_sidearm": true
-  },
   "Western Michigan": {
     "slug": "western-michigan",
     "athletics_site": "https://wmubroncos.com",
