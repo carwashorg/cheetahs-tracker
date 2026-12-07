@@ -77,7 +77,13 @@
       "Creighton softball",
       "Bluejays"
     ],
-    "active": true
+    "active": true,
+    "throwbacks": [
+      {
+        "photo": "static/throwbacks/chiqui-vasquez-1.jpg",
+        "caption": ""
+      }
+    ]
   },
   {
     "name": "Karina Choi",
