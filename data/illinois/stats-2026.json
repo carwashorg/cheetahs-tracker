@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "fetched_at": "2026-12-06T23:39:38+00:00",
+  "fetched_at": "2026-12-07T00:54:06+00:00",
   "teams": {
     "Bradley": {
       "source": "School athletics site",
@@ -62,11 +62,6 @@
       "url": "https://easternshorehawks.com/sports/softball/stats/2026",
       "error": null
     },
-    "Northern Illinois": {
-      "source": "School athletics site",
-      "url": "https://niuhuskies.com/sports/softball/stats/2026",
-      "error": null
-    },
     "Northwestern": {
       "source": "School athletics site",
       "url": "https://wmt.games/nusports/stats/season/613636",
@@ -77,19 +72,9 @@
       "url": "https://ohiostatebuckeyes.com/sports/softball/stats/2026",
       "error": null
     },
-    "Ole Miss": {
-      "source": "School athletics site",
-      "url": "https://olemisssports.com/sports/softball/stats/2026",
-      "error": null
-    },
     "Penn State": {
       "source": "Conference website",
       "url": "https://bigten.org/stats.aspx?path=softball&year=2026",
-      "error": null
-    },
-    "Southern Illinois": {
-      "source": "School athletics site",
-      "url": "https://siusalukis.com/sports/softball/stats/2026",
       "error": null
     },
     "Stony Brook": {
@@ -116,6 +101,24 @@
       "source": "School athletics site",
       "url": "https://wmt.games/stanford/stats/season/613682",
       "error": null
+    },
+    "Northern Illinois": {
+      "source": "School athletics site",
+      "url": "https://niuhuskies.com/sports/softball/stats/2026",
+      "error": null,
+      "reader": 2
+    },
+    "Ole Miss": {
+      "source": "School athletics site",
+      "url": "https://olemisssports.com/sports/softball/stats/2026",
+      "error": null,
+      "reader": 2
+    },
+    "Southern Illinois": {
+      "source": "School athletics site",
+      "url": "https://siusalukis.com/sports/softball/stats/2026",
+      "error": null,
+      "reader": 2
     }
   },
   "players": {
@@ -863,6 +866,87 @@
       "source": "School athletics site",
       "url": "https://wmt.games/stanford/stats/season/613682",
       "as_of": "2026-12-06T23:39:38+00:00"
+    },
+    "jamie-saran": {
+      "school": "Northern Illinois",
+      "hitting": {
+        "G": 5.0,
+        "GS": 0.0,
+        "AB": 4.0,
+        "R": 0.0,
+        "H": 2.0,
+        "2B": 2.0,
+        "3B": 0,
+        "HR": 0,
+        "RBI": 2.0,
+        "BB": 1.0,
+        "HBP": 0,
+        "SO": 1.0,
+        "SB": 0,
+        "SF": 0,
+        "SH": 0,
+        "BA": 0.5,
+        "OBP": 0.6,
+        "SLG": 1.0,
+        "PA": 5.0
+      },
+      "pitching": null,
+      "profile_url": "https://niuhuskies.com/sports/softball/roster/jamie-saran/18086",
+      "source": "School athletics site",
+      "url": "https://niuhuskies.com/sports/softball/stats/2026",
+      "as_of": "2026-12-07T00:54:06+00:00"
+    },
+    "ava-falcone": {
+      "school": "Northern Illinois",
+      "hitting": {
+        "G": 19.0,
+        "GS": 0.0,
+        "AB": 16.0,
+        "R": 4.0,
+        "H": 4.0,
+        "2B": 1.0,
+        "3B": 0,
+        "HR": 0,
+        "RBI": 5.0,
+        "BB": 3.0,
+        "HBP": 0,
+        "SO": 3.0,
+        "SB": 0,
+        "SF": 0,
+        "SH": 0,
+        "BA": 0.25,
+        "OBP": 0.368,
+        "SLG": 0.313,
+        "PA": 19.0
+      },
+      "pitching": null,
+      "profile_url": "https://niuhuskies.com/sports/softball/roster/ava-falcone/18089",
+      "source": "School athletics site",
+      "url": "https://niuhuskies.com/sports/softball/stats/2026",
+      "as_of": "2026-12-07T00:54:06+00:00"
+    },
+    "hailey-lucas": {
+      "school": "Southern Illinois",
+      "hitting": null,
+      "pitching": {
+        "APP": 27.0,
+        "GS": 16.0,
+        "IP": "116.0",
+        "W": 9.0,
+        "L": 7.0,
+        "SV": 1.0,
+        "H": 109.0,
+        "ER": 42.0,
+        "BB": 28.0,
+        "SO": 94.0,
+        "ERA": 2.53,
+        "WHIP": 1.18,
+        "outs": 348
+      },
+      "profile_url": null,
+      "source": "School athletics site",
+      "url": "https://siusalukis.com/sports/softball/stats/2026",
+      "as_of": "2026-12-07T00:54:06+00:00"
     }
   }
 }

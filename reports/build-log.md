@@ -1,6 +1,6 @@
 # Build log
 
-Started Sun Dec 6, 2026 5:39 PM CT, finished 5:41 PM CT. Mode: offseason. Season: 2027.
+Started Sun Dec 6, 2026 6:53 PM CT, finished 6:57 PM CT. Mode: offseason. Season: 2027.
 
 - mode offseason, season 2027
 - roster check: ok
@@ -20,9 +20,23 @@ Started Sun Dec 6, 2026 5:39 PM CT, finished 5:41 PM CT. Mode: offseason. Season
 - schedule UIC 2027: School athletics schedule page had no games recognized (https://uicflames.com/sports/softball/schedule/2027?print=true)
 - schedule UIC 2027: School schedule grid view had no games recognized (https://uicflames.com/sports/softball/schedule/2027?grid=true)
 - schedule UW-Parkside 2027: using School athletics schedule page (https://parksiderangers.com/sports/softball/schedule/2027?print=true), 46 games
-- illinois last season stats: rechecking Stanford
-- illinois stats Stanford 2026: using school site (https://wmt.games/stanford/stats/season/613682)
-- illinois stats 2026: 25 players with stats across 23 schools
+- illinois last season stats: rechecking Northern Illinois, Ole Miss, Southern Illinois
+- illinois stats Northern Illinois 2026: using school site (https://niuhuskies.com/sports/softball/stats/2026)
+- illinois stats Ole Miss 2026: using school site (https://olemisssports.com/sports/softball/stats/2026)
+- illinois stats Kaidance Till: not in Ole Miss's 2026 stats (may not have played)
+- illinois stats Southern Illinois 2026: #24 "24" is Erin Lee on the 2026 roster
+- illinois stats Southern Illinois 2026: #14 "Senger, Sophia" is Hayden Kurtz on the 2026 roster
+- illinois stats Southern Illinois 2026: #18 "Horn, Summer" is Haley Wilkerson on the 2026 roster
+- illinois stats Southern Illinois 2026: #19 "Wagner, Sydnee" is Brooklyn Pritchett on the 2026 roster
+- illinois stats Southern Illinois 2026: #99 "Torres, Gianni" is Delaney Osborne on the 2026 roster
+- illinois stats Southern Illinois 2026: #13 "O'Dell, Addy" is Sarah Cook on the 2026 roster
+- illinois stats Southern Illinois 2026: #10 "10" is Avery Hixson on the 2026 roster
+- illinois stats Southern Illinois 2026: #9 "9" is Emily Delgado on the 2026 roster
+- illinois stats Southern Illinois 2026: #5 "Edwards, Tylen" is Hailey Lucas on the 2026 roster
+- illinois stats Southern Illinois 2026: #6 "6" is Brooklynn Danielson on the 2026 roster
+- illinois stats Southern Illinois 2026: #26 "26" is Kiana McDowell on the 2026 roster
+- illinois stats Southern Illinois 2026: using school site (https://siusalukis.com/sports/softball/stats/2026)
+- illinois stats 2026: 28 players with stats across 23 schools
 - legend Mary Connolly: photo found
 - x account Akron: no softball account linked on the school's pages
 - x account Cal Poly: no softball account linked on the school's pages
@@ -106,5 +120,5 @@ Started Sun Dec 6, 2026 5:39 PM CT, finished 5:41 PM CT. Mode: offseason. Season
 - news: article skipped (www.espn.com asked for a robot check, so it was not read (the site keeps its last good copy))
 - news: article skipped (www.espn.com asked for a robot check, so it was not read (the site keeps its last good copy))
 - news: 270 articles checked, 4 mention tracked players (Cal Poly Athletics: 1, Penn Athletics: 1, UIC Athletics: 1, Rock Valley Athletics: 1)
-- site: Illinois Players page with 64 players, 25 with stats
+- site: Illinois Players page with 64 players, 28 with stats
 - site: built 14 player cards, 11 team cards, 28 news items, 203 games in calendars
