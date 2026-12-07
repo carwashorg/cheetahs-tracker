@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% block title %}Cheetahnooga highlights · {{ settings.site_title }}{% endblock %}
+{% block main %}
+{% set video = "https://www.youtube-nocookie.com/embed/dQw4w9WgXcQ?autoplay=1&rel=0" %}
+<section class="hl">
+  <h1 class="section-h"><img class="hl__grill" src="{{ root }}static/cheetanooga-grill.png" alt="" width="36" height="40">Cheetahnooga highlights</h1>
+  <p class="hl__lede">IYKYK. Press play.</p>
+  <div class="hl__stage" data-hl data-src="{{ video }}">
+    <button class="hl__play" type="button" data-hl-play>
+      <span class="hl__icon" aria-hidden="true">▶</span>
+      <span>Watch Cheetahnooga highlights</span>
+    </button>
+    <noscript><p><a class="button" href="{{ video }}">Watch Cheetahnooga highlights</a></p></noscript>
+  </div>
+</section>
+{% endblock %}

@@ -157,6 +157,7 @@ Goal: **well designed and fun.** It should feel like a team scoreboard, not a sp
 - Use each school's colors on its cards, but keep one overall color scheme for the site.
 - The design should look deliberate, not like a template: good typography, generous spacing and small moments of delight (a count-up animation on stat numbers, a "🔥 hot week" badge when a player's weekly line is strong).
 - Accessible: sufficient contrast, keyboard navigable, works without JavaScript for the core content where practical.
+- **Cheetahnooga page:** the "Built by Cheetah-nooga. IYKYK." footer link (home and Illinois Players pages) opens `cheetahnooga.html`, a page in the site's own style with one big "Watch Cheetahnooga highlights" button. Pressing it plays the highlights video in a full-width, responsive embed (youtube-nocookie, autoplay). The embed is added only when the button is pressed. The page never names the video or its song, in its text, title or alt text.
 - Offseason state (Jun 15 to Feb 1): show "Season complete. Final 2027 stats," or "Season starts Feb X" before opening day.
 
 ## 7. Tech guidance (builder may adjust with reason)
