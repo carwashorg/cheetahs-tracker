@@ -1,6 +1,6 @@
 # Roster check
 
-Run Mon Dec 7, 2026 at 2:18 PM Central. Every player in `data/players.json` checked against her school's official roster.
+Run Mon Dec 7, 2026 at 2:34 PM Central. Every player in `data/players.json` checked against her school's official roster.
 
 | Player | School | Result | Pos | Class | # | Details |
 |---|---|---|---|---|---|---|
@@ -27,7 +27,7 @@ Roster pages read:
 - https://ramblinwreck.com/sports/w-softbl/roster/ (25 players, season 2026)
 - https://nusports.com/sports/softball/roster (22 players, season 2027)
 - https://gocreighton.com/sports/softball/roster (22 players, season 2027)
-- https://gopoly.com/sports/softball/roster (21 players, season 2026-27)
+- https://gopoly.com/sports/softball/roster (21 players, season 2027)
 - https://gozips.com/sports/softball/roster (23 players, season 2026)
 - https://pennathletics.com/sports/softball/roster (39 players, season 2027)
 - https://uicflames.com/sports/softball/roster (46 players, season 2026-27)
