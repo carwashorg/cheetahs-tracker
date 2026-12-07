@@ -131,6 +131,7 @@ Every weekly (and monthly) refresh checks, in this order: school news feeds and 
   - **Week:** 2+ home runs, or .500+ with at least 8 at-bats; a pitcher with 10+ innings and no more than 1 earned run.
   - **News:** a headline naming an honor (Player, Pitcher or Freshman of the Week or Year; All-American; All-Conference; no-hitter; perfect game; walk-off; grand slam; record).
   - Hover over or tap him to see why he showed up. There's also a tiny Tiny Tyson hiding in the page footer.
+- **Cheetahnooga highlights.** The "Built by Cheetah-nooga. IYKYK." link at the bottom of the home and Illinois Players pages opens the Cheetahnooga page. Press the big "Watch Cheetahnooga highlights" button and the highlights video plays right there, full width (it fits phones too). The video address is in [`site_src/templates/cheetahnooga.html`](site_src/templates/cheetahnooga.html) if it ever needs changing.
 - **Leaderboards** show the top 3 in each category. Offense: batting average, home runs, slugging, on-base percentage and stolen bases. Pitching: innings pitched, ERA, WHIP and strikeouts. A category with no numbers yet is hidden.
 - **No qualifying minimums:** everyone with stats counts on every board.
 - **Player cards** are in alphabetical order by last name.

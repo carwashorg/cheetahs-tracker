@@ -290,3 +290,15 @@ details { margin-top: 10px; } summary { cursor: pointer; color: var(--gold-2); f
 .tb-cam { background: none; border: 0; padding: 0 2px; font-size: .75em; line-height: 1; vertical-align: 3px; cursor: pointer; opacity: .8; transition: transform .2s, opacity .2s; }
 .tb-cam:hover, .tb-cam:focus-visible { opacity: 1; transform: rotate(-8deg) scale(1.1); }
 .tb-cam:focus:not(:focus-visible) { outline: none; }
+
+/* Cheetahnooga highlights page: the video loads only after the button is pressed */
+.hl { padding: 28px 0 48px; }
+.hl .section-h { align-items: center; flex-wrap: nowrap; }
+.hl__grill { height: 40px; width: auto; }
+.hl__lede { color: var(--muted); margin: 0 0 22px; }
+.hl__stage { position: relative; width: 100%; aspect-ratio: 16 / 9; border-radius: var(--radius); background: radial-gradient(circle at 50% 40%, var(--panel-2), var(--panel) 70%); border: 1px solid var(--line); display: flex; align-items: center; justify-content: center; overflow: hidden; }
+.hl__play { display: inline-flex; align-items: center; gap: 14px; background: var(--gold); color: #111; border: 0; border-radius: 999px; padding: 18px 34px; font: 700 clamp(1.1rem, 4vw, 1.8rem)/1.1 var(--head); text-transform: uppercase; letter-spacing: .04em; cursor: pointer; box-shadow: 0 10px 30px rgba(242,183,5,.25); transition: transform .15s, background .15s; max-width: calc(100% - 32px); }
+.hl__play:hover, .hl__play:focus-visible { background: var(--gold-2); transform: scale(1.04); }
+.hl__icon { font-size: 1.2em; line-height: 1; }
+.hl__stage iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+@media (max-width: 520px) { .hl__play { padding: 14px 22px; gap: 10px; } }

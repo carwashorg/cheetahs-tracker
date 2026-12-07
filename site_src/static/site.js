@@ -160,4 +160,21 @@
       if (slides.length > 1 && (e.key === "ArrowLeft" || e.key === "ArrowRight")) show(i + (e.key === "ArrowRight" ? 1 : -1));
     });
   });
+
+  // Cheetahnooga highlights: insert the video only when the button is pressed, so it can start playing right away.
+  Array.prototype.forEach.call(document.querySelectorAll("[data-hl]"), function (stage) {
+    var btn = stage.querySelector("[data-hl-play]");
+    if (!btn) return;
+    btn.addEventListener("click", function () {
+      var f = document.createElement("iframe");
+      f.src = stage.getAttribute("data-src");
+      f.title = "Cheetahnooga highlights video";
+      f.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
+      f.setAttribute("allowfullscreen", "");
+      f.referrerPolicy = "strict-origin-when-cross-origin";
+      stage.innerHTML = "";
+      stage.appendChild(f);
+      f.focus();
+    });
+  });
 })();

@@ -560,6 +560,8 @@ def render(season: int, settings: dict, log: list[str]) -> None:
 
     (SITE / "index.html").write_text(env.get_template("index.html").render(**ctx, page="home", root=""))
     (SITE / "calendar.html").write_text(env.get_template("calendar.html").render(**ctx, page="calendar", root=""))
+    (SITE / "cheetahnooga.html").write_text(
+        env.get_template("cheetahnooga.html").render(**ctx, page="cheetahnooga", root=""))
     for t in team_cards:
         (SITE / "teams").mkdir(exist_ok=True)
         (SITE / "teams" / f"{t['slug']}.html").write_text(
