@@ -14,6 +14,7 @@
     "ncaa_logo": "south-carolina",
     "schedule_url": "https://gamecocksonline.com/sports/softball/schedule/season/{season}/",
     "stats_url": "https://gamecocksonline.com/sports/softball/cumestats/season/{season}/",
+    "diamondiq_slug": "south-carolina",
     "news_pages": [
       "https://gamecocksonline.com/sports/softball/news/"
     ],
@@ -38,6 +39,7 @@
     "ncaa_logo": "georgia-tech",
     "schedule_url": "https://ramblinwreck.com/sports/w-softbl/schedule/season/{season_span}/",
     "stats_url": "https://ramblinwreck.com/sports/w-softbl/stats/season/{season_span}/",
+    "diamondiq_slug": "georgia-tech",
     "news_pages": [
       "https://ramblinwreck.com/sports/w-softbl/news/"
     ],
@@ -62,6 +64,7 @@
     "ncaa_logo": "northwestern",
     "schedule_url": "https://nusports.com/sports/softball/schedule/season/{season}",
     "stats_url": "https://nusports.com/sports/softball/stats/season/{season}",
+    "diamondiq_slug": "northwestern",
     "news_pages": [
       "https://nusports.com/sports/softball/news"
     ],
@@ -93,6 +96,7 @@
     "ncaa_logo": "creighton",
     "schedule_url": "https://gocreighton.com/sports/softball/schedule/{season}",
     "stats_url": "https://gocreighton.com/sports/softball/stats/{season}",
+    "diamondiq_slug": "creighton",
     "news_pages": [
       "https://gocreighton.com/sports/softball",
       "https://gocreighton.com/sports/softball/archives"
@@ -121,6 +125,7 @@
     "ncaa_logo": "cal-poly",
     "schedule_url": "https://gopoly.com/sports/softball/schedule/{season}",
     "stats_url": "https://gopoly.com/sports/softball/stats/{season}",
+    "diamondiq_slug": "cal-poly",
     "news_pages": [
       "https://gopoly.com/sports/softball",
       "https://gopoly.com/sports/softball/archives"
@@ -149,6 +154,7 @@
     "ncaa_logo": "toledo",
     "schedule_url": "https://utrockets.com/sports/softball/schedule/{season}",
     "stats_url": "https://utrockets.com/sports/softball/stats/{season}",
+    "diamondiq_slug": "toledo",
     "news_pages": [
       "https://utrockets.com/sports/softball",
       "https://utrockets.com/sports/softball/archives"
@@ -177,6 +183,7 @@
     "ncaa_logo": "penn",
     "schedule_url": "https://pennathletics.com/sports/softball/schedule/{season}?print=true",
     "stats_url": "https://pennathletics.com/sports/softball/stats/{season}",
+    "diamondiq_slug": "penn",
     "news_pages": [
       "https://pennathletics.com/sports/softball",
       "https://pennathletics.com/sports/softball/archives"
@@ -208,6 +215,7 @@
     "ncaa_logo": "akron",
     "schedule_url": "https://gozips.com/sports/softball/schedule/{season}",
     "stats_url": "https://gozips.com/sports/softball/stats/{season}",
+    "diamondiq_slug": "akron",
     "news_pages": [
       "https://gozips.com/sports/softball",
       "https://gozips.com/sports/softball/archives"
@@ -237,6 +245,7 @@
     "ncaa_logo": "illinois-chicago",
     "schedule_url": "https://uicflames.com/sports/softball/schedule/{season}?print=true",
     "stats_url": "https://uicflames.com/sports/softball/stats/{season}",
+    "diamondiq_slug": "ill-chicago",
     "news_pages": [
       "https://uicflames.com/sports/softball",
       "https://uicflames.com/sports/softball/archives"

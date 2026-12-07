@@ -452,6 +452,7 @@ def record(games: list[dict]) -> dict:
         "away": wl([g for g in final if g["home_away"] == "away"]),
         "neutral": wl([g for g in final if g["home_away"] == "neutral"]),
         "last10": wl(final[-10:]),
+        "last10_results": [g["result"] for g in final[-10:]],  # oldest first
         "streak": streak,
         "games_played": len(final),
         "wins": sum(g["result"] == "W" for g in final),

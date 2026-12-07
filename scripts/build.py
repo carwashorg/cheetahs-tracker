@@ -55,7 +55,7 @@ def refresh_stats(players, schools, season, log, crosscheck=False) -> dict:
         if not school or not school.get("stats_url"):
             log.append(f"stats {school_name}: no stats page configured")
             continue
-        res = stats.team_stats(school_name, school, season, log, crosscheck=crosscheck)
+        res = stats.team_stats(school_name, school, season, log, crosscheck=crosscheck, wanted=plist)
         out["teams"][school["slug"]] = {k: res.get(k) for k in ("source", "url", "error", "blocked")}
         for p in plist:
             old = previous["players"].get(p["slug"])
@@ -68,7 +68,7 @@ def refresh_stats(players, schools, season, log, crosscheck=False) -> dict:
             if not found:
                 continue  # no college stats this season (e.g. a freshman before her debut)
             rec = {"hitting": found["hitting"], "pitching": found["pitching"], "source": res["source"],
-                   "url": res["url"], "as_of": out["fetched_at"]}
+                   "url": found.get("source_url") or res["url"], "as_of": out["fetched_at"]}
             if res.get("crosscheck"):
                 other = stats.find_player(p, res["crosscheck"]["players"])
                 if other:

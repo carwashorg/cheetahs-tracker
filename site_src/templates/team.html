@@ -1,5 +1,5 @@
 {% extends "base.html" %}
-{% from "macros.html" import game_line, logo %}
+{% from "macros.html" import game_line, logo, form_strip %}
 {% block title %}{{ team.name }} schedule · {{ settings.site_title }}{% endblock %}
 {% block main %}
 <p class="crumb"><a href="../index.html#teams">← All teams</a></p>
@@ -18,6 +18,7 @@
     <div><dt>Last 10</dt><dd>{{ team.record.last10 }}</dd></div>
     <div><dt>Streak</dt><dd>{{ team.record.streak or '—' }}</dd></div>
   </dl>
+  {{ form_strip(team) }}
   <p><a class="button" href="../calendar.html#{{ team.slug }}">📅 Add {{ team.name }} games to your calendar</a>{% if team.x %} <a class="button button--ghost" href="https://x.com/{{ team.x }}" rel="noopener" target="_blank">Team news on X: @{{ team.x }}</a>{% endif %}</p>
   <div class="filters" role="group" aria-label="Show games" hidden>
     <button type="button" class="chip is-on" data-sched="all">All games</button>
