@@ -27,7 +27,13 @@
       "South Carolina softball",
       "Gamecocks"
     ],
-    "active": true
+    "active": true,
+    "throwbacks": [
+      {
+        "photo": "static/throwbacks/hayden-sujack-1.jpg",
+        "caption": ""
+      }
+    ]
   },
   {
     "name": "Molly McAnally",
