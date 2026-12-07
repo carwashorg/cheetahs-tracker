@@ -1,0 +1,662 @@
+[
+  {
+    "name": "Ava Lorenzatti",
+    "class": 2026,
+    "school": "Florida State",
+    "position": "RHP",
+    "hometown": "Beecher",
+    "club": "Beverly Bandits",
+    "aliases": [],
+    "active": true
+  },
+  {
+    "name": "Reese Mosolino",
+    "class": 2026,
+    "school": "Indiana",
+    "position": "RHP",
+    "hometown": "Crystal Lake",
+    "club": "Firecrackers",
+    "aliases": [],
+    "active": true
+  },
+  {
+    "name": "Taylor Dolecki",
+    "class": 2026,
+    "school": "Arizona State",
+    "position": "OF",
+    "hometown": "Schaumburg",
+    "club": "Chicago Cheetahs",
+    "aliases": [],
+    "active": true
+  },
+  {
+    "name": "Mackenzie Bacha",
+    "class": 2026,
+    "school": "Louisville",
+    "position": "OF/UT",
+    "hometown": "Frankfort",
+    "club": "Beverly Bandits",
+    "aliases": [],
+    "active": true
+  },
+  {
+    "name": "Sophie Klawitter",
+    "class": 2026,
+    "school": "Louisville",
+    "position": "RHP",
+    "hometown": "Frankfort",
+    "club": "Beverly Bandits",
+    "aliases": [],
+    "active": true
+  },
+  {
+    "name": "Grace King",
+    "class": 2026,
+    "school": "Louisville",
+    "position": "C/IF",
+    "hometown": "Antioch",
+    "club": "Beverly Bandits",
+    "aliases": [],
+    "active": true
+  },
+  {
+    "name": "Claire Schuyler",
+    "class": 2026,
+    "school": "Minnesota",
+    "position": "INF",
+    "hometown": "Antioch",
+    "club": "Illinois Chill",
+    "aliases": [],
+    "active": true
+  },
+  {
+    "name": "Reese Rourke",
+    "class": 2026,
+    "school": "NC State",
+    "position": "SS",
+    "hometown": "New Lenox",
+    "club": "Beverly Bandits",
+    "aliases": [],
+    "active": true
+  },
+  {
+    "name": "Molly Southall",
+    "class": 2026,
+    "school": "NC State",
+    "position": "OF/1B",
+    "hometown": "Wilmington",
+    "club": "Louisville Lady Sluggers",
+    "aliases": [],
+    "active": true
+  },
+  {
+    "name": "Cassidy Jagielski",
+    "class": 2026,
+    "school": "Notre Dame",
+    "position": "3B/OF",
+    "hometown": "Frankfort",
+    "club": "Beverly Bandits",
+    "aliases": [],
+    "active": true
+  },
+  {
+    "name": "Abby Zawadzki",
+    "class": 2026,
+    "school": "Ohio State",
+    "position": "RHP/IF",
+    "hometown": "St. Charles",
+    "club": "Silver Hawks",
+    "aliases": [],
+    "active": true,
+    "note": "On3 shows signed with Ohio State; D1Softball still lists Ole Miss"
+  },
+  {
+    "name": "Jaelynn Anthony",
+    "class": 2026,
+    "school": "Purdue",
+    "position": "RHP/SS",
+    "hometown": "Oswego",
+    "club": "Wasco Diamonds",
+    "aliases": [],
+    "active": true
+  },
+  {
+    "name": "Taryn Ford",
+    "class": 2026,
+    "school": "Wichita State",
+    "position": "RHP/UT",
+    "hometown": "Carterville",
+    "club": "Louisville Lady Sluggers",
+    "aliases": [],
+    "active": true
+  },
+  {
+    "name": "Morgan Reczkiewicz",
+    "class": 2026,
+    "school": "Central Connecticut State",
+    "position": "C/IF",
+    "hometown": "Oak Forest",
+    "club": "Chicago Cheetahs",
+    "aliases": [],
+    "active": true
+  },
+  {
+    "name": "Sara Finn",
+    "class": 2026,
+    "school": "Creighton",
+    "position": "C/IF",
+    "hometown": "Peoria",
+    "club": "Peoria Sluggers",
+    "aliases": [],
+    "active": true
+  },
+  {
+    "name": "Sawyer Drury",
+    "class": 2026,
+    "school": "Creighton",
+    "position": "RHP/UT",
+    "hometown": "Brimfield",
+    "club": "Peoria Sluggers",
+    "aliases": [],
+    "active": true
+  },
+  {
+    "name": "Zoey Whittaker",
+    "class": 2026,
+    "school": "DePaul",
+    "position": "C/3B",
+    "hometown": "Downs",
+    "club": "Beverly Bandits",
+    "aliases": [],
+    "active": true
+  },
+  {
+    "name": "Ella Slager",
+    "class": 2026,
+    "school": "DePaul",
+    "position": "OF",
+    "hometown": "Frankfort",
+    "club": "Beverly Bandits",
+    "aliases": [],
+    "active": true
+  },
+  {
+    "name": "Aubery Vogel",
+    "class": 2026,
+    "school": "Eastern Illinois",
+    "position": "SS",
+    "hometown": "Petersburg",
+    "club": "TBSA Wahoos",
+    "aliases": [],
+    "active": true
+  },
+  {
+    "name": "Kayla Kersting",
+    "class": 2026,
+    "school": "Iowa",
+    "position": "3B/C",
+    "hometown": "Yorkville",
+    "club": "Iowa Premier",
+    "aliases": [],
+    "active": true
+  },
+  {
+    "name": "Lydia Hammond",
+    "class": 2026,
+    "school": "Loyola Chicago",
+    "position": "RHP/OF",
+    "hometown": "Bradley",
+    "club": "Illinois Chill",
+    "aliases": [],
+    "active": true
+  },
+  {
+    "name": "Irie Lohrenz",
+    "class": 2026,
+    "school": "Miami (OH)",
+    "position": "RHP",
+    "hometown": "Chatham",
+    "club": "Tennessee Mojo",
+    "aliases": [],
+    "active": true
+  },
+  {
+    "name": "Michaela Power",
+    "class": 2026,
+    "school": "Northern Illinois",
+    "position": "RHP/3B",
+    "hometown": "Chicago",
+    "club": "Sparks Fastpitch",
+    "aliases": [],
+    "active": true
+  },
+  {
+    "name": "Addison Rotz",
+    "class": 2026,
+    "school": "Northern Iowa",
+    "position": "IF/OF",
+    "hometown": "Mount Zion",
+    "club": "Illinois Force",
+    "aliases": [],
+    "active": true
+  },
+  {
+    "name": "Ryleigh Kiel",
+    "class": 2026,
+    "school": "Penn State",
+    "position": "OF/IF",
+    "hometown": "Chatham",
+    "club": "Beverly Bandits",
+    "aliases": [],
+    "active": true
+  },
+  {
+    "name": "Maddie Henry",
+    "class": 2026,
+    "school": "Penn State",
+    "position": "IF/C",
+    "hometown": "Frankfort",
+    "club": "Illinois Chill",
+    "aliases": [],
+    "active": true
+  },
+  {
+    "name": "Vanessa Kates",
+    "class": 2026,
+    "school": "Seton Hall",
+    "position": "1B/3B/C",
+    "hometown": "Bedford Park",
+    "club": "Sparks",
+    "aliases": [],
+    "active": true
+  },
+  {
+    "name": "Carrigan Rich",
+    "class": 2026,
+    "school": "South Dakota",
+    "position": "RHP/OF",
+    "hometown": "St. Charles",
+    "club": "Wasco Diamonds",
+    "aliases": [],
+    "active": true
+  },
+  {
+    "name": "Halle Kitley",
+    "class": 2026,
+    "school": "Southern Indiana",
+    "position": "LHP/OF",
+    "hometown": "Flora",
+    "club": "KB Eagles",
+    "aliases": [],
+    "active": true
+  },
+  {
+    "name": "Kieley Tomas",
+    "class": 2026,
+    "school": "St. Thomas",
+    "position": "OF/UT",
+    "hometown": "Wauconda",
+    "club": "GTS",
+    "aliases": [],
+    "active": true
+  },
+  {
+    "name": "Savannah Gibbs",
+    "class": 2026,
+    "school": "UT Martin",
+    "position": "OF",
+    "hometown": "Carterville",
+    "club": "VA Unity",
+    "aliases": [],
+    "active": true
+  },
+  {
+    "name": "Molly Finn",
+    "class": 2026,
+    "school": "Valparaiso",
+    "position": "1B/3B",
+    "hometown": "New Lenox",
+    "club": "Genuwin Reign",
+    "aliases": [],
+    "active": true
+  },
+  {
+    "name": "Sutton Centoni",
+    "class": 2026,
+    "school": "Illinois",
+    "position": "RHP",
+    "hometown": "Dunlap",
+    "club": "Iowa Premier",
+    "aliases": [],
+    "active": true
+  },
+  {
+    "name": "Caidence Phillips",
+    "class": 2026,
+    "school": "Illinois",
+    "position": "RHP",
+    "hometown": "Carterville",
+    "club": "Iowa Premier",
+    "aliases": [],
+    "active": true
+  },
+  {
+    "name": "Addison Lucht",
+    "class": 2026,
+    "school": "Northwestern",
+    "position": "",
+    "hometown": "Cissna Park",
+    "club": "",
+    "aliases": [],
+    "active": true
+  },
+  {
+    "name": "Hailey Lucas",
+    "class": 2025,
+    "school": "Ole Miss",
+    "position": "",
+    "hometown": "Palatine",
+    "club": "",
+    "aliases": [],
+    "active": true,
+    "past_schools": {
+      "2026": "Southern Illinois"
+    }
+  },
+  {
+    "name": "Bella Dimitrijevic",
+    "class": 2025,
+    "school": "Florida State",
+    "position": "RHP",
+    "hometown": "Mokena",
+    "club": "Illinois Chill Gold",
+    "aliases": [
+      "Lisabella Dimitrijevic"
+    ],
+    "active": true
+  },
+  {
+    "name": "MaTaia Lawson",
+    "class": 2025,
+    "school": "Texas",
+    "position": "INF",
+    "hometown": "Tinley Park",
+    "club": "Iowa Premier",
+    "aliases": [],
+    "active": true
+  },
+  {
+    "name": "Gabi Novickas",
+    "class": 2025,
+    "school": "Georgia",
+    "position": "INF",
+    "hometown": "Chicago",
+    "club": "Beverly Bandits",
+    "aliases": [
+      "Gabriella Novickas"
+    ],
+    "active": true
+  },
+  {
+    "name": "Tru Medina",
+    "class": 2025,
+    "school": "Northwestern",
+    "position": "IF",
+    "hometown": "Hanover Park",
+    "club": "",
+    "aliases": [],
+    "active": true
+  },
+  {
+    "name": "Addyson O'Dell",
+    "class": 2025,
+    "school": "Louisville",
+    "position": "C/UTL",
+    "hometown": "Newton",
+    "club": "Beverly Bandits",
+    "aliases": [
+      "Addy O'Dell"
+    ],
+    "active": true
+  },
+  {
+    "name": "Kaidance Till",
+    "class": 2025,
+    "school": "Louisville",
+    "position": "INF",
+    "hometown": "Germantown Hills",
+    "club": "Tennessee Mojo",
+    "aliases": [],
+    "active": true,
+    "past_schools": {
+      "2026": "Ole Miss"
+    },
+    "note": "Redshirted at Ole Miss in 2026; transferred to Louisville"
+  },
+  {
+    "name": "Elena Krause",
+    "class": 2025,
+    "school": "Stanford",
+    "position": "RHP/UTL",
+    "hometown": "Pontiac",
+    "club": "Beverly Bandits",
+    "aliases": [],
+    "active": true
+  },
+  {
+    "name": "Kylee Jensen",
+    "class": 2025,
+    "school": "Northwestern",
+    "position": "C",
+    "hometown": "Marengo",
+    "club": "Illinois Chill Gold",
+    "aliases": [],
+    "active": true
+  },
+  {
+    "name": "Kiyah Chavez",
+    "class": 2025,
+    "school": "Iowa",
+    "position": "C",
+    "hometown": "Oswego",
+    "club": "Sparks Premier",
+    "aliases": [],
+    "active": true
+  },
+  {
+    "name": "Breanna Hanik",
+    "class": 2025,
+    "school": "Penn State",
+    "position": "OF",
+    "hometown": "Chicago",
+    "club": "Beverly Bandits",
+    "aliases": [],
+    "active": true
+  },
+  {
+    "name": "Sara Tarr",
+    "class": 2025,
+    "school": "Ohio State",
+    "position": "UTL",
+    "hometown": "North Aurora",
+    "club": "Silver Hawks",
+    "aliases": [],
+    "active": true
+  },
+  {
+    "name": "Kelcie McGraw",
+    "class": 2025,
+    "school": "Colgate",
+    "position": "RHP/UT",
+    "hometown": "Lockport",
+    "club": "Chicago Cheetahs",
+    "aliases": [],
+    "active": true
+  },
+  {
+    "name": "Sidney Donaldson",
+    "class": 2025,
+    "school": "Eastern Illinois",
+    "position": "INF",
+    "hometown": "Effingham",
+    "club": "Z20 Bombers",
+    "aliases": [],
+    "active": true
+  },
+  {
+    "name": "Ashlynn Durkin",
+    "class": 2025,
+    "school": "Illinois",
+    "position": "RHP",
+    "hometown": "Downers Grove",
+    "club": "Sparks Premier",
+    "aliases": [],
+    "active": true,
+    "past_schools": {
+      "2026": "Florida Atlantic"
+    },
+    "note": "Freshman season at Florida Atlantic; transferred to Illinois"
+  },
+  {
+    "name": "Claire Connelly",
+    "class": 2025,
+    "school": "Indiana State",
+    "position": "OF/1B",
+    "hometown": "Mundelein",
+    "club": "GTS",
+    "aliases": [],
+    "active": true
+  },
+  {
+    "name": "Jalese Hays",
+    "class": 2025,
+    "school": "Lindenwood",
+    "position": "RHP/3B",
+    "hometown": "New Lenox",
+    "club": "Extreme Elite",
+    "aliases": [],
+    "active": true
+  },
+  {
+    "name": "Mackenzie Patterson",
+    "class": 2025,
+    "school": "Loyola Chicago",
+    "position": "OF/1B",
+    "hometown": "St. Charles",
+    "club": "Silver Hawks",
+    "aliases": [],
+    "active": true
+  },
+  {
+    "name": "Skylar Skinner",
+    "class": 2025,
+    "school": "Maryland-Eastern Shore",
+    "position": "IF/UT",
+    "hometown": "Flossmoor",
+    "club": "Chicago Cheetahs",
+    "aliases": [],
+    "active": true
+  },
+  {
+    "name": "Jamie Saran",
+    "class": 2025,
+    "school": "Northern Illinois",
+    "position": "1B/C",
+    "hometown": "Naperville",
+    "club": "New Lenox Lightning",
+    "aliases": [],
+    "active": true
+  },
+  {
+    "name": "Aubrey Jepson",
+    "class": 2025,
+    "school": "Stony Brook",
+    "position": "RHP/1B",
+    "hometown": "Vernon Hills",
+    "club": "Chicago Cheetahs",
+    "aliases": [
+      "Audrey Jepson"
+    ],
+    "active": true
+  },
+  {
+    "name": "Liliana Janeczko",
+    "class": 2025,
+    "school": "Western Michigan",
+    "position": "C/UT",
+    "hometown": "Homer Glen",
+    "club": "Chicago Cheetahs",
+    "aliases": [],
+    "active": true
+  },
+  {
+    "name": "Bella Duncan",
+    "class": 2025,
+    "school": "Western Michigan",
+    "position": "RHP/1B",
+    "hometown": "Morrison",
+    "club": "Unity",
+    "aliases": [],
+    "active": true
+  },
+  {
+    "name": "Gianna Hillegonds",
+    "class": 2025,
+    "school": "Bradley",
+    "position": "RHP",
+    "hometown": "Chicago",
+    "club": "Beverly Bandits",
+    "aliases": [],
+    "active": true
+  },
+  {
+    "name": "Ava Drehs",
+    "class": 2025,
+    "school": "Creighton",
+    "position": "RHP",
+    "hometown": "Naperville",
+    "club": "Sparks Premier",
+    "aliases": [],
+    "active": true
+  },
+  {
+    "name": "Reese Cullen",
+    "class": 2025,
+    "school": "Ohio State",
+    "position": "INF/C",
+    "hometown": "Barrington",
+    "club": "Illinois Chill Gold",
+    "aliases": [],
+    "active": true
+  },
+  {
+    "name": "Anna Kiel",
+    "class": 2025,
+    "school": "Loyola Chicago",
+    "position": "LHP/UTL",
+    "hometown": "South Elgin",
+    "club": "New Lenox Lightning",
+    "aliases": [],
+    "active": true
+  },
+  {
+    "name": "Ava Falcone",
+    "class": 2025,
+    "school": "Northern Illinois",
+    "position": "UTL",
+    "hometown": "Elk Grove Village",
+    "club": "Extreme Elite National",
+    "aliases": [],
+    "active": true
+  },
+  {
+    "name": "Megan Piotrowski",
+    "class": 2025,
+    "school": "Loyola Chicago",
+    "position": "OF",
+    "hometown": "Tinley Park",
+    "club": "Sparks Premier",
+    "aliases": [],
+    "active": true
+  }
+]

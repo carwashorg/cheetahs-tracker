@@ -527,10 +527,14 @@ def render(season: int, settings: dict, log: list[str]) -> None:
         **next_updates(settings, now_ct),
         "cards": cards, "boards": boards, "board_groups": board_groups, "boards_count": len(rows), "team_cards": team_cards,
         "this_week": strip, "week_label": f"{mon.strftime('%b %-d')} – {sun.strftime('%b %-d')}",
-        "news": news_data["items"][: settings.get("news_max_items", 50)],
+        "news": news_data["items"],  # the whole archive; the page shows 25 at a time
+        "news_page_size": settings.get("news_page_size", 25),
         "players_by_slug": {c["slug"]: c for c in cards}, "rpi": rpi_data, "tt_pick": tt_pick,
         "site_url": settings.get("site_url", ""), "fmt_avg": fmt_avg, "fmt_era": fmt_era, "fmt_int": fmt_int,
-        "legends": legend_cards(),
+        "legends": (legends := legend_cards()),
+        # Players grid: coach card(s) sit in alphabetical order with the players (not on leaderboards).
+        "grid": sorted([("player", c) for c in cards] + [("legend", lg) for lg in legends],
+                       key=lambda kv: (last_name(kv[1]["name"]), kv[1]["name"].lower())),
         "test_mode": bool(os.environ.get("AS_OF") or os.environ.get("SEASON")),
     }
 
@@ -556,6 +560,8 @@ def render(season: int, settings: dict, log: list[str]) -> None:
 
     (SITE / "index.html").write_text(env.get_template("index.html").render(**ctx, page="home", root=""))
     (SITE / "calendar.html").write_text(env.get_template("calendar.html").render(**ctx, page="calendar", root=""))
+    (SITE / "cheetahnooga.html").write_text(
+        env.get_template("cheetahnooga.html").render(**ctx, page="cheetahnooga", root=""))
     for t in team_cards:
         (SITE / "teams").mkdir(exist_ok=True)
         (SITE / "teams" / f"{t['slug']}.html").write_text(
@@ -570,6 +576,11 @@ def render(season: int, settings: dict, log: list[str]) -> None:
             env.get_template("player.html").render(**ctx, card=c, page="player", root="../",
                                                    team=next(t for t in team_cards if t["slug"] == c["team"])))
 
+    from . import illinois
+    il_rows = illinois.rows(season)
+    (SITE / "illinois.html").write_text(env.get_template("illinois.html").render(
+        **ctx, rows=il_rows, page="illinois", root=""))
+
     seq_path = DATA / "calendar-sequence.json"
     seq_store = load_json(seq_path, {})
     write_ics(SITE / "calendar" / "all.ics", "Cheetahs Alumni — all games", all_games, players_by_team,
@@ -580,5 +591,7 @@ def render(season: int, settings: dict, log: list[str]) -> None:
     if not ctx["test_mode"]:
         save_json(seq_path, seq_store)
     (SITE / ".nojekyll").write_text("")
+    log.append(f"site: Illinois Players page with {len(il_rows)} players, "
+               f"{sum(1 for r in il_rows if r['rec'])} with stats")
     log.append(f"site: built {len(cards)} player cards, {len(team_cards)} team cards, "
                f"{len(ctx['news'])} news items, {len(all_games)} games in calendars")

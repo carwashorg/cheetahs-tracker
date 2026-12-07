@@ -50,15 +50,8 @@
 
 <section id="players" aria-labelledby="players-h">
   <h2 id="players-h" class="section-h">Players</h2>
-  <div class="pgrid">{% for c in cards %}{{ player_card(c, root) }}{% endfor %}</div>
+  <div class="pgrid">{% for kind, c in grid %}{% if kind == "legend" %}{{ legend_card(c, root) }}{% else %}{{ player_card(c, root) }}{% endif %}{% endfor %}</div>
 </section>
-
-{% if legends %}
-<section id="coach" aria-labelledby="coach-h">
-  <h2 id="coach-h" class="section-h">Where it started <span>The coach's college career</span></h2>
-  <div class="pgrid">{% for lg in legends %}{{ legend_card(lg, root) }}{% endfor %}</div>
-</section>
-{% endif %}
 
 <section id="teams" aria-labelledby="teams-h">
   <h2 id="teams-h" class="section-h">Teams</h2>
@@ -99,7 +92,7 @@
     {% for c in cards %}<button type="button" class="chip" data-filter="{{ c.slug }}">{{ c.name.split()[0] }}</button>{% endfor %}
   </div>
   {% if news %}
-  <ol class="feed" tabindex="0" aria-label="News items">
+  <ol class="feed" tabindex="0" aria-label="News items" data-page="{{ news_page_size }}">
     {% for n in news %}
     <li class="feed__item" data-players="{{ n.players|join(' ') }}"{% if n.honor %} data-tt="in the news: {{ n.title }}"{% endif %}>
       <p class="feed__tags">{% for s in n.players %}{% set pc = players_by_slug.get(s) %}{% if pc %}<span class="tag" style="--c1: {{ pc.colors[0] }}">{{ pc.name }}</span>{% endif %}{% endfor %}</p>
@@ -109,6 +102,7 @@
     </li>
     {% endfor %}
   </ol>
+  <button type="button" class="more-btn" hidden>Load more</button>
   {% else %}<p class="empty">No news yet.</p>{% endif %}
 </section>
 

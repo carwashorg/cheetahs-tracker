@@ -273,7 +273,10 @@
     "rss": [],
     "rpi": false,
     "home_city": "Waco",
-    "abbr": "MCC"
+    "abbr": "MCC",
+    "site_names": [
+      "McLennan"
+    ]
   },
   "Rock Valley": {
     "slug": "rock-valley",
@@ -331,6 +334,9 @@
       "https://parksiderangers.com/rss?path=softball"
     ],
     "rpi": false,
-    "home_city": "Kenosha"
+    "home_city": "Kenosha",
+    "site_names": [
+      "Parkside"
+    ]
   }
 }

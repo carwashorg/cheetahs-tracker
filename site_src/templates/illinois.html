@@ -1,0 +1,57 @@
+{% extends "base.html" %}
+{% block title %}Illinois Players · {{ settings.site_title }}{% endblock %}
+{% block main %}
+<section class="il">
+  <h1 class="section-h">Illinois Players <span>D1 players from Illinois, classes of 2025 and 2026</span></h1>
+  <p class="muted">Click a name to open her college roster page. Click a column heading to sort. Freshmen in the class of 2026 start playing in spring 2027, so their stats fill in once the season begins.</p>
+  <div class="il-sort" role="group" aria-label="Sort by">
+    Sort by:
+    <button type="button" class="chip is-on" data-sort="player">Player</button>
+    <button type="button" class="chip" data-sort="college">College</button>
+    <button type="button" class="chip" data-sort="class">Class</button>
+  </div>
+  <div class="tablewrap">
+    <table class="stats il-table" data-il-table>
+      <thead>
+        <tr>
+          <th scope="col" class="il-name"><button type="button" data-sort="player">Player</button></th>
+          <th scope="col" class="il-left"><button type="button" data-sort="college">College</button></th>
+          <th scope="col"><button type="button" data-sort="class">Class</button></th>
+          <th scope="col" title="Batting average">BA</th>
+          <th scope="col" title="On-base percentage">OBP</th>
+          <th scope="col" title="Slugging percentage">SLG</th>
+          <th scope="col" title="Home runs">HR</th>
+          <th scope="col" class="il-split" title="Innings pitched">IP</th>
+          <th scope="col" title="Earned run average">ERA</th>
+          <th scope="col" title="Walks plus hits per inning">WHIP</th>
+          <th scope="col" title="Strikeouts">K</th>
+        </tr>
+      </thead>
+      <tbody>
+      {% for r in rows %}
+        {% set h = r.rec.hitting if r.rec else none %}
+        {% set p = r.rec.pitching if r.rec else none %}
+        <tr data-player="{{ r.name.split()[-1]|lower }} {{ r.name|lower }}" data-college="{{ r.school|lower }}" data-class="{{ r.class }}">
+          <td class="il-name">
+            {% if r.link %}<a href="{{ r.link }}" target="_blank" rel="noopener">{{ r.name }}</a>{% else %}{{ r.name }}{% endif %}
+            <small>{% if r.position %}{{ r.position }} · {% endif %}{{ r.hometown }}{% if r.club %} · {{ r.club }}{% endif %}</small>
+            <small class="il-status">{{ r.status }}</small>
+          </td>
+          <td class="il-left">{{ r.school }}</td>
+          <td>{{ r.class }}</td>
+          <td>{{ h.BA|avg if h else "—" }}</td>
+          <td>{{ h.OBP|avg if h else "—" }}</td>
+          <td>{{ h.SLG|avg if h else "—" }}</td>
+          <td>{{ h.HR|int if h else "—" }}</td>
+          <td class="il-split">{{ p.IP if p else "—" }}</td>
+          <td>{{ p.ERA|era if p else "—" }}</td>
+          <td>{{ p.WHIP|era if p else "—" }}</td>
+          <td>{{ p.SO|int if p else "—" }}</td>
+        </tr>
+      {% endfor %}
+      </tbody>
+    </table>
+  </div>
+  <p class="muted small">Stats come from each school's athletics site or its conference site and update with the weekly refresh. A dash means no stats posted yet.</p>
+</section>
+{% endblock %}

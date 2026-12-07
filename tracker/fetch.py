@@ -2,7 +2,8 @@
 
 Every request the tracker makes goes through `get()`. It:
 - identifies itself with a clear user-agent,
-- waits about 2 seconds between requests to the same website,
+- waits about 2 seconds between requests to the same website (longer if the
+  site's robots.txt asks for a longer "crawl-delay"),
 - checks robots.txt and skips pages the site asks robots not to read,
 - caches responses on disk so re-runs don't hit sites again,
 - never tries to get around a login, paywall or CAPTCHA.
@@ -42,6 +43,7 @@ _session = requests.Session()
 _session.headers.update({"User-Agent": USER_AGENT, "Accept-Language": "en-US,en"})
 _last_request: dict[str, float] = {}
 _robots: dict[str, urllib.robotparser.RobotFileParser | None] = {}
+_crawl_delay: dict[str, float] = {}  # domain -> seconds the site asks robots to wait
 
 
 class FetchError(Exception):
@@ -63,7 +65,7 @@ def _domain(url: str) -> str:
 def _wait_turn(domain: str) -> None:
     last = _last_request.get(domain)
     if last is not None:
-        wait = DELAY_SECONDS - (time.monotonic() - last)
+        wait = max(DELAY_SECONDS, _crawl_delay.get(domain, 0)) - (time.monotonic() - last)
         if wait > 0:
             time.sleep(wait)
     _last_request[domain] = time.monotonic()
@@ -84,6 +86,13 @@ def _robots_allows(url: str) -> bool:
         except requests.RequestException:
             parser = None
         _robots[base] = parser
+        if parser is not None:
+            try:
+                delay = parser.crawl_delay(USER_AGENT)
+            except Exception:  # noqa: BLE001 - odd robots.txt; keep the default
+                delay = None
+            if delay:
+                _crawl_delay[parts.netloc.lower()] = min(float(delay), 30.0)
     parser = _robots[base]
     return True if parser is None else parser.can_fetch(USER_AGENT, url)
 

@@ -2,8 +2,12 @@
 
 Order (SPEC 3b):
   1. School athletics schedule page (Sidearm nextgen page data, or the schedule table)
-  2. The same site's alternate schedule view (text-only / print / grid table)
+  2. The same site's alternate schedule view (grid table, or the other season label)
   3. Keep the last good schedule on file (the build log says so)
+
+Every page must show the right school (see wrong_school). Sidearm "nextgen" sites'
+text-only view (/schedule/text/<season>) is not used: in Dec 2026 it served other
+schools' schedules (Akron's showed Kansas, Mississippi State and USC Upstate).
 """
 
 from __future__ import annotations
@@ -349,9 +353,7 @@ def schedule_urls(school: dict, season: int) -> list[tuple[str, str]]:
     urls = [("School athletics schedule page", main)]
     if school.get("schedule_url_alt"):  # e.g. a site that labels seasons "2027" some years, "2026-27" others
         urls.append(("School schedule page (other season label)", school["schedule_url_alt"].format(**season_fmt(season))))
-    if school.get("platform") == "sidearm-nextgen":
-        urls.append(("School text-only schedule", main.rstrip("/").rsplit("/", 1)[0] + f"/text/{season}"))
-    elif school.get("platform") == "sidearm-classic":
+    if school.get("platform") == "sidearm-classic":
         urls.append(("School schedule grid view", main.split("?")[0] + "?grid=true"))
     return urls
 
@@ -372,6 +374,32 @@ def _wrong_season(html: str, games: list[dict], season: int, school: dict | None
     return None
 
 
+def school_names(school_name: str, school: dict) -> list[str]:
+    """Names a school's own pages use in their title, e.g. "University of Akron Athletics"."""
+    return [n for n in [school_name, school.get("nickname", "")] + list(school.get("site_names", [])) if n]
+
+
+def home_mismatch(games: list[dict], school: dict) -> str | None:
+    """A schedule whose home games are played somewhere else belongs to another school."""
+    homes = [g["location"] for g in games or [] if g.get("home_away") == "home" and (g.get("location") or "").strip()]
+    if len(homes) < 3:
+        return None  # too few home games with a location to tell (some sites leave it blank)
+    ok = sum(1 for loc in homes if is_home_site(school, loc))
+    if ok * 2 < len(homes):
+        top = max(set(homes), key=homes.count)
+        return f"home games are in {top}, not {school.get('home_city')}, so it is another school's schedule"
+    return None
+
+
+def wrong_school(html: str, games: list[dict], school_name: str, school: dict) -> str | None:
+    """Refuse a page that is really another school's schedule."""
+    m = re.search(r"<title>(.*?)</title>", html or "", re.S | re.I)
+    title = " ".join(m.group(1).split()) if m else ""
+    if title and not any(n.lower() in title.lower() for n in school_names(school_name, school)):
+        return f'page title "{title[:80]}" does not name {school_name}'
+    return home_mismatch(games, school)
+
+
 def team_schedule(school_name: str, school: dict, season: int, log: list[str]) -> dict:
     slug = school["slug"]
     for label, url in schedule_urls(school, season):
@@ -383,7 +411,8 @@ def team_schedule(school_name: str, school: dict, season: int, log: list[str]) -
         games = parse_nextgen(page.text, school, slug, season, page.url) \
             or parse_presto(page.text, school, slug, season, page.url) \
             or parse_table(page.text, school, slug, season, page.url)
-        wrong = _wrong_season(page.text, games, season, school) if games else None
+        wrong = (_wrong_season(page.text, games, season, school)
+                 or wrong_school(page.text, games, school_name, school)) if games else None
         if games and wrong:
             log.append(f"schedule {school_name} {season}: {label} skipped, {wrong} ({url})")
             continue

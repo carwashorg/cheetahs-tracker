@@ -58,6 +58,8 @@ What the other lines mean:
 - **aliases**: other spellings the school uses, such as `["Chiqui Vazquez"]`. Use `[]` if there are none.
 - **active**: `true` shows her. `false` hides her but keeps her history.
 - **photo**: optional. A photo kept in this repository, for a player whose school hasn't posted a roster photo. Put the image in `site_src/static/photos/` and set `"photo": "static/photos/her-name.jpg"`. Makayla Van Dinther has one. The official roster photo replaces it as soon as the school posts one.
+- **throwbacks**: optional. Childhood or travel-ball photos that open when someone taps her card photo (a 📷 next to her name marks cards that have them, and opens them too). Put each image in `site_src/static/throwbacks/` and list them in order, with an optional caption:
+  `"throwbacks": [{"photo": "static/throwbacks/her-name-1.jpg", "caption": "10U, first season pitching"}]`. With more than one, the gallery gets arrows. Ask the player's family before adding photos of her.
 - **overrides**: optional. It fixes a roster detail the school's website has wrong. Sammy Lehnherr has one: Akron's site still shows its 2026 roster, so her class is set to Sophomore. It stops applying once Akron posts its 2027 roster.
 
 **A player at a new school:** the school also needs a block in `data/schools.json` with its website links. That takes some technical setup. Ask whoever maintains the code, or open an issue on GitHub.
@@ -78,13 +80,13 @@ After a refresh, open [`reports/roster-check.md`](reports/roster-check.md). Each
 | Data | First choice | Backup |
 |---|---|---|
 | Stats | The school's athletics website | The conference website's stats tables |
-| Schedules and scores | The school's schedule page | The same school's text-only or grid schedule |
-| News | School and conference news feeds and news pages | — |
+| Schedules and scores | The school's schedule page | The same school's grid schedule (some sites only) |
+| News | School and conference news feeds and news pages | Then four national softball outlets: Softball America, D1Softball, Softball on SI and ESPN (see "News" below) |
 | Rankings | NCAA.com official RPI | WarrenNolan.com RPI; before the NCAA releases RPI (mid-March), the national top-25 poll from NCAA.com |
 | Photos | The school's official roster page | Initials |
 | Team X (Twitter) link | The X link the school posts on its own softball pages | None, or add one by hand (below) |
 
-The tracker is a polite visitor. It names itself, waits 2 seconds between pages on the same site, follows each site's robots rules, and never gets around logins, paywalls or "are you a robot" checks. If every source is blocked, the site keeps the last good data and shows its "as of" date.
+The tracker is a polite visitor. It names itself, waits 2 seconds between pages on the same site (longer if the site asks, like D1Softball's 10 seconds), follows each site's robots rules, and never gets around logins, paywalls or "are you a robot" checks. If every source is blocked, the site keeps the last good data and shows its "as of" date.
 
 Known limits:
 
@@ -96,13 +98,28 @@ Known limits:
   - To add a junior college, copy the McLennan or Rock Valley entry in `data/schools.json` and keep `"junior_college": true` and `"rpi": false`.
   - McLennan's site now shows automated readers an "are you a robot" check, and the tracker never gets around those. The site has McLennan's roster and 2027 schedule from Dec 5, 2026, when the site let the tracker in. Updates resume by themselves if McLennan lifts the check. Until then, the build log says "asked for a robot check," and the team keeps its last good copy.
 
-- **Google News isn't used.** Google's robots rules ask automated readers to stay out of its news search. News comes from school and conference sites instead.
+- **Google News isn't used.** Google's robots rules ask automated readers to stay out of its news search. News comes from school, conference and national softball sites instead.
 - **NCAA's stats site** (stats.ncaa.org) blocks automated readers, so it can't be a backup.
 - **X (Twitter) is a link, not a feed.** X charges for its API and blocks automated readers, so the site doesn't show posts from X. Each team card has a "Follow on X" link to the team's official softball account, but only when the school links that account on its own softball pages. That way the site never guesses a handle. To add or fix one, put `"x_handle": "PennSoftball"` (for example) under the school in [`data/schools.json`](data/schools.json). That always wins.
 - **Home or neutral?** A "vs." game in the school's home city is a home game. If a team plays home games somewhere else, list the place under `home_venues` for that school in `data/schools.json`. Northwestern has "Rosemont" because its 2026 home series were played at The Ballpark at Rosemont. Penn has "Penn Park".
 - **Conference records** show for teams whose schedule page marks conference games. That covers most schools. Georgia Tech's and Northwestern's pages don't mark them, so their conference record shows "—".
-- **Next season's schedule** shows as soon as a school posts it. If a school's page for the new season still shows last year's games, the site ignores that page rather than relabel old games.
-- **News summaries are written by the site** from facts (who, which school, which source). Article text is never copied. Only articles that name the player and mention softball, her school, team or conference are kept.
+- **Next season's schedule** shows as soon as a school posts it. If a school's page for the new season still shows last year's games, the site ignores that page rather than relabel old games. It also checks that the page really is that school's: the page title must name the school, and its home games must be in the school's home town (or a listed home park). A page that fails is skipped, and so is a saved copy that fails. Sidearm's "text-only" schedule pages aren't used at all, because in December 2026 they sometimes showed a different school's schedule (Akron's showed Kansas's).
+- **News summaries are written by the site** from facts (who, which school, which source). Article text is never copied. Only articles that name the player and mention softball, her school, team or conference are kept. On the national softball sites, where every page says "softball," the article must name her school, team or conference.
+
+## News
+
+Every weekly (and monthly) refresh checks, in this order: school news feeds and pages, conference honors feeds, then the four national softball outlets:
+
+| Outlet | How the tracker reads it |
+|---|---|
+| Softball America (on3.com/softball) | It has no feed or search open to automated readers, so the tracker reads its softball page and checks each story for player names. Members-only (On3+) stories keep only the headline and link, with a summary from what anyone can see. If On3 ever shows an "are you a robot" check, this source is skipped and the build log says so. |
+| D1Softball | Its news feed, plus the feed of stories tagged with each player's name. Many stories are members-only: those show the headline and link, marked "Members-only article." D1Softball asks robots to wait 10 seconds between pages, so this part of the refresh takes a few minutes. |
+| Softball on SI | Its softball news feed. |
+| ESPN | ESPN's college softball news list and its site search, by player name. (The address espn.com/college-softball currently shows "page not found", so the tracker reads the list that feeds ESPN's own pages.) |
+
+**The archive keeps everything.** Every story ever found stays in [`data/news.json`](data/news.json). The News box shows the newest 25, with a **Load more** button for 25 more. The player buttons above it filter the list, also 25 at a time.
+
+**One-time backfill.** In December 2026 every source was searched back to November 1, 2025 (so National Signing Day is included), for every tracked player, including high school, travel ball and commitment news for the freshmen. For that search the tracker also read each national outlet's full archive for the year (Softball America's and SI's article lists, and D1Softball's site search). Stories from local papers found by a person searching the web (Daily Herald, Kane County Chronicle, The Record) were checked by hand and added too. To run the backfill again, open **Actions → News backfill (one-time) → Run workflow**, pick a start date and leave "sources" blank for all of them. It only adds stories; it never removes any.
 
 ## The fun parts
 
@@ -114,6 +131,7 @@ Known limits:
   - **Week:** 2+ home runs, or .500+ with at least 8 at-bats; a pitcher with 10+ innings and no more than 1 earned run.
   - **News:** a headline naming an honor (Player, Pitcher or Freshman of the Week or Year; All-American; All-Conference; no-hitter; perfect game; walk-off; grand slam; record).
   - Hover over or tap him to see why he showed up. There's also a tiny Tiny Tyson hiding in the page footer.
+- **Cheetahnooga highlights.** The "Built by Cheetah-nooga. IYKYK." link at the bottom of the home and Illinois Players pages opens the Cheetahnooga page. Press the big "Watch Cheetahnooga highlights" button and the highlights video plays right there, full width (it fits phones too). The video address is in [`site_src/templates/cheetahnooga.html`](site_src/templates/cheetahnooga.html) if it ever needs changing.
 - **Leaderboards** show the top 3 in each category. Offense: batting average, home runs, slugging, on-base percentage and stolen bases. Pitching: innings pitched, ERA, WHIP and strikeouts. A category with no numbers yet is hidden.
 - **No qualifying minimums:** everyone with stats counts on every board.
 - **Player cards** are in alphabetical order by last name.
@@ -138,4 +156,6 @@ This project uses only public web pages. It needs no passwords or keys, and none
 - `scripts/check_window.py full|schedule` is the season-date check. Use `PRETEND_DATE=2026-08-01` to test it. The Weekly refresh workflow's "pretend date" box does the same.
 - Code layout: `tracker/fetch.py` (polite cached fetching), `tracker/rosters.py`, `tracker/stats.py`, `tracker/schedule.py`, `tracker/news.py`, `tracker/rpi.py` (one module per data type, each with its source chain), `tracker/render.py` plus `site_src/` (templates, CSS, JS) for the website and calendar feeds.
 - Data files: `data/stats/<season>.json`, `data/schedules/<season>.json`, `data/news.json`, `data/rpi.json`, `data/history/<season>/<date>.json` (weekly snapshots used for "this week" lines), `data/calendar-sequence.json` (keeps calendar updates from creating duplicates).
-- Workflows: `refresh-weekly.yml`, `refresh-daily.yml`, `publish.yml` (republish when `main` changes), `roster-check.yml`, `test-build.yml` (runs on work branches only).
+- `python scripts/build.py --news-backfill 2025-12-01` searches every news source back to that date (add `--news-sources "school,D1Softball"` to limit it; names: `school`, `Softball America`, `D1Softball`, `Softball on SI`, `ESPN`).
+- Workflows: `refresh-weekly.yml`, `refresh-daily.yml`, `publish.yml` (republish when `main` changes), `roster-check.yml`, `site-check.yml` and `test-build.yml` (work branches only, see below), `news-backfill.yml` (run by hand).
+- Checks on work branches: every push gets the quick **Site check**, which rebuilds the site from the saved data in about a minute and reads no school sites. The slow **Test build** does a live 2026-season refresh of every school. It runs only when code or data that reads the school sites changes: `tracker/` (except `render.py` and `abbr.py`), `scripts/build.py`, `scripts/discover_rosters.py`, `data/players.json`, `data/schools.json`, `data/settings.json` or `requirements.txt`. Changes to the look of the site (templates, CSS, site JS, `render.py`) get only the quick check.

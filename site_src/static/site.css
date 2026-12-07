@@ -138,6 +138,8 @@ section { margin-top: 36px; }
 .chip.is-on { background: var(--gold); color: #111; border-color: var(--gold); }
 .feed { list-style: none; margin: 0; padding: 0 6px 0 0; max-height: 640px; overflow-y: auto; display: grid; gap: 10px; scrollbar-color: var(--line) transparent; }
 .feed--plain { max-height: none; }
+.more-btn { display: block; width: 100%; margin-top: 10px; padding: 10px 14px; border: 1px solid var(--line); border-radius: 12px; background: var(--panel); color: var(--text); font: inherit; font-weight: 600; cursor: pointer; }
+.more-btn:hover, .more-btn:focus-visible { border-color: var(--text); }
 .feed__item { position: relative; background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; }
 .feed__item h3 { margin: 4px 0; font-size: 1rem; line-height: 1.3; }
 .feed__item h3 a { color: var(--text); }
@@ -251,3 +253,52 @@ details { margin-top: 10px; } summary { cursor: pointer; color: var(--gold-2); f
   .tk a { padding: 10px 14px; }
   .ticker__label { padding: 0 10px; }
 }
+
+/* Illinois Players page */
+.il-sort { margin: 0 0 12px; color: var(--muted); font-size: .9rem; display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+.il-sort .chip { background: transparent; color: var(--gold-2); border: 1px solid var(--line); border-radius: 999px; padding: 4px 12px; font: inherit; cursor: pointer; }
+.il-sort .chip.is-on { background: var(--gold); color: #111; border-color: var(--gold); font-weight: 700; }
+.il-table th button { background: none; border: 0; color: inherit; font: inherit; cursor: pointer; padding: 0; text-decoration: underline dotted; }
+.il-table .il-name, .il-table .il-left { text-align: left; }
+.il-table .il-name a { font-weight: 600; }
+.il-table .il-name small { display: block; color: var(--muted); font-size: .75rem; }
+.il-table .il-status { font-style: italic; }
+.il-table .il-split { border-left: 2px solid var(--line); }
+.small { font-size: .8rem; }
+
+/* Cheetah-nooga grill (Easter egg, footer of the home and Illinois Players pages) */
+.egg-grill { white-space: nowrap; }
+.egg-grill img { height: 20px; width: auto; vertical-align: -5px; margin-right: 3px; opacity: .85; transition: transform .2s, opacity .2s; }
+.egg-grill:hover img, .egg-grill:focus img { opacity: 1; transform: rotate(-6deg); }
+
+.il [data-sort][data-dir="asc"]::after { content: " ▲"; font-size: .7em; }
+.il [data-sort][data-dir="desc"]::after { content: " ▼"; font-size: .7em; }
+
+/* Throwback photos */
+.pcard__photo--tb { border: 0; padding: 0; cursor: pointer; font: inherit; }
+.pcard__photo--tb:hover img, .pcard__photo--tb:focus-visible img { filter: brightness(1.08); }
+.tb { border: 0; border-radius: 14px; padding: 14px; background: var(--panel); color: inherit; max-width: min(92vw, 560px); width: 100%; }
+.tb::backdrop { background: rgba(0,0,0,.75); }
+.tb__title { margin: 0 32px 10px 0; font: 600 1.1rem var(--head); text-transform: uppercase; letter-spacing: .04em; }
+.tb__close { position: absolute; top: 10px; right: 10px; background: none; border: 0; color: inherit; font-size: 1.2rem; cursor: pointer; }
+.tb__slide { margin: 0; }
+.tb__slide img { display: block; width: 100%; max-height: 72vh; object-fit: contain; border-radius: 10px; background: #111; }
+.tb__slide figcaption { margin-top: 8px; color: var(--muted); font-size: .9rem; text-align: center; }
+.tb__nav { display: flex; justify-content: center; align-items: center; gap: 16px; margin-top: 10px; }
+.tb__nav button { background: none; border: 1px solid var(--line); color: inherit; border-radius: 999px; width: 36px; height: 36px; font-size: 1.3rem; cursor: pointer; }
+.pcard__photo--tb:focus:not(:focus-visible) { outline: none; }
+.tb-cam { background: none; border: 0; padding: 0 2px; font-size: .75em; line-height: 1; vertical-align: 3px; cursor: pointer; opacity: .8; transition: transform .2s, opacity .2s; }
+.tb-cam:hover, .tb-cam:focus-visible { opacity: 1; transform: rotate(-8deg) scale(1.1); }
+.tb-cam:focus:not(:focus-visible) { outline: none; }
+
+/* Cheetahnooga highlights page: the video loads only after the button is pressed */
+.hl { padding: 28px 0 48px; }
+.hl .section-h { align-items: center; flex-wrap: nowrap; }
+.hl__grill { height: 40px; width: auto; }
+.hl__lede { color: var(--muted); margin: 0 0 22px; }
+.hl__stage { position: relative; width: 100%; aspect-ratio: 16 / 9; border-radius: var(--radius); background: radial-gradient(circle at 50% 40%, var(--panel-2), var(--panel) 70%); border: 1px solid var(--line); display: flex; align-items: center; justify-content: center; overflow: hidden; }
+.hl__play { display: inline-flex; align-items: center; gap: 14px; background: var(--gold); color: #111; border: 0; border-radius: 999px; padding: 18px 34px; font: 700 clamp(1.1rem, 4vw, 1.8rem)/1.1 var(--head); text-transform: uppercase; letter-spacing: .04em; cursor: pointer; box-shadow: 0 10px 30px rgba(242,183,5,.25); transition: transform .15s, background .15s; max-width: calc(100% - 32px); }
+.hl__play:hover, .hl__play:focus-visible { background: var(--gold-2); transform: scale(1.04); }
+.hl__icon { font-size: 1.2em; line-height: 1; }
+.hl__stage iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+@media (max-width: 520px) { .hl__play { padding: 14px 22px; gap: 10px; } }

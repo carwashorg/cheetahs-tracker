@@ -1,0 +1,71 @@
+# One-time news backfill: searches every news source back to a start date and adds
+# what it finds to data/news.json (nothing is ever removed). It runs:
+#   - by hand from the Actions tab ("Run workflow"), on any branch, and
+#   - once on a work branch when this file changes, so results can be checked first.
+# It reads school and conference sites, which can only be reached from GitHub.
+name: News backfill (one-time)
+
+on:
+  workflow_dispatch:
+    inputs:
+      since:
+        description: "Search back to this date (YYYY-MM-DD)"
+        default: "2025-12-01"
+      sources:
+        description: 'Which sources: blank = all; or a list like school,Softball America'
+        required: false
+        default: ""
+  push:
+    branches: ["claude/**"]
+    paths: [".github/workflows/news-backfill.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: site-refresh
+  cancel-in-progress: false
+
+jobs:
+  backfill:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Search the news sources
+        continue-on-error: true   # whatever was found is still saved
+        env:
+          SINCE: ${{ inputs.since || '2025-12-01' }}
+          # On a work branch, the national outlets were already searched from the build
+          # machine, so only the school/conference sites and Softball America are read here.
+          SOURCES: ${{ github.event_name == 'push' && 'school,Softball America' || inputs.sources }}
+        run: |
+          if [ -n "$SOURCES" ]; then
+            python scripts/build.py --news-backfill "$SINCE" --news-sources "$SOURCES"
+          else
+            python scripts/build.py --news-backfill "$SINCE"
+          fi
+          cp reports/build-log.md /tmp/news-backfill-log.md
+          cat /tmp/news-backfill-log.md >> "$GITHUB_STEP_SUMMARY"
+      - name: Save results
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          cp data/news.json /tmp/found.json
+          for i in 1 2 3; do
+            # Another run may have saved news meanwhile: start from the latest copy and
+            # add this run's items to it, so nothing anyone found is lost.
+            git fetch -q origin "${GITHUB_REF_NAME}" && git reset -q --hard "origin/${GITHUB_REF_NAME}"
+            python scripts/merge_news.py /tmp/found.json
+            cp /tmp/news-backfill-log.md reports/news-backfill-log.md 2>/dev/null || true
+            git add data/news.json reports/news-backfill-log.md
+            git diff --cached --quiet && { echo "Nothing new."; exit 0; }
+            git commit -qm "News backfill since ${{ inputs.since || '2025-12-01' }}"
+            git push && break
+            sleep 10
+          done
