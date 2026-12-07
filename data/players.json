@@ -39,7 +39,13 @@
       "Georgia Tech softball",
       "Yellow Jackets"
     ],
-    "active": true
+    "active": true,
+    "throwbacks": [
+      {
+        "photo": "static/throwbacks/molly-mcanally-1.jpg",
+        "caption": ""
+      }
+    ]
   },
   {
     "name": "Hunter Lewis",
