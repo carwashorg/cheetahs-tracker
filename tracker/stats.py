@@ -92,12 +92,14 @@ def parse_nextgen(html: str) -> list[dict] | None:
 
     def entry(e):
         name = _nextgen_entry_name(e)
-        if (not re.search(r"[A-Za-z]", name) or e.get("isAFooterStat")
-                or name.lower() in ("totals", "opponents", "team")):
+        # A bare number is a jersey: a past player the site no longer has on its
+        # roster. Kept so tracker.illinois can name her from that season's roster.
+        if (not re.search(r"[A-Za-z]", name) and not re.fullmatch(r"\d{1,2}", name)) \
+                or e.get("isAFooterStat") or name.lower() in ("totals", "opponents", "team", "tm"):
             return None
         key = e.get("playerUrl") or name
         return players.setdefault(key, {"name": name, "url": e.get("playerUrl"),
-                                         "hitting": None, "pitching": None})
+                                         "hitting": None, "pitching": None, "nextgen": True})
 
     for e in hit_list:
         if not isinstance(e, dict) or (rec := entry(e)) is None:
@@ -142,12 +144,16 @@ _PITCH_COLS = {"era": "ERA", "whip": "WHIP", "w-l": "W-L", "w": "W", "l": "L", "
 def _clean_player_cell(cell) -> tuple[str, str | None]:
     a = cell.find("a", href=True)
     link = a["href"] if a else None
-    text = (a.get_text(" ", strip=True) if a else "") or cell.get_text(" ", strip=True)
-    # Sidearm classic repeats the name: 'Smith, Delaney 10 Smith, Delaney'
-    m = re.match(r"^(.+?)\s+\d{1,2}\s+\1$", text)
+    # Some Sidearm pages put the name in a link with no address (it opens a
+    # pop-up) next to a mobile-only button that repeats the jersey and name:
+    # '<a role="button">Saran, Jamie</a><button>3/03 Saran, Jamie</button>'.
+    named = a or cell.find("a")
+    text = (named.get_text(" ", strip=True) if named else "") or cell.get_text(" ", strip=True)
+    # Sidearm classic repeats the name: 'Smith, Delaney 10 Smith, Delaney' (or '3/03')
+    m = re.match(r"^(.+?)\s+\d{1,2}(?:/\d{1,2})?\s+\1$", text)
     if m:
         text = m.group(1)
-    text = re.sub(r"\s+\d{1,2}$", "", text)
+    text = re.sub(r"\s+\d{1,2}(?:/\d{1,2})?$", "", text)
     return text.strip(), link
 
 
@@ -186,6 +192,9 @@ def parse_tables(html: str, base_url: str) -> list[dict] | None:
             if len(cells) != len(headers):
                 continue
             name, link = _clean_player_cell(cells[pidx])
+            if not link:
+                bio = row.find("a", href=re.compile(r"/roster/"))
+                link = bio["href"] if bio else None
             if not name or normalize_name(name) in ("totals", "total", "opponents", "team"):
                 continue
             raw = {cols[h]: cells[i].get_text(" ", strip=True) for i, h in enumerate(headers) if h in cols}
