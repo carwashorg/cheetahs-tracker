@@ -106,6 +106,54 @@ def headline(rec: dict, role: str) -> list[dict]:
     return [{"label": a, "value": b, "raw": c, "kind": d} for a, b, c, d in pick]
 
 
+def _plural(n: int, one: str, many: str | None = None) -> str:
+    return f"{n} {one if n == 1 else (many or one + 's')}"
+
+
+def summary_line(name: str, rec: dict | None, role: str | None, season: int | None, final: bool) -> str | None:
+    """One plain sentence about a player's season, built only from her stats.
+    'Karina hit .188 with 20 stolen bases and 13 runs scored in 41 games in 2026.'"""
+    if not rec or not role or not season:
+        return None
+    first = name.split()[0]
+    when = f"in {season}" if final else f"so far in {season}"
+    h, p = rec.get("hitting") or {}, rec.get("pitching") or {}
+    i = lambda v: int(v or 0)
+    hit = None
+    if role in ("hitter", "two-way") and h:
+        extras = []
+        if i(h.get("HR")):
+            extras.append(_plural(i(h["HR"]), "home run"))
+        if i(h.get("RBI")):
+            extras.append(f"{i(h['RBI'])} RBI")
+        if i(h.get("SB")) >= 3:
+            extras.append(_plural(i(h["SB"]), "stolen base"))
+        if i(h.get("R")):
+            extras.append(_plural(i(h["R"]), "run scored", "runs scored"))
+        extras = extras[:2]
+        if i(h.get("AB")):
+            hit = f"hit {fmt_avg(h.get('BA'))}" + (f" with {' and '.join(extras)}" if extras else "")
+        else:
+            on = i(h.get("BB")) + i(h.get("HBP"))
+            hit = "reached base " + ("once" if on == 1 else _plural(on, "time")) if on else "got into the lineup"
+    pit = None
+    if role in ("pitcher", "two-way") and p and p.get("outs"):
+        ip = p.get("IP") or "0"
+        if role == "pitcher":
+            parts = [f"went {i(p.get('W'))}-{i(p.get('L'))} with a {fmt_era(p.get('ERA'))} ERA"]
+            k = _plural(i(p.get("SO")), "strikeout")
+            sv = f", {_plural(i(p.get('SV')), 'save')}" if i(p.get("SV")) else ""
+            pit = f"{parts[0]}{sv} and {k} in {ip} innings"
+        else:
+            pit = f"posted a {fmt_era(p.get('ERA'))} ERA with {_plural(i(p.get('SO')), 'strikeout')} in {ip} innings"
+    games = i(h.get("G")) or i(p.get("APP"))
+    in_games = f" in {_plural(games, 'game')}" if games and role == "hitter" else ""
+    body = ", and ".join(x for x in (hit, pit) if x)
+    if not body:
+        return None
+    return f"{first} {body}{in_games} {when}."
+
+
 def weekly_line(season: int, slug: str, as_of: date) -> dict | None:
     folder = DATA / "history" / str(season)
     if not folder.exists():
@@ -401,6 +449,7 @@ def render(season: int, settings: dict, log: list[str]) -> None:
             **p, "school_info": school, "colors": school.get("colors", ["#333", "#999"]),
             "role": role, "stats_season": shown_season if role else None, "stats_final": shown_season != season, "rec": rec,
             "headline": headline(rec, role) if role else [], "qualified": qualified,
+            "summary": summary_line(p["name"], rec, role, shown_season, shown_season != season),
             "freshman": not role and str(p.get("class_year", "")).lower().startswith("fr")
                         if school.get("junior_college") else not role,
             "no_stats_source": not role and school.get("junior_college"),
@@ -463,7 +512,11 @@ def render(season: int, settings: dict, log: list[str]) -> None:
         name = by_school_name.get(slug, slug)
         school = schools.get(name, {})
         games = games_for(slug)
+        form, form_season = sch.record([g for g in games if g["date"] <= as_of.isoformat()])["last10_results"], season
+        if not form:  # before opening day: how last season ended
+            form, form_season = sch.record(games_for(slug, prev_sched))["last10_results"], season - 1
         team_cards.append({
+            "form": form, "form_season": form_season, "form_final": form_season != season,
             "slug": slug, "name": name, "school": school, "colors": school.get("colors", ["#333", "#999"]),
             "x": (school.get("x_handle") or social.get(slug, {}).get("x") or "").lstrip("@") or None,
             "players": [c for c in cards if c["team"] == slug],

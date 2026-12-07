@@ -21,6 +21,15 @@
 </li>
 {%- endmacro %}
 
+{% macro form_strip(t) -%}
+{% if t.form %}
+<div class="form" aria-label="{% if t.form_final %}How {{ t.form_season }} ended{% else %}Last {{ t.form|length }} games{% endif %}, oldest first: {{ t.form|join(' ') }}">
+  <span class="form__label">{% if t.form_final %}How {{ t.form_season }} ended{% else %}Last {{ t.form|length }}{% endif %}</span>
+  <ol class="form__games" aria-hidden="true">{% for r in t.form %}<li class="form__g form__g--{{ r }}">{{ r }}</li>{% endfor %}</ol>
+</div>
+{% endif %}
+{%- endmacro %}
+
 {% macro player_card(c, root) -%}
 <article class="pcard{% if c.freshman %} pcard--fresh{% endif %}" id="p-{{ c.slug }}" data-player="{{ c.slug }}" style="--c1: {{ c.colors[0] }}; --c2: {{ c.colors[1] }}"{% if c.tiny_tyson %} data-tt="{{ c.tiny_tyson|join('; ') }}"{% endif %}>
   <div class="pcard__band"></div>
@@ -63,6 +72,7 @@
   <dl class="statline">
     {% for s in c.headline %}<div><dt>{{ s.label }}</dt><dd{% if s.raw is not none %} data-count="{{ s.raw }}" data-kind="{{ s.kind }}"{% endif %}>{{ s.value }}</dd></div>{% endfor %}
   </dl>
+  {% if c.summary %}<p class="pcard__summary">{{ c.summary }}</p>{% endif %}
   {% endif %}
   <div class="pcard__team">
     {% if c.record.games_played %}<span>{{ c.record.overall }}{% if c.record.conference %} ({{ c.record.conference }} conf){% endif %}</span>{% endif %}

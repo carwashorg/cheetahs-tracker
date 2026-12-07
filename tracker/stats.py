@@ -5,6 +5,9 @@ Order (SPEC 3a):
   2. Conference website team stats page (Sidearm conference sites)
   3. NCAA stats: stats.ncaa.org refuses automated requests (HTTP 403), so it is
      not used; the build log says so.
+  4. Fan site: collegesoftball.app (DiamondIQ), Division I only. It republishes
+     each school's official stats sheet, one page per player. Used only when the
+     school and conference sites both fail (South Carolina, for one).
 """
 
 from __future__ import annotations
@@ -327,6 +330,92 @@ def wmt_stats(page_html: str, season: int | None = None) -> tuple[list[dict], st
     return (players, chosen) if players else None
 
 
+# --- 4. collegesoftball.app (DiamondIQ), Division I only -------------------
+# Its team page (/team/<slug>) links every player; each player page shows a
+# "Hitting" and/or "Pitching" box headed "<season> · final" (or similar), made of
+# label/value cells. No key, no API; robots.txt allows readers.
+
+DIAMONDIQ = "https://collegesoftball.app"
+DIAMONDIQ_LABEL = "collegesoftball.app"
+_DIQ_HIT = {"G": "G", "GS": "GS", "PA": "PA", "AB": "AB", "R": "R", "H": "H", "2B": "2B", "3B": "3B",
+            "HR": "HR", "RBI": "RBI", "BB": "BB", "HBP": "HBP", "K": "SO", "SO": "SO", "SB": "SB",
+            "SF": "SF", "SAC": "SH", "SH": "SH"}
+_DIQ_PITCH = {"APP": "APP", "GS": "GS", "W": "W", "L": "L", "SV": "SV", "IP": "IP", "H": "H",
+              "ER": "ER", "BB": "BB", "K": "SO", "SO": "SO"}
+
+
+def diamondiq_roster(html: str) -> list[tuple[str, str]]:
+    """(name, player page URL) for every player linked from a DiamondIQ team page."""
+    soup = BeautifulSoup(html, "html.parser")
+    out, seen = [], set()
+    for a in soup.find_all("a", href=re.compile(r"^/player/[\w-]+$")):
+        spans = [s.get_text(" ", strip=True) for s in a.find_all("span")]
+        names = [t for t in spans if re.search(r"[A-Za-z]{2}", t) and not re.fullmatch(r"[A-Z/]{1,6}", t)]
+        name = names[0] if names else a.get_text(" ", strip=True)
+        if a["href"] not in seen and name:
+            seen.add(a["href"])
+            out.append((name, DIAMONDIQ + a["href"]))
+    return out
+
+
+def _diq_box(soup, title: str, season: int) -> dict | None:
+    for h in soup.find_all("h2"):
+        if h.get_text(" ", strip=True) != title:
+            continue
+        box = h.find_parent("section")
+        if box is None:
+            return None
+        sub = h.find_next_sibling()
+        label = sub.get_text(" ", strip=True) if sub else ""
+        if not re.match(rf"{season}\b", label):
+            return None  # another season's numbers: never relabel them
+        cells: dict[str, str] = {}
+        for cell in box.find_all("div", class_=re.compile(r"text-center")):
+            parts = cell.find_all("div", recursive=False)
+            if len(parts) == 2:
+                cells.setdefault(parts[0].get_text(strip=True).upper(), parts[1].get_text(strip=True))
+        return cells
+    return None
+
+
+def parse_diamondiq_player(html: str, season: int) -> dict | None:
+    soup = BeautifulSoup(html, "html.parser")
+    out = {"hitting": None, "pitching": None}
+    hit = _diq_box(soup, "Hitting", season)
+    if hit:
+        h = {out_k: num(hit.get(k), 0) for k, out_k in _DIQ_HIT.items() if k in hit}
+        h["G"], h["GS"] = num(hit.get("G")), num(hit.get("GS"))
+        h["PA"] = num(hit.get("PA"))
+        out["hitting"] = finish_hitting(h)  # rates recomputed from the totals
+    pitch = _diq_box(soup, "Pitching", season)
+    if pitch:
+        p = {out_k: num(pitch.get(k), 0) for k, out_k in _DIQ_PITCH.items() if k in pitch and k != "IP"}
+        p["APP"], p["GS"] = num(pitch.get("APP")), num(pitch.get("GS"))
+        p["IP"] = pitch.get("IP")
+        out["pitching"] = finish_pitching(p)
+    return out if (out["hitting"] or out["pitching"]) else None
+
+
+def diamondiq(school: dict, season: int, wanted: list[dict]) -> tuple[list[dict], str]:
+    slug = school.get("diamondiq_slug")
+    if not slug or school.get("rpi") is False:
+        raise fetch.FetchError("collegesoftball.app covers Division I only; no team page set for this school")
+    team_url = f"{DIAMONDIQ}/team/{slug}"
+    roster = diamondiq_roster(fetch.get(team_url).text)
+    if not roster:
+        raise fetch.FetchError(f"no players listed on {team_url}")
+    players = []
+    for name, url in roster:
+        if not any(name_forms(name) & player_names(w) for w in wanted):
+            continue  # only the tracked players' pages are read
+        found = parse_diamondiq_player(fetch.get(url).text, season)
+        if found:
+            players.append({"name": name, "url": url, "source_url": url, **found})
+    if not players:
+        raise fetch.FetchError(f"no {season} stats for a tracked player on {team_url}")
+    return players, team_url
+
+
 # --- sources --------------------------------------------------------------
 
 def school_site(school: dict, season: int) -> tuple[list[dict] | None, str]:
@@ -443,11 +532,14 @@ def _fixed(result, label, school, season, log):
 
 
 def team_stats(school_name: str, school: dict, season: int, log: list[str],
-               crosscheck: bool = False) -> dict:
-    """Returns {"players": [...], "source": label, "url": url} or {"error": ...}."""
+               crosscheck: bool = False, wanted: list[dict] | None = None) -> dict:
+    """Returns {"players": [...], "source": label, "url": url} or {"error": ...}.
+    `wanted` = the tracked players at this school (the fan-site source reads only their pages)."""
     chain = [("School athletics site",
               lambda: _fixed(school_site(school, season), f"stats {school_name}", school, season, log)),
              ("Conference website", lambda: conference_site(school_name, school, season))]
+    if school.get("diamondiq_slug") and school.get("rpi") is not False and wanted:
+        chain.append((DIAMONDIQ_LABEL, lambda: diamondiq(school, season, wanted)))
     result: dict = {"error": "all sources failed"}
     for label, fn in chain:
         try:

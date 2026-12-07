@@ -79,7 +79,7 @@ After a refresh, open [`reports/roster-check.md`](reports/roster-check.md). Each
 
 | Data | First choice | Backup |
 |---|---|---|
-| Stats | The school's athletics website | The conference website's stats tables |
+| Stats | The school's athletics website | The conference website's stats tables, then [collegesoftball.app](https://collegesoftball.app) (Division I only; see below) |
 | Schedules and scores | The school's schedule page | The same school's grid schedule (some sites only) |
 | News | School and conference news feeds and news pages | Then four national softball outlets: Softball America, D1Softball, Softball on SI and ESPN (see "News" below) |
 | Rankings | NCAA.com official RPI | WarrenNolan.com RPI; before the NCAA releases RPI (mid-March), the national top-25 poll from NCAA.com |
@@ -98,6 +98,7 @@ Known limits:
   - To add a junior college, copy the McLennan or Rock Valley entry in `data/schools.json` and keep `"junior_college": true` and `"rpi": false`.
   - McLennan's site now shows automated readers an "are you a robot" check, and the tracker never gets around those. The site has McLennan's roster and 2027 schedule from Dec 5, 2026, when the site let the tracker in. Updates resume by themselves if McLennan lifts the check. Until then, the build log says "asked for a robot check," and the team keeps its last good copy.
 
+- **collegesoftball.app is the last-resort stats backup.** It's an independent fan site that republishes every Division I school's official stats, one page per player. The tracker reads it only when both the school's site and the conference site fail (South Carolina's own stats page can't be read automatically, for example), and only the pages of our own players. It doesn't cover Division II or junior colleges, so it's never used for them. It doesn't need a key. A player card that got its numbers there says "Source: collegesoftball.app" and links to her page on that site. It only uses numbers labeled with the season being shown, so it never shows last year's numbers as this year's. To stop using it for a school, remove `diamondiq_slug` from that school in `data/schools.json`. To add it for a new D-I school, set `diamondiq_slug` to the end of the school's address on that site (UIC's page is collegesoftball.app/team/ill-chicago, so its slug is `ill-chicago`).
 - **Google News isn't used.** Google's robots rules ask automated readers to stay out of its news search. News comes from school, conference and national softball sites instead.
 - **NCAA's stats site** (stats.ncaa.org) blocks automated readers, so it can't be a backup.
 - **X (Twitter) is a link, not a feed.** X charges for its API and blocks automated readers, so the site doesn't show posts from X. Each team card has a "Follow on X" link to the team's official softball account, but only when the school links that account on its own softball pages. That way the site never guesses a handle. To add or fix one, put `"x_handle": "PennSoftball"` (for example) under the school in [`data/schools.json`](data/schools.json). That always wins.
@@ -135,6 +136,8 @@ Every weekly (and monthly) refresh checks, in this order: school news feeds and 
 - **Leaderboards** show the top 3 in each category. Offense: batting average, home runs, slugging, on-base percentage and stolen bases. Pitching: innings pitched, ERA, WHIP and strikeouts. A category with no numbers yet is hidden.
 - **No qualifying minimums:** everyone with stats counts on every board.
 - **Player cards** are in alphabetical order by last name.
+- **One-line season summary** on each player card that has stats, written from her numbers, like "Karina hit .188 with 20 stolen bases and 13 runs scored in 41 games in 2026." It picks her best counting stats (home runs, RBI, stolen bases, runs). Pitchers get record, ERA, strikeouts and innings. Two-way players get both.
+- **Last 10 strip** on each team card and team page: the last 10 results as green W and red L boxes, oldest on the left. Before opening day it shows how last season ended ("How 2026 ended") until the first game of the new season is final.
 
 ## Which season is shown
 

@@ -101,6 +101,7 @@ section { margin-top: 36px; }
 .statline div { background: var(--panel-2); border-radius: 10px; padding: 8px 6px; text-align: center; }
 .statline dt { font-size: .7rem; color: var(--muted); letter-spacing: .08em; }
 .statline dd { margin: 0; font: 700 1.35rem/1.1 var(--head); font-variant-numeric: tabular-nums; }
+.pcard__summary { margin: 10px 0 0; font-size: .9rem; line-height: 1.4; color: var(--text); }
 .pcard__team { margin-top: 12px; display: grid; gap: 2px; font-size: .82rem; color: var(--muted); }
 .pcard__more { margin-top: 10px; font-size: .85rem; font-weight: 600; }
 .debut { margin-top: 12px; padding: 12px; border-radius: 10px; background: linear-gradient(135deg, color-mix(in srgb, var(--c1) 35%, transparent), transparent 80%); border: 1px dashed color-mix(in srgb, var(--c2) 60%, var(--line)); }
@@ -127,6 +128,11 @@ section { margin-top: 36px; }
 .rec div { background: var(--panel-2); border-radius: 8px; padding: 4px 6px; text-align: center; }
 .rec dt { font-size: .62rem; color: var(--muted); text-transform: uppercase; letter-spacing: .06em; }
 .rec dd { margin: 0; white-space: nowrap; font: 600 .95rem var(--head); font-variant-numeric: tabular-nums; }
+.form { display: flex; align-items: center; flex-wrap: wrap; gap: 4px 8px; margin: 8px 0 0; }
+.form__label { font-size: .62rem; color: var(--muted); text-transform: uppercase; letter-spacing: .06em; }
+.form__games { display: flex; gap: 3px; list-style: none; margin: 0; padding: 0; }
+.form__g { width: 20px; height: 20px; border-radius: 5px; display: grid; place-items: center; font: 700 .68rem/1 var(--head); color: #111318; }
+.form__g--W { background: var(--win); } .form__g--L { background: var(--loss); } .form__g--T { background: var(--muted); }
 .tcard__links { margin: 12px 0 0; font-size: .9rem; }
 .tcard--page { margin-top: 10px; }
 .crumb { margin: 18px 0 0; }

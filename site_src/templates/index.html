@@ -1,5 +1,5 @@
 {% extends "base.html" %}
-{% from "macros.html" import player_card, game_line, logo, legend_card %}
+{% from "macros.html" import form_strip, player_card, game_line, logo, legend_card %}
 {% block main %}
 <section class="hero">
   {% if state == 'preseason' %}
@@ -73,6 +73,7 @@
         <div><dt>Last 10</dt><dd>{{ t.record.last10 }}</dd></div>
         <div><dt>Streak</dt><dd>{{ t.record.streak or '—' }}</dd></div>
       </dl>
+      {{ form_strip(t) }}
       <h4>This week</h4>
       {% if t.this_week %}<ol class="games">{% for g in t.this_week %}{{ game_line(g) }}{% endfor %}</ol>{% else %}<p class="empty">No games this week.</p>{% endif %}
       <h4>Last week</h4>
