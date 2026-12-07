@@ -1,6 +1,6 @@
 # Build log
 
-Started Sun Dec 6, 2026 7:30 AM CT, finished 9:01 AM CT. Mode: news-backfill. Season: 2027.
+Started Sun Dec 6, 2026 8:57 PM CT, finished 10:05 PM CT. Mode: news-backfill. Season: 2027.
 
 - mode news-backfill, season 2027
 - news South Carolina: read news page https://gamecocksonline.com/sports/softball/news/
@@ -29,17 +29,14 @@ Started Sun Dec 6, 2026 7:30 AM CT, finished 9:01 AM CT. Mode: news-backfill. Se
 - news UIC: read news page https://uicflames.com/sports/softball
 - news UIC: read news page https://uicflames.com/sports/softball/archives
 - news MVC: read conference RSS
-- news McLennan: read news page https://mclennanathletics.com/sports/sball/2026-27/releases
+- news McLennan: news page failed: mclennanathletics.com asked for a robot check, so it was not read (the site keeps its last good copy)
 - news Rock Valley: read RSS https://rvcsports.com/rss?path=softball
 - news Rock Valley: read news page https://rvcsports.com/sports/softball
 - news Rock Valley: read news page https://rvcsports.com/sports/softball/archives
 - news UW-Parkside: read RSS https://parksiderangers.com/rss?path=softball
 - news UW-Parkside: read news page https://parksiderangers.com/sports/softball
 - news UW-Parkside: read news page https://parksiderangers.com/sports/softball/archives
-- news Softball America: listing not read (https://www.on3.com/softball/news/page/2/ returned HTTP 404)
-- news Softball America: 31 listings, 31 new to check
-- news: article skipped (gopoly.com refused the request (HTTP 429))
-- news: article skipped (gopoly.com refused the request (HTTP 429))
-- news: article skipped (gopoly.com refused the request (HTTP 429))
-- news: 387 articles checked, 15 mention tracked players (Creighton Athletics: 2, Cal Poly Athletics: 10, Penn Athletics: 1, UIC Athletics: 1, Rock Valley Athletics: 1)
-- site: built 14 player cards, 11 team cards, 15 news items, 228 games in calendars
+- news Softball America: 551 listings, 551 new to check
+- news: 785 articles checked, 5 mention tracked players (Cal Poly Athletics: 1, Penn Athletics: 1, UIC Athletics: 1, Rock Valley Athletics: 1, Softball America: 1)
+- site: Illinois Players page with 64 players, 28 with stats
+- site: built 14 player cards, 11 team cards, 28 news items, 203 games in calendars
