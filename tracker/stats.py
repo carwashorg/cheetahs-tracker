@@ -10,11 +10,13 @@ Order (SPEC 3a):
 from __future__ import annotations
 
 import re
-from urllib.parse import urljoin
+from datetime import date
+from urllib.parse import urljoin, urlparse
 
 from bs4 import BeautifulSoup
 
 from . import fetch, nuxt
+
 from .rosters import normalize_name
 from .util import ip_to_outs, name_forms, num, outs_to_ip, player_names, split_pair
 
@@ -375,10 +377,76 @@ def conference_site(school_name: str, school: dict, season: int) -> tuple[list[d
     return mine, index_url
 
 
+def _roster_people(url: str) -> list[dict]:
+    """Players on a Sidearm 'nextgen' roster page: first, last and jersey number."""
+    data = nuxt.page_data(fetch.get(url).text)
+    out, seen = [], set()
+    for d in nuxt.walk(data) if data is not None else []:
+        first, last, num = d.get("firstName"), d.get("lastName"), d.get("jerseyNumber")
+        if isinstance(first, str) and isinstance(last, str) and isinstance(num, (str, int)) and str(num).strip():
+            key = (first, last, str(num))
+            if key not in seen:
+                seen.add(key)
+                out.append({"first": first.strip(), "last": last.strip(), "jersey": str(num).strip().lstrip("0") or "0"})
+    return out
+
+
+def _is_past(season: int) -> bool:
+    today = date.today()
+    return season < today.year + (1 if today.month >= 8 else 0)
+
+
+def fix_past_names(label: str, school: dict, season: int, players: list[dict], log: list[str]) -> list[dict]:
+    """Sidearm 'nextgen' stats pages label every season with today's roster, matched by
+    jersey number. For a past season, a player who has since left shows up under the
+    name of whoever wears her number now (Hailey Lucas's 2026 line at Southern Illinois
+    reads "Edwards, Tylen"), or as a bare number if nobody does. This re-labels each line
+    with that season's roster, by jersey number."""
+    if not _is_past(season) or not any(p.get("nextgen") for p in players):
+        return players
+    site = school.get("athletics_site", "").rstrip("/")
+    if not site:
+        u = urlparse(school.get("stats_url") or "")
+        site = f"{u.scheme}://{u.netloc}" if u.netloc else ""
+    if not site:
+        return players
+    try:
+        now = _roster_people(f"{site}/sports/softball/roster")
+        then = _roster_people(f"{site}/sports/softball/roster/{season}")
+    except fetch.FetchError as exc:
+        log.append(f"{label} {season}: couldn't read rosters to check names ({exc}); names left as shown")
+        return players
+    if not now or not then:
+        log.append(f"{label} {season}: rosters had no jersey numbers; names left as shown")
+        return players
+    jersey_now = {normalize_name(f"{p['last']}, {p['first']}"): p["jersey"] for p in now}
+    jersey_now.update({normalize_name(f"{p['first']} {p['last']}"): p["jersey"] for p in now})
+    name_then = {p["jersey"]: f"{p['first']} {p['last']}" for p in then}
+    fixed = []
+    for p in players:
+        shown = p["name"]
+        if re.fullmatch(r"\d{1,2}", shown):
+            jersey = shown.lstrip("0") or "0"
+        else:
+            jersey = jersey_now.get(normalize_name(shown))
+        real = name_then.get(jersey) if jersey else None
+        if real and not name_forms(shown) & name_forms(real):
+            log.append(f"{label} {season}: #{jersey} \"{shown}\" is {real} on the {season} roster")
+            p = {**p, "name": real, "url": None}
+        fixed.append(p)
+    return fixed
+
+
+def _fixed(result, label, school, season, log):
+    players, url = result
+    return (fix_past_names(label, school, season, players, log) if players else players), url
+
+
 def team_stats(school_name: str, school: dict, season: int, log: list[str],
                crosscheck: bool = False) -> dict:
     """Returns {"players": [...], "source": label, "url": url} or {"error": ...}."""
-    chain = [("School athletics site", lambda: school_site(school, season)),
+    chain = [("School athletics site",
+              lambda: _fixed(school_site(school, season), f"stats {school_name}", school, season, log)),
              ("Conference website", lambda: conference_site(school_name, school, season))]
     result: dict = {"error": "all sources failed"}
     for label, fn in chain:

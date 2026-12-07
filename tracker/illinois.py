@@ -10,11 +10,10 @@ Writes  data/illinois/stats-<season>.json
 
 from __future__ import annotations
 
-import re
-from datetime import date, datetime, timezone
+from datetime import datetime, timezone
 from urllib.parse import urljoin
 
-from . import fetch, nuxt, stats
+from . import fetch, stats
 from .util import DATA, load_json, save_json, slugify
 
 # Bump when the stats reading changes in a way that could find players it missed
@@ -46,61 +45,6 @@ def school_for(player: dict, season: int) -> str:
     return player.get("past_schools", {}).get(str(season), player["school"])
 
 
-def _roster_people(url: str) -> list[dict]:
-    """Players on a Sidearm 'nextgen' roster page: first, last and jersey number."""
-    data = nuxt.page_data(fetch.get(url).text)
-    out, seen = [], set()
-    for d in nuxt.walk(data) if data is not None else []:
-        first, last, num = d.get("firstName"), d.get("lastName"), d.get("jerseyNumber")
-        if isinstance(first, str) and isinstance(last, str) and isinstance(num, (str, int)) and str(num).strip():
-            key = (first, last, str(num))
-            if key not in seen:
-                seen.add(key)
-                out.append({"first": first.strip(), "last": last.strip(), "jersey": str(num).strip().lstrip("0") or "0"})
-    return out
-
-
-def _is_past(season: int) -> bool:
-    today = date.today()
-    return season < today.year + (1 if today.month >= 8 else 0)
-
-
-def fix_past_names(name: str, school: dict, season: int, players: list[dict], log: list[str]) -> list[dict]:
-    """Sidearm 'nextgen' stats pages label every season with today's roster, matched by
-    jersey number. For a past season, a player who has since left shows up under the
-    name of whoever wears her number now (Hailey Lucas's 2026 line at Southern Illinois
-    reads "Edwards, Tylen"), or as a bare number if nobody does. This re-labels each line
-    with that season's roster, by jersey number."""
-    if not _is_past(season) or not any(p.get("nextgen") for p in players):
-        return players
-    site = school.get("athletics_site", "").rstrip("/")
-    try:
-        now = _roster_people(f"{site}/sports/softball/roster")
-        then = _roster_people(f"{site}/sports/softball/roster/{season}")
-    except fetch.FetchError as exc:
-        log.append(f"illinois stats {name} {season}: couldn't read rosters to check names ({exc}); names left as shown")
-        return players
-    if not now or not then:
-        log.append(f"illinois stats {name} {season}: rosters had no jersey numbers; names left as shown")
-        return players
-    jersey_now = {stats.normalize_name(f"{p['last']}, {p['first']}"): p["jersey"] for p in now}
-    jersey_now.update({stats.normalize_name(f"{p['first']} {p['last']}"): p["jersey"] for p in now})
-    name_then = {p["jersey"]: f"{p['first']} {p['last']}" for p in then}
-    fixed = []
-    for p in players:
-        shown = p["name"]
-        if re.fullmatch(r"\d{1,2}", shown):
-            jersey = shown.lstrip("0") or "0"
-        else:
-            jersey = jersey_now.get(stats.normalize_name(shown))
-        real = name_then.get(jersey) if jersey else None
-        if real and not stats.name_forms(shown) & stats.name_forms(real):
-            log.append(f"illinois stats {name} {season}: #{jersey} \"{shown}\" is {real} on the {season} roster")
-            p = {**p, "name": real, "url": None}
-        fixed.append(p)
-    return fixed
-
-
 def team_stats(name: str, school: dict, season: int, log: list[str]) -> dict:
     """Try the school's own stats page (known URL, then common patterns), then the conference site."""
     urls = []
@@ -111,7 +55,7 @@ def team_stats(name: str, school: dict, season: int, log: list[str]) -> dict:
     for u in dict.fromkeys(urls):
         try:
             players, url = stats.school_site({**school, "stats_url": u}, season)
-            players = fix_past_names(name, school, season, players, log)
+            players = stats.fix_past_names(f"illinois stats {name}", school, season, players, log)
             log.append(f"illinois stats {name} {season}: using school site ({url})")
             return {"players": players, "source": "School athletics site", "url": url}
         except fetch.FetchError as exc:
