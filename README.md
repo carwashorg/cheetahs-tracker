@@ -1,6 +1,6 @@
 # Cheetahs Alumni Tracker
 
-A fan website that follows former Chicago Cheetahs travel-softball players through their college (NCAA) softball careers. It has player cards, leaderboards, news, team schedules and records, rankings, and calendar feeds you can subscribe to.
+A fan website that follows Chicago Cheetahs Connolly 18U players at the next level, through their college softball careers. It has player cards, leaderboards, news, team schedules and records, rankings, and calendar feeds you can subscribe to.
 
 - **The website:** https://carwashorg.github.io/cheetahs-tracker/
 - **Add games to your calendar:** https://carwashorg.github.io/cheetahs-tracker/calendar.html
