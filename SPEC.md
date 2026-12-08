@@ -100,6 +100,9 @@ Rules:
 
 **Known gap:** in 2026 the NCAA didn't release its first softball RPI until mid-March, after the first week of conference play. Until it does, the RPI panel shows the latest **national top-25 poll** (NFCA/USA Softball or D1Softball), labeled "RPI not yet released, showing national poll." Teams outside Division I don't have an NCAA RPI; show their record and conference standing instead.
 
+### 3e. Win odds (added 2026-12-08)
+PEAR Ratings API (`api.pearatings.com/v1/softball/{d1,d2}/schedule`), key in the `PEAR_API_KEY` GitHub Actions secret and sent only in the `X-API-Key` header. Shown as "NN% to win" on upcoming games (team cards, schedule lists, ticker). D-I and D-II only (PEAR doesn't cover junior colleges). No key, or PEAR unreachable: show no odds; never block the build. The website itself blocks automated readers, so only the API is used. Saved to `data/odds/{season}.json`.
+
 ## 4. Schedule
 
 - **Refresh every Monday evening from February 1 through June 15** (America/Chicago). In 2027 that's Feb 1 through June 14, the last Monday in the window.
@@ -116,7 +119,7 @@ Rules:
 - **GitHub Pages**, free, on **Eric's personal GitHub account `carwashorg`**, in a repo owned by that user, not by any organization (not the ICA organization, not the ICA VPS).
 - The repo can be public. None of this is confidential, and free Pages needs a public repo on a personal free account.
 - A custom domain is optional and can be added later.
-- **No secrets are expected.** Every source above is public. If a source ever needs an API key, store it in GitHub Actions secrets, send it only in request headers, and never commit it or put it in a URL.
+- **One secret:** `PEAR_API_KEY` (win odds, 3e), approved by Eric 2026-12-08. Every other source is public. If a source ever needs an API key, store it in GitHub Actions secrets, send it only in request headers, and never commit it or put it in a URL.
 
 ## 6. UX and design
 

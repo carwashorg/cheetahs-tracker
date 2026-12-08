@@ -50,6 +50,9 @@ jobs:
           restore-keys: http-
       - name: Refresh schedules and calendars
         if: steps.window.outputs.run == 'true'
+        env:
+          # Win odds from PEAR Ratings. Read from the repo secret; never printed. Blank = no odds.
+          PEAR_API_KEY: ${{ secrets.PEAR_API_KEY }}
         run: |
           python scripts/build.py --schedule
           cat reports/build-log.md >> "$GITHUB_STEP_SUMMARY"
