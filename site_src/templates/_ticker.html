@@ -8,7 +8,7 @@
       <span class="tk__meta">{{ it.note }} · {{ it.day }}</span>
     {% elif it.kind == 'next' %}
       <span class="tk__team">{{ it.team }}</span> <span class="tk__sep">{{ it.sep }}</span> <span class="tk__team">{{ it.opp }}</span>
-      <span class="tk__meta">{{ it.day }} · {{ it.time }}</span>
+      <span class="tk__meta">{{ it.day }} · {{ it.time }}{% if it.win_pct is not none %} · {{ it.win_pct }}%{% endif %}</span>
     {% else %}
       <span class="tk__team">{{ it.team }}</span> <span class="tk__meta">Schedule TBA</span>
     {% endif %}

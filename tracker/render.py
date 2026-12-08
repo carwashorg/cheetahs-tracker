@@ -267,7 +267,13 @@ def next_and_last(games: list[dict], as_of: date):
     return (upcoming[0] if upcoming else None), (done[-1] if done else None)
 
 
-def game_view(g: dict, tracked_opponents: dict, rpi_ranks: dict, team_names: dict) -> dict:
+def win_pct(g: dict, odds: dict) -> int | None:
+    """PEAR's chance (whole percent) that our team wins this upcoming game, if known."""
+    o = odds.get(g.get("id")) if g.get("status") == "scheduled" else None
+    return round(o["win_prob"] * 100) if o and o.get("win_prob") is not None else None
+
+
+def game_view(g: dict, tracked_opponents: dict, rpi_ranks: dict, team_names: dict, odds: dict | None = None) -> dict:
     labels = sch.central_label(g)
     d = date.fromisoformat(g["date"])
     opp_key = normalize_name(g["opponent"])
@@ -276,7 +282,7 @@ def game_view(g: dict, tracked_opponents: dict, rpi_ranks: dict, team_names: dic
             "time_ct": labels["ct"], "time_local": labels["local"],
             "vs": {"home": "vs.", "away": "at", "neutral": "vs."}[g["home_away"]],
             "team_name": team_names.get(g["team"], g["team"]),
-            "reunion": reunion, "opp_rank": rpi_ranks.get(opp_key),
+            "reunion": reunion, "opp_rank": rpi_ranks.get(opp_key), "win_pct": win_pct(g, odds or {}),
             "score": (f"{g['result']} {g['score_us']}-{g['score_them']}" + (f" ({g['note']})" if g.get("note") else ""))
             if g["status"] == "final" else ""}
 
@@ -376,6 +382,7 @@ def render(season: int, settings: dict, log: list[str]) -> None:
     rpi_data = load_json(DATA / "rpi.json", {}) or {}
     social = load_json(DATA / "social.json", {}) or {}
     rpi_ranks = rpi_data.get("all_ranks") or {}
+    odds = (load_json(DATA / "odds" / f"{season}.json", {}) or {}).get("games") or {}
 
     by_school_name = {s["slug"]: name for name, s in schools.items() if "slug" in s}
     team_names = dict(by_school_name)
@@ -397,7 +404,7 @@ def render(season: int, settings: dict, log: list[str]) -> None:
     juco = {s["slug"] for s in schools.values() if s.get("rpi") is False and "slug" in s}  # not in the D-I RPI
 
     def view(g):
-        v = game_view(g, tracked_opponents, rpi_ranks, team_names)
+        v = game_view(g, tracked_opponents, rpi_ranks, team_names, odds)
         if g["team"] in juco:
             v["opp_rank"] = None  # NCAA RPI ranks don't apply to junior-college schedules
         return v
@@ -524,6 +531,7 @@ def render(season: int, settings: dict, log: list[str]) -> None:
             "this_week": [view(g) for g in games if mon.isoformat() <= g["date"] <= sun.isoformat()],
             "last_week": [view(g) for g in games if last_mon.isoformat() <= g["date"] <= last_sun.isoformat()],
             "games": [view(g) for g in games],
+            "next": (view(n) if (n := next_and_last(games, as_of)[0]) else None),
             "source": sched["teams"].get(slug, {}).get("source"),
             "source_url": sched["teams"].get(slug, {}).get("url"),
             "stale": sched["teams"].get(slug, {}).get("stale"),
@@ -568,6 +576,7 @@ def render(season: int, settings: dict, log: list[str]) -> None:
             ticker.append({"kind": "next", "team": me, "sep": sep(nxt), "opp": abbreviate(nxt["opponent"], abbr_extra),
                            "day": date.fromisoformat(nxt["date"]).strftime("%a %-m/%-d"),
                            "time": lab["ct"] if nxt["status"] == "scheduled" else nxt["status"].title(),
+                           "win_pct": win_pct(nxt, odds),
                            "slug": t["slug"]})
         if not last and not nxt:
             ticker.append({"kind": "tba", "team": me, "slug": t["slug"]})

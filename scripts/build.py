@@ -227,6 +227,9 @@ def main() -> int:
             or load_json(DATA / "schedules" / f"{season}.json", {"teams": {}})
     else:
         sched = load_json(DATA / "schedules" / f"{season}.json", {"teams": {}})
+    if mode in ("full", "schedule", "offseason"):
+        from tracker import odds
+        stage("win odds", odds.refresh, sched, load_json(DATA / "schools.json", {}), season, log)
 
     if mode == "full":
         cur = stage("stats", refresh_stats, players, schools, season, log, crosscheck=args.crosscheck)

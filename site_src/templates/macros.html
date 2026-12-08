@@ -15,7 +15,7 @@
   </span>
   <span class="game__when">
     {% if g.status == 'final' %}<span class="score score--{{ g.result }}">{{ g.score }}</span>{% if g.boxscore_url %} <a href="{{ g.boxscore_url }}" class="box">Box</a>{% endif %}
-    {% else %}{{ g.time_ct }}{% if g.time_local %} <span class="local">({{ g.time_local }})</span>{% endif %}{% endif %}
+    {% else %}{{ g.time_ct }}{% if g.time_local %} <span class="local">({{ g.time_local }})</span>{% endif %}{% if g.win_pct is not none %} <span class="odds" title="Chance to win, from PEAR Ratings">{{ g.win_pct }}% to win</span>{% endif %}{% endif %}
   </span>
   {% if g.location or g.tv or g.stream_url %}<span class="game__where">{{ g.location }}{% if g.tv %} · {{ g.tv }}{% endif %}{% if g.stream_url %} · <a href="{{ g.stream_url }}">Watch</a>{% endif %}</span>{% endif %}
 </li>

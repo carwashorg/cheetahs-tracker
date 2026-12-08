@@ -84,6 +84,7 @@ After a refresh, open [`reports/roster-check.md`](reports/roster-check.md). Each
 | News | School and conference news feeds and news pages | Then four national softball outlets: Softball America, D1Softball, Softball on SI and ESPN (see "News" below) |
 | Rankings | NCAA.com official RPI | WarrenNolan.com RPI; before the NCAA releases RPI (mid-March), the national top-25 poll from NCAA.com |
 | Photos | The school's official roster page | Initials |
+| Win odds for upcoming games | [PEAR Ratings](https://pearatings.com/csoft/d1) (needs the `PEAR_API_KEY` secret; see below) | None. Without it, the site just shows no odds |
 | Team X (Twitter) link | The X link the school posts on its own softball pages | None, or add one by hand (below) |
 
 The tracker is a polite visitor. It names itself, waits 2 seconds between pages on the same site (longer if the site asks, like D1Softball's 10 seconds), follows each site's robots rules, and never gets around logins, paywalls or "are you a robot" checks. If every source is blocked, the site keeps the last good data and shows its "as of" date.
@@ -137,6 +138,7 @@ Every weekly (and monthly) refresh checks, in this order: school news feeds and 
 - **No qualifying minimums:** everyone with stats counts on every board.
 - **Player cards** are in alphabetical order by last name.
 - **One-line season summary** on each player card that has stats, written from her numbers, like "Karina hit .188 with 20 stolen bases and 13 runs scored in 41 games in 2026." It picks her best counting stats (home runs, RBI, stolen bases, runs). Pitchers get record, ERA, strikeouts and innings. Two-way players get both.
+- **Win odds** for upcoming games, from [PEAR Ratings](https://pearatings.com/csoft/d1), a college softball ratings site. Each team card says "Next: Thu 2/11 vs. Ole Miss · 62% to win", the score ticker adds the same percentage to each team's next game, and every upcoming game in a schedule list gets a small "62% to win" tag. They cover Division I and Division II teams (including UW-Parkside). PEAR doesn't rate junior colleges, so McLennan and Rock Valley never show odds. The odds update with every refresh, daily from Jan 1 to Jun 15. Expect them to show up close to opening day, once PEAR posts its 2027 projections. PEAR spells a few opponents differently from the school sites. When it does, and the team plays twice that day, that game shows no odds rather than a guess. The build log has a line for each team, like "win odds Georgia Tech: 40 of 48 upcoming games matched". If one of our own schools matches nothing, add `"pear_name"` to it in `data/schools.json` with PEAR's spelling of the name.
 - **Last 10 strip** on each team card and team page: the last 10 results as green W and red L boxes, oldest on the left. Before opening day it shows how last season ended ("How 2026 ended") until the first game of the new season is final.
 
 ## Which season is shown
@@ -149,7 +151,11 @@ The website is published by GitHub Pages from the workflows in this repository. 
 
 ## No passwords or keys
 
-This project uses only public web pages. It needs no passwords or keys, and none should ever be put in this repository.
+Everything except the win odds comes from public web pages. The win odds need one key, from PEAR Ratings. It lives only in GitHub, under **Settings → Secrets and variables → Actions**, as a secret named `PEAR_API_KEY`. The daily and weekly refreshes pass it to PEAR and never print it. No key should ever be put in a file in this repository.
+
+- **To replace the key:** open that page, click the pencil next to `PEAR_API_KEY`, paste the new key and save. The next refresh uses it.
+- **To turn win odds off:** delete the secret. The site keeps the odds it last saved until the next refresh that reads PEAR, then shows none. To clear them right away, also delete the files in `data/odds/`.
+- **Usage:** each refresh makes about 2 calls to PEAR (one for Division I, one for Division II). That's around 100 a month in season, well under the free plan's 1,000.
 
 ## For whoever maintains the code
 

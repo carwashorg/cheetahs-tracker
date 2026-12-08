@@ -74,12 +74,13 @@
         <div><dt>Streak</dt><dd>{{ t.record.streak or '—' }}</dd></div>
       </dl>
       {{ form_strip(t) }}
+      {% if t.next and t.next.win_pct is not none %}<p class="next-up">Next: {{ t.next.day }} {{ t.next.vs }} {{ t.next.opponent }} · <span class="odds" title="Chance to win, from PEAR Ratings">{{ t.next.win_pct }}% to win</span></p>{% endif %}
       <h4>This week</h4>
       {% if t.this_week %}<ol class="games">{% for g in t.this_week %}{{ game_line(g) }}{% endfor %}</ol>{% else %}<p class="empty">No games this week.</p>{% endif %}
       <h4>Last week</h4>
       {% if t.last_week %}<ol class="games">{% for g in t.last_week %}{{ game_line(g) }}{% endfor %}</ol>{% else %}<p class="empty">No games last week.</p>{% endif %}
       <p class="tcard__links"><a href="teams/{{ t.slug }}.html">Full schedule</a> · <a href="calendar.html#{{ t.slug }}">📅 Add to calendar</a>{% if t.x %} · <a href="https://x.com/{{ t.x }}" rel="noopener" target="_blank">Follow @{{ t.x }} on X</a>{% endif %}</p>
-      {% if t.source %}<p class="source">Source: <a href="{{ t.source_url }}">{{ t.source }}</a>{% if t.stale %} (last good copy){% endif %}</p>{% endif %}
+      {% if t.source %}<p class="source">Source: <a href="{{ t.source_url }}">{{ t.source }}</a>{% if t.stale %} (last good copy){% endif %}{% if t.next and t.next.win_pct is not none %} · Win odds: <a href="https://pearatings.com/csoft/d1">PEAR Ratings</a>{% endif %}</p>{% endif %}
     </article>
   {% endfor %}
   </div>

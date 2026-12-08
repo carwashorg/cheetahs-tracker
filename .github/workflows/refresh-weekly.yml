@@ -73,6 +73,9 @@ jobs:
           restore-keys: http-
       - name: Refresh data and build the site
         if: steps.mode.outputs.mode != 'none'
+        env:
+          # Win odds from PEAR Ratings. Read from the repo secret; never printed. Blank = no odds.
+          PEAR_API_KEY: ${{ secrets.PEAR_API_KEY }}
         run: |
           case "${{ steps.mode.outputs.mode }}" in
             schedule) python scripts/build.py --schedule ;;
