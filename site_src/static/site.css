@@ -312,3 +312,5 @@ details { margin-top: 10px; } summary { cursor: pointer; color: var(--gold-2); f
 /* Win odds (PEAR Ratings) on upcoming games */
 .odds { font-size: .75rem; font-weight: 600; white-space: nowrap; color: var(--c1, inherit); border: 1px solid currentColor; border-radius: 999px; padding: 0 6px; }
 .next-up { margin: .4rem 0 0; font-size: .9rem; }
+.legend-intro { margin: 0 0 12px; font-style: italic; color: var(--gold); }
+.pcard__top + .statline { margin-top: 14px; }

@@ -7,6 +7,7 @@
   <div class="detail__card">{{ legend_card(lg, root) }}</div>
   <div class="detail__body">
     <h1 class="section-h">{{ lg.name }} <span>{{ lg.school }}{% if lg.years %} {{ lg.years }}{% endif %}</span></h1>
+    {% if lg.detail_intro %}<p class="legend-intro">{{ lg.detail_intro }}</p>{% endif %}
     {% for title, rows in [('Hitting', lg.hitting), ('Pitching', lg.pitching)] %}{% if rows %}
     <div class="tablewrap"><table class="stats">
       <caption>{{ title }}</caption>
