@@ -208,6 +208,12 @@
     ],
     "active": true,
     "photo": "static/photos/makayla-van-dinther.jpg",
-    "photo_note": "Photo from Eric; the official roster photo replaces it once Parkside posts one."
+    "photo_note": "Photo from Eric; the official roster photo replaces it once Parkside posts one.",
+    "throwbacks": [
+      {
+        "photo": "static/throwbacks/makayla-van-dinther-1.jpg",
+        "caption": ""
+      }
+    ]
   }
 ]
