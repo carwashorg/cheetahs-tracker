@@ -115,7 +115,7 @@
       <p class="pcard__meta"><span>{{ lg.title }}</span></p>
     </div>
   </div>
-  <p class="pcard__season">{{ lg.season_label or 'College career' }}</p>
+  {% if lg.season_label is not defined or lg.season_label is none %}<p class="pcard__season">College career</p>{% elif lg.season_label %}<p class="pcard__season">{{ lg.season_label }}</p>{% endif %}
   <dl class="statline">
     {% for s in lg.headline %}<div><dt>{{ s.label }}</dt><dd>{{ s.value }}</dd></div>{% endfor %}
   </dl>

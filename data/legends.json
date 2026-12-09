@@ -16,7 +16,7 @@
   },
   {
     "name": "Angel Vazquez",
-    "title": "Coach, CPD Yankees (Chicago Park District)",
+    "title": "SS, CPD Yankees",
     "school": "CPD Yankees",
     "years": "",
     "photo": "static/photos/angel-vazquez.jpg",
@@ -27,7 +27,7 @@
     "monogram": "NY",
     "hitting_csv": "data/legends/angel-vazquez-hitting.csv",
     "total_label": "Total",
-    "season_label": "Best four years (just for fun)",
+    "season_label": "",
     "headline_stats": [
       "AVG",
       "HR",
@@ -35,6 +35,7 @@
       "OPS"
     ],
     "source_note": "Just for fun: these are Alex Rodriguez's 2000–2003 MLB numbers, standing in for Coach Vazquez. They are A-Rod's best four straight seasons by both WAR (35.9) and combined OPS (1.014). Source: <a href=\"https://www.baseball-reference.com/players/r/rodrial01.shtml\">Baseball-Reference</a>. Photo supplied by the site's owner.",
-    "note": "Playful stand-in stats chosen by Eric. Shown for fun; not part of the leaderboards or refreshes."
+    "note": "Playful stand-in stats chosen by Eric. Shown for fun; not part of the leaderboards or refreshes.",
+    "detail_intro": "Stats reflect what it seemed like, not what was recorded."
   }
 ]
