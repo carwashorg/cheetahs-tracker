@@ -109,12 +109,12 @@
       "roster_season": "2027"
     },
     {
-      "name": "Chiqui Vasquez",
+      "name": "Chiqui Vazquez",
       "school": "Creighton",
       "division": "D1",
       "roster_url": "https://gocreighton.com/sports/softball/roster/chiqui-vazquez/9140",
       "aliases": [
-        "Chiqui Vazquez"
+        "Chiqui Vasquez"
       ],
       "news_keywords": [
         "Creighton softball",
@@ -123,7 +123,7 @@
       "active": true,
       "throwbacks": [
         {
-          "photo": "static/throwbacks/chiqui-vasquez-1.jpg",
+          "photo": "static/throwbacks/chiqui-vazquez-1.jpg",
           "caption": ""
         }
       ],

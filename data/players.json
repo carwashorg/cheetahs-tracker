@@ -66,12 +66,12 @@
     "active": true
   },
   {
-    "name": "Chiqui Vasquez",
+    "name": "Chiqui Vazquez",
     "school": "Creighton",
     "division": "D1",
     "roster_url": "",
     "aliases": [
-      "Chiqui Vazquez"
+      "Chiqui Vasquez"
     ],
     "news_keywords": [
       "Creighton softball",
@@ -80,7 +80,7 @@
     "active": true,
     "throwbacks": [
       {
-        "photo": "static/throwbacks/chiqui-vasquez-1.jpg",
+        "photo": "static/throwbacks/chiqui-vazquez-1.jpg",
         "caption": ""
       }
     ]
