@@ -164,7 +164,13 @@
       "McLennan softball",
       "Highlanders"
     ],
-    "active": true
+    "active": true,
+    "throwbacks": [
+      {
+        "photo": "static/throwbacks/ava-potempa-1.jpg",
+        "caption": ""
+      }
+    ]
   },
   {
     "name": "Aubrey Mazza",
