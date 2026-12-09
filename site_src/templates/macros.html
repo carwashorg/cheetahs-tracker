@@ -1,6 +1,6 @@
 {% macro logo(school, colors, size=40) -%}
 <span class="logo" style="--c1: {{ colors[0] }}; --c2: {{ colors[1] }}; width: {{ size }}px; height: {{ size }}px">
-  <img src="https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/{{ school.ncaa_logo }}.svg" alt="" loading="lazy" onerror="this.remove()">
+  {% if school.ncaa_logo %}<img src="https://www.ncaa.com/sites/default/files/images/logos/schools/bgl/{{ school.ncaa_logo }}.svg" alt="" loading="lazy" onerror="this.remove()">{% endif %}
   <span class="logo__mono" aria-hidden="true">{{ (school.nickname or '?')[0] }}</span>
 </span>
 {%- endmacro %}
@@ -103,18 +103,19 @@
 {% macro legend_card(lg, root) -%}
 <article class="pcard pcard--legend" id="p-{{ lg.slug }}" style="--c1: {{ lg.colors[0] }}; --c2: {{ lg.colors[1] }}">
   <div class="pcard__band"></div>
-  <span class="badge badge--legend">Coach · Cheetahs legend</span>
+  <span class="badge badge--legend">{{ lg.badge or 'Coach · Cheetahs legend' }}</span>
   <div class="pcard__top">
-    <a class="pcard__photo" href="{{ lg.roster_url }}" title="Photo from the {{ lg.school }} roster">
-      <span class="initials">{{ lg.initials }}</span>{% if lg.headshot_url %}<img src="{{ lg.headshot_url }}" alt="{{ lg.name }}" loading="lazy" onerror="this.remove()">{% endif %}
+    {% set photo = (root ~ lg.photo) if lg.photo else lg.headshot_url %}
+    <a class="pcard__photo" href="{{ lg.roster_url or (root ~ 'players/' ~ lg.slug ~ '.html') }}"{% if lg.roster_url %} title="Photo from the {{ lg.school }} roster"{% endif %}>
+      <span class="initials">{{ lg.initials }}</span>{% if photo %}<img src="{{ photo }}" alt="{{ lg.name }}" loading="lazy" onerror="this.remove()">{% endif %}
     </a>
     <div class="pcard__id">
       <h3 class="pcard__name"><a href="{{ root }}players/{{ lg.slug }}.html">{{ lg.name }}</a></h3>
-      <p class="pcard__school">{{ logo(lg.school_info, lg.colors, 22) }} {{ lg.school }} · {{ lg.years }}</p>
+      <p class="pcard__school">{{ logo(lg.school_info, lg.colors, 22) }} {{ lg.school }}{% if lg.years %} · {{ lg.years }}{% endif %}</p>
       <p class="pcard__meta"><span>{{ lg.title }}</span></p>
     </div>
   </div>
-  <p class="pcard__season">College career</p>
+  <p class="pcard__season">{{ lg.season_label or 'College career' }}</p>
   <dl class="statline">
     {% for s in lg.headline %}<div><dt>{{ s.label }}</dt><dd>{{ s.value }}</dd></div>{% endfor %}
   </dl>

@@ -29,7 +29,7 @@ These go in `data/players.json`. Adding a player must mean adding one entry to t
 | Hayden Sujack | South Carolina |
 | Molly McAnally | Georgia Tech |
 | Hunter Lewis | Northwestern |
-| Chiqui Vasquez | Creighton |
+| Chiqui Vazquez | Creighton |
 | Karina Choi | Cal Poly |
 | Sam Lehnherr | Toledo |
 | Ana Cisek | Penn |
@@ -174,7 +174,7 @@ Goal: **well designed and fun.** It should feel like a team scoreboard, not a sp
 
 **There are no 2027 games until February**, so build and test against **2026 season data**. Run the pipeline with `SEASON=2026`, check that the page looks right with real data, then set it to 2027.
 
-**Freshmen:** only **Sam Lehnherr, Karina Choi and Chiqui Vasquez** played in 2026. The other five are 2026–27 freshmen with no college stats.
+**Freshmen:** only **Sam Lehnherr, Karina Choi and Chiqui Vazquez** played in 2026. The other five are 2026–27 freshmen with no college stats.
 - Use the three returning players to test stats, leaderboards and news.
 - Use all eight teams' 2026 schedules and results to test the schedule views.
 - Design a proper **"Freshman — college debut coming"** card state with roster info (position, jersey number, headshot), the team's next game and a countdown to opening day. It should look intentional, not like missing data.

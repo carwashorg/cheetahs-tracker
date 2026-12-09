@@ -232,10 +232,13 @@ def legend_cards() -> list[dict]:
             with open(ROOT / path, newline="") as f:
                 return list(csv.DictReader(f))
         hit, pit = rows(lg.get("hitting_csv")), rows(lg.get("pitching_csv"))
-        career_h = next((r for r in hit if r.get("Year") == "Career"), None)
-        career_p = next((r for r in pit if r.get("Year") == "Career"), None)
+        total = lg.get("total_label", "Career")
+        career_h = next((r for r in hit if r.get("Year") == total), None)
+        career_p = next((r for r in pit if r.get("Year") == total), None)
         headline = []
-        if career_h:
+        if career_h and lg.get("headline_stats"):
+            headline += [{"label": k, "value": career_h[k]} for k in lg["headline_stats"] if k in career_h]
+        elif career_h:
             headline += [{"label": "AVG", "value": career_h["AVG"]}, {"label": "HR", "value": career_h["HR"]},
                          {"label": "RBI", "value": career_h["RBI"]}]
         if career_p:
@@ -244,7 +247,8 @@ def legend_cards() -> list[dict]:
         cards.append({**lg, **resolved.get(lg["name"], {}), "slug": slugify(lg["name"]),
                       "initials": "".join(w[0] for w in lg["name"].split()[:2]).upper(),
                       "hitting": hit, "pitching": pit, "headline": headline,
-                      "school_info": {"ncaa_logo": lg.get("ncaa_logo"), "nickname": lg["school"]}})
+                      "total_label": total,
+                      "school_info": {"ncaa_logo": lg.get("ncaa_logo"), "nickname": lg.get("monogram") or lg["school"]}})
     return cards
 
 

@@ -55,7 +55,7 @@ All players are listed in [`data/players.json`](data/players.json). Each player 
 
 What the other lines mean:
 
-- **aliases**: other spellings the school uses, such as `["Chiqui Vazquez"]`. Use `[]` if there are none.
+- **aliases**: other spellings the school uses, such as `["Sammy Lehnherr"]`. Use `[]` if there are none.
 - **active**: `true` shows her. `false` hides her but keeps her history.
 - **photo**: optional. A photo kept in this repository, for a player whose school hasn't posted a roster photo. Put the image in `site_src/static/photos/` and set `"photo": "static/photos/her-name.jpg"`. Makayla Van Dinther has one. The official roster photo replaces it as soon as the school posts one.
 - **throwbacks**: optional. Childhood or travel-ball photos that open when someone taps her card photo (a 📷 next to her name marks cards that have them, and opens them too). Put each image in `site_src/static/throwbacks/` and list them in order, with an optional caption:
@@ -134,6 +134,7 @@ Every weekly (and monthly) refresh checks, in this order: school news feeds and 
   - **News:** a headline naming an honor (Player, Pitcher or Freshman of the Week or Year; All-American; All-Conference; no-hitter; perfect game; walk-off; grand slam; record).
   - Hover over or tap him to see why he showed up. There's also a tiny Tiny Tyson hiding in the page footer.
 - **Cheetahnooga highlights.** The "Built by Cheetah-nooga. IYKYK." link at the bottom of the home and Illinois Players pages opens the Cheetahnooga page. Press the big "Watch Cheetahnooga highlights" button and the highlights video plays right there, full width (it fits phones too). The video address is in [`site_src/templates/cheetahnooga.html`](site_src/templates/cheetahnooga.html) if it ever needs changing.
+- **Legend cards** for coaches sit among the player cards (gold border, "Cheetahs legend" badge) but never count on the leaderboards or refresh. Coach Mary Connolly shows her real DePaul career. Coach Angel Vazquez of the CPD Yankees (Chicago Park District) is just for fun: his card uses Alex Rodriguez's best four straight seasons (2000 to 2003, picked because they top every other four-year stretch in both WAR and OPS on Baseball-Reference). Legend cards live in [`data/legends.json`](data/legends.json), with their stats as spreadsheets in [`data/legends/`](data/legends/).
 - **Leaderboards** show the top 3 in each category. Offense: batting average, home runs, slugging, on-base percentage and stolen bases. Pitching: innings pitched, ERA, WHIP and strikeouts. A category with no numbers yet is hidden.
 - **No qualifying minimums:** everyone with stats counts on every board.
 - **Player cards** are in alphabetical order by last name.

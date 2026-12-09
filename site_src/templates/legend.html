@@ -6,15 +6,16 @@
 <div class="detail">
   <div class="detail__card">{{ legend_card(lg, root) }}</div>
   <div class="detail__body">
-    <h1 class="section-h">{{ lg.name }} <span>{{ lg.school }} {{ lg.years }}</span></h1>
+    <h1 class="section-h">{{ lg.name }} <span>{{ lg.school }}{% if lg.years %} {{ lg.years }}{% endif %}</span></h1>
     {% for title, rows in [('Hitting', lg.hitting), ('Pitching', lg.pitching)] %}{% if rows %}
     <div class="tablewrap"><table class="stats">
       <caption>{{ title }}</caption>
       <thead><tr>{% for k in rows[0].keys() %}<th scope="col">{{ k }}</th>{% endfor %}</tr></thead>
-      <tbody>{% for r in rows %}<tr{% if r.Year == 'Career' %} class="career"{% endif %}>{% for v in r.values() %}<td>{{ v }}</td>{% endfor %}</tr>{% endfor %}</tbody>
+      <tbody>{% for r in rows %}<tr{% if r.Year == lg.total_label %} class="career"{% endif %}>{% for v in r.values() %}<td>{{ v }}</td>{% endfor %}</tr>{% endfor %}</tbody>
     </table></div>
     {% endif %}{% endfor %}
-    <p class="source">Career stats provided by the site's owner. Photo and bio: <a href="{{ lg.roster_url }}">{{ lg.school }} roster</a>.</p>
+    {% if lg.source_note %}<p class="source">{{ lg.source_note | safe }}</p>
+    {% else %}<p class="source">Career stats provided by the site's owner. Photo and bio: <a href="{{ lg.roster_url }}">{{ lg.school }} roster</a>.</p>{% endif %}
   </div>
 </div>
 {% endblock %}
