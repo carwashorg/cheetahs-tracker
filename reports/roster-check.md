@@ -1,6 +1,6 @@
 # Roster check
 
-Run Mon Dec 7, 2026 at 5:15 PM Central. Every player in `data/players.json` checked against her school's official roster.
+Run Tue Dec 8, 2026 at 7:34 PM Central. Every player in `data/players.json` checked against her school's official roster.
 
 | Player | School | Result | Pos | Class | # | Details |
 |---|---|---|---|---|---|---|
