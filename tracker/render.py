@@ -252,6 +252,37 @@ def legend_cards() -> list[dict]:
     return cards
 
 
+TRAVEL_HIT = ["GP", "PA", "AB", "H", "2B", "3B", "HR", "RBI", "R", "BB", "SO", "SB", "AVG", "OBP", "SLG", "OPS"]
+TRAVEL_PIT = ["GP", "GS", "IP", "W", "L", "SV", "H", "ER", "BB", "SO", "ERA", "WHIP"]
+
+
+def travel_stats() -> dict:
+    """Pre-college Cheetahs travel-ball stats, typed in by hand from GameChanger.
+
+    data/travel/hitting.csv and pitching.csv hold one row per player per season.
+    A row counts only once it has at least one number filled in. These never feed
+    the college leaderboards, Tiny Tyson or the refreshes.
+    """
+    import csv
+    out: dict[str, dict] = {}
+    for kind, cols in (("hitting", TRAVEL_HIT), ("pitching", TRAVEL_PIT)):
+        path = DATA / "travel" / f"{kind}.csv"
+        if not path.exists():
+            continue
+        with open(path, newline="", encoding="utf-8-sig") as f:
+            for r in csv.DictReader(f):
+                name = (r.get("Player") or "").strip()
+                if not name or not any((r.get(c) or "").strip() for c in cols):
+                    continue
+                row = {"season": (r.get("Season") or "").strip(), "team": (r.get("Team") or "").strip(),
+                       **{c: (r.get(c) or "").strip() for c in cols}}
+                out.setdefault(normalize_name(name), {"hitting": [], "pitching": []})[kind].append(row)
+    for v in out.values():
+        for rows in v.values():
+            rows.sort(key=lambda x: x["season"])
+    return out
+
+
 PARTICLES = {"van", "von", "de", "del", "della", "da", "di", "la", "le", "st.", "st", "mac", "o'"}
 
 
@@ -598,6 +629,7 @@ def render(season: int, settings: dict, log: list[str]) -> None:
         "players_by_slug": {c["slug"]: c for c in cards}, "rpi": rpi_data, "tt_pick": tt_pick,
         "site_url": settings.get("site_url", ""), "fmt_avg": fmt_avg, "fmt_era": fmt_era, "fmt_int": fmt_int,
         "legends": (legends := legend_cards()),
+        "travel": travel_stats(), "travel_hit_cols": TRAVEL_HIT, "travel_pit_cols": TRAVEL_PIT,
         # Players grid: coach card(s) sit in alphabetical order with the players (not on leaderboards).
         "grid": sorted([("player", c) for c in cards] + [("legend", lg) for lg in legends],
                        key=lambda kv: (last_name(kv[1]["name"]), kv[1]["name"].lower())),
@@ -640,6 +672,7 @@ def render(season: int, settings: dict, log: list[str]) -> None:
         (SITE / "players").mkdir(exist_ok=True)
         (SITE / "players" / f"{c['slug']}.html").write_text(
             env.get_template("player.html").render(**ctx, card=c, page="player", root="../",
+                                                   travel_rows=ctx["travel"].get(normalize_name(c["name"])),
                                                    team=next(t for t in team_cards if t["slug"] == c["team"])))
 
     from . import illinois
