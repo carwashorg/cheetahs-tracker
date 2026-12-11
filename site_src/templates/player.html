@@ -31,6 +31,17 @@
     <h1 class="section-h">{{ card.name }} <span>Freshman</span></h1>
     <p>{{ card.name.split()[0] }} is a first-year at {{ card.school }}{% if card.position %}, listed as {{ card.position }}{% endif %}{% if card.jersey %}, wearing #{{ card.jersey }}{% endif %}. Her college stats appear here after her first game.</p>
   {% endif %}
+  {% if travel_rows and (travel_rows.hitting or travel_rows.pitching) %}
+    <h2 class="section-h">Cheetahs travel ball <span>before college</span></h2>
+    {% for kind, cols, cap in [('hitting', travel_hit_cols, 'Hitting'), ('pitching', travel_pit_cols, 'Pitching')] %}{% if travel_rows[kind] %}
+    <div class="tablewrap"><table class="stats">
+      <caption>{{ cap }}</caption>
+      <thead><tr><th scope="col">Season</th>{% for k in cols %}<th scope="col">{{ k }}</th>{% endfor %}</tr></thead>
+      <tbody>{% for r in travel_rows[kind] %}<tr><th scope="row">{{ r.season }}{% if r.team %}<br><small>{{ r.team }}</small>{% endif %}</th>{% for k in cols %}<td>{{ r[k] or '–' }}</td>{% endfor %}</tr>{% endfor %}</tbody>
+    </table></div>
+    {% endif %}{% endfor %}
+    <p class="source">Travel-ball stats from GameChanger, entered by hand. They don't count toward the college leaderboards.</p>
+  {% endif %}
   {% if card.news %}
     <h2 class="section-h">In the news</h2>
     <ol class="feed feed--plain">{% for n in card.news %}<li class="feed__item"><h3><a href="{{ n.url }}">{{ n.title }}</a></h3><p class="feed__meta">{{ n.source }}{% if n.date %} · {{ n.date|newsdate }}{% endif %}</p></li>{% endfor %}</ol>

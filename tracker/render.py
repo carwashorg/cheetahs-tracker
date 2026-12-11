@@ -252,6 +252,84 @@ def legend_cards() -> list[dict]:
     return cards
 
 
+TRAVEL_HIT = ["GP", "PA", "AB", "H", "2B", "3B", "HR", "RBI", "R", "BB", "SO", "SB", "AVG", "OBP", "SLG", "OPS"]
+TRAVEL_PIT = ["GP", "GS", "IP", "W", "L", "SV", "H", "ER", "BB", "SO", "ERA", "WHIP"]
+
+
+_SEASON_ORDER = {"winter": 0, "spring": 1, "summer": 2, "fall": 3}
+
+
+def _season_key(row: dict):
+    """'Fall 2023' -> (2023, 3); a bare '2024' sorts before that year's seasons."""
+    m = re.search(r"(\d{4})", row["season"])
+    word = row["season"].split()[0].lower() if row["season"] else ""
+    return (int(m.group(1)) if m else 0, _SEASON_ORDER.get(word, -1), row["season"])
+
+
+def travel_stats() -> dict:
+    """Pre-college Cheetahs travel-ball stats, typed in by hand from GameChanger.
+
+    data/travel/hitting.csv and pitching.csv hold one row per player per season.
+    A row counts only once it has at least one number filled in. These never feed
+    the college leaderboards, Tiny Tyson or the refreshes.
+    """
+    import csv
+    out: dict[str, dict] = {}
+    for kind, cols in (("hitting", TRAVEL_HIT), ("pitching", TRAVEL_PIT)):
+        path = DATA / "travel" / f"{kind}.csv"
+        if not path.exists():
+            continue
+        with open(path, newline="", encoding="utf-8-sig") as f:
+            for r in csv.DictReader(f):
+                name = (r.get("Player") or "").strip()
+                if not name or not any((r.get(c) or "").strip() for c in cols):
+                    continue
+                row = {"season": (r.get("Season") or "").strip(), "team": (r.get("Team") or "").strip(),
+                       **{c: (r.get(c) or "").strip() for c in cols}}
+                out.setdefault(normalize_name(name), {"hitting": [], "pitching": []})[kind].append(row)
+    for v in out.values():
+        for rows in v.values():
+            rows.sort(key=_season_key)
+    return out
+
+
+def _num(v) -> float:
+    try:
+        return float(str(v).replace(",", "").strip() or 0)
+    except ValueError:
+        return 0.0
+
+
+def _outs(ip) -> int:
+    """'12.2' innings (box-score style) -> 38 outs."""
+    whole, _, part = str(ip or "0").strip().partition(".")
+    return int(_num(whole)) * 3 + int(_num(part[:1] or 0))
+
+
+def travel_card(rows: dict | None) -> dict | None:
+    """One-line Cheetahs travel summary for the player card (totals across summers)."""
+    if not rows or not (rows["hitting"] or rows["pitching"]):
+        return None
+    years = sorted({m.group(1) for k in ("hitting", "pitching") for r in rows[k]
+                    if (m := re.search(r"(\d{4})", r["season"]))})
+    span = (years[0] if len(years) == 1 else f"{years[0]}–{years[-1][-2:]}") if years else ""
+    line = []
+    h = rows["hitting"]
+    if h:
+        ab, hits = sum(_num(r["AB"]) for r in h), sum(_num(r["H"]) for r in h)
+        if ab:
+            line.append({"label": "AVG", "value": fmt_avg(hits / ab)})
+        line += [{"label": "HR", "value": str(int(sum(_num(r["HR"]) for r in h)))},
+                 {"label": "RBI", "value": str(int(sum(_num(r["RBI"]) for r in h)))}]
+    p = rows["pitching"]
+    if p:
+        outs = sum(_outs(r["IP"]) for r in p)
+        if outs:
+            line.append({"label": "ERA", "value": fmt_era(sum(_num(r["ER"]) for r in p) * 21 / outs)})
+        line.append({"label": "K", "value": str(int(sum(_num(r["SO"]) for r in p)))})
+    return {"span": span, "line": line}
+
+
 PARTICLES = {"van", "von", "de", "del", "della", "da", "di", "la", "le", "st.", "st", "mac", "o'"}
 
 
@@ -585,6 +663,10 @@ def render(season: int, settings: dict, log: list[str]) -> None:
         if not last and not nxt:
             ticker.append({"kind": "tba", "team": me, "slug": t["slug"]})
 
+    travel = travel_stats()
+    for c in cards:
+        c["travel"] = travel_card(travel.get(normalize_name(c["name"])))
+
     now_ct = datetime.now(CENTRAL)
     ctx = {
         "ticker": ticker,
@@ -598,6 +680,7 @@ def render(season: int, settings: dict, log: list[str]) -> None:
         "players_by_slug": {c["slug"]: c for c in cards}, "rpi": rpi_data, "tt_pick": tt_pick,
         "site_url": settings.get("site_url", ""), "fmt_avg": fmt_avg, "fmt_era": fmt_era, "fmt_int": fmt_int,
         "legends": (legends := legend_cards()),
+        "travel": travel, "travel_hit_cols": TRAVEL_HIT, "travel_pit_cols": TRAVEL_PIT,
         # Players grid: coach card(s) sit in alphabetical order with the players (not on leaderboards).
         "grid": sorted([("player", c) for c in cards] + [("legend", lg) for lg in legends],
                        key=lambda kv: (last_name(kv[1]["name"]), kv[1]["name"].lower())),
@@ -640,6 +723,7 @@ def render(season: int, settings: dict, log: list[str]) -> None:
         (SITE / "players").mkdir(exist_ok=True)
         (SITE / "players" / f"{c['slug']}.html").write_text(
             env.get_template("player.html").render(**ctx, card=c, page="player", root="../",
+                                                   travel_rows=ctx["travel"].get(normalize_name(c["name"])),
                                                    team=next(t for t in team_cards if t["slug"] == c["team"])))
 
     from . import illinois

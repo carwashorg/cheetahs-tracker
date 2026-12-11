@@ -68,11 +68,17 @@
     {% if c.hometown %}<p class="debut__home">From {{ c.hometown }}</p>{% endif %}
   </div>
   {% else %}
-  <p class="pcard__season">{{ c.stats_season }} season{% if c.stats_final %} (final){% endif %}{% if c.role == 'two-way' %} · two-way{% endif %}</p>
+  <p class="pcard__season"><span class="pcard__tag">College</span> {{ c.stats_season }} season{% if c.stats_final %} (final){% endif %}{% if c.role == 'two-way' %} · two-way{% endif %}</p>
   <dl class="statline">
     {% for s in c.headline %}<div><dt>{{ s.label }}</dt><dd{% if s.raw is not none %} data-count="{{ s.raw }}" data-kind="{{ s.kind }}"{% endif %}>{{ s.value }}</dd></div>{% endfor %}
   </dl>
   {% if c.summary %}<p class="pcard__summary">{{ c.summary }}</p>{% endif %}
+  {% endif %}
+  {% if c.travel %}
+  <div class="pcard__travel" title="Travel-ball stats are for fun. Only college stats count on the leaderboards.">
+    <p class="pcard__season"><span class="pcard__tag pcard__tag--travel">🐆 Cheetahs travel</span> {{ c.travel.span }} totals</p>
+    <dl class="statline statline--travel">{% for s in c.travel.line %}<div><dt>{{ s.label }}</dt><dd>{{ s.value }}</dd></div>{% endfor %}</dl>
+  </div>
   {% endif %}
   <div class="pcard__team">
     {% if c.record.games_played %}<span>{{ c.record.overall }}{% if c.record.conference %} ({{ c.record.conference }} conf){% endif %}</span>{% endif %}
