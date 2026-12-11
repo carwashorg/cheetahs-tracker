@@ -1,6 +1,6 @@
 # Roster check
 
-Run Wed Dec 9, 2026 at 6:55 AM Central. Every player in `data/players.json` checked against her school's official roster.
+Run Thu Dec 10, 2026 at 7:19 PM Central. Every player in `data/players.json` checked against her school's official roster.
 
 | Player | School | Result | Pos | Class | # | Details |
 |---|---|---|---|---|---|---|
@@ -30,7 +30,7 @@ Roster pages read:
 - https://gopoly.com/sports/softball/roster (21 players, season 2026-27)
 - https://gozips.com/sports/softball/roster (23 players, season 2026)
 - https://pennathletics.com/sports/softball/roster (39 players, season 2027)
-- https://uicflames.com/sports/softball/roster (46 players, season 2026-27)
+- https://uicflames.com/sports/softball/roster (44 players, season 2026-27)
 - https://mclennanathletics.com/sports/sball/2026-27/roster (error: mclennanathletics.com asked for a robot check, so it was not read (the site keeps its last good copy))
 - https://rvcsports.com/sports/softball/roster (52 players, season 2026)
 - https://parksiderangers.com/sports/softball/roster (56 players, season 2027)
