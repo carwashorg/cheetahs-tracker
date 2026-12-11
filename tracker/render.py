@@ -256,6 +256,16 @@ TRAVEL_HIT = ["GP", "PA", "AB", "H", "2B", "3B", "HR", "RBI", "R", "BB", "SO", "
 TRAVEL_PIT = ["GP", "GS", "IP", "W", "L", "SV", "H", "ER", "BB", "SO", "ERA", "WHIP"]
 
 
+_SEASON_ORDER = {"winter": 0, "spring": 1, "summer": 2, "fall": 3}
+
+
+def _season_key(row: dict):
+    """'Fall 2023' -> (2023, 3); a bare '2024' sorts before that year's seasons."""
+    m = re.search(r"(\d{4})", row["season"])
+    word = row["season"].split()[0].lower() if row["season"] else ""
+    return (int(m.group(1)) if m else 0, _SEASON_ORDER.get(word, -1), row["season"])
+
+
 def travel_stats() -> dict:
     """Pre-college Cheetahs travel-ball stats, typed in by hand from GameChanger.
 
@@ -279,7 +289,7 @@ def travel_stats() -> dict:
                 out.setdefault(normalize_name(name), {"hitting": [], "pitching": []})[kind].append(row)
     for v in out.values():
         for rows in v.values():
-            rows.sort(key=lambda x: x["season"])
+            rows.sort(key=_season_key)
     return out
 
 
@@ -300,8 +310,9 @@ def travel_card(rows: dict | None) -> dict | None:
     """One-line Cheetahs travel summary for the player card (totals across summers)."""
     if not rows or not (rows["hitting"] or rows["pitching"]):
         return None
-    seasons = sorted({r["season"] for k in ("hitting", "pitching") for r in rows[k] if r["season"]})
-    span = (seasons[0] if len(seasons) == 1 else f"{seasons[0]}–{seasons[-1][-2:]}") if seasons else ""
+    years = sorted({m.group(1) for k in ("hitting", "pitching") for r in rows[k]
+                    if (m := re.search(r"(\d{4})", r["season"]))})
+    span = (years[0] if len(years) == 1 else f"{years[0]}–{years[-1][-2:]}") if years else ""
     line = []
     h = rows["hitting"]
     if h:
