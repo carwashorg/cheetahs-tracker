@@ -314,3 +314,10 @@ details { margin-top: 10px; } summary { cursor: pointer; color: var(--gold-2); f
 .next-up { margin: .4rem 0 0; font-size: .9rem; }
 .legend-intro { margin: 0 0 12px; font-style: italic; color: var(--gold); }
 .pcard__top + .statline { margin-top: 14px; }
+
+/* College vs Cheetahs travel split on player cards */
+.pcard__tag { display: inline-block; padding: 1px 7px; border-radius: 999px; background: var(--c1, #333); color: #fff; font-weight: 700; letter-spacing: .05em; margin-right: 4px; }
+.pcard__tag--travel { background: #f2b705; color: #1a1a1a; }
+.pcard__travel { margin-top: 10px; padding-top: 6px; border-top: 1px dashed var(--line); }
+.statline--travel { grid-template-columns: repeat(auto-fit, minmax(56px, 1fr)); }
+.statline--travel dd { font-size: 1.05rem; }

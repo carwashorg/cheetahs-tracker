@@ -283,6 +283,42 @@ def travel_stats() -> dict:
     return out
 
 
+def _num(v) -> float:
+    try:
+        return float(str(v).replace(",", "").strip() or 0)
+    except ValueError:
+        return 0.0
+
+
+def _outs(ip) -> int:
+    """'12.2' innings (box-score style) -> 38 outs."""
+    whole, _, part = str(ip or "0").strip().partition(".")
+    return int(_num(whole)) * 3 + int(_num(part[:1] or 0))
+
+
+def travel_card(rows: dict | None) -> dict | None:
+    """One-line Cheetahs travel summary for the player card (totals across summers)."""
+    if not rows or not (rows["hitting"] or rows["pitching"]):
+        return None
+    seasons = sorted({r["season"] for k in ("hitting", "pitching") for r in rows[k] if r["season"]})
+    span = (seasons[0] if len(seasons) == 1 else f"{seasons[0]}–{seasons[-1][-2:]}") if seasons else ""
+    line = []
+    h = rows["hitting"]
+    if h:
+        ab, hits = sum(_num(r["AB"]) for r in h), sum(_num(r["H"]) for r in h)
+        if ab:
+            line.append({"label": "AVG", "value": fmt_avg(hits / ab)})
+        line += [{"label": "HR", "value": str(int(sum(_num(r["HR"]) for r in h)))},
+                 {"label": "RBI", "value": str(int(sum(_num(r["RBI"]) for r in h)))}]
+    p = rows["pitching"]
+    if p:
+        outs = sum(_outs(r["IP"]) for r in p)
+        if outs:
+            line.append({"label": "ERA", "value": fmt_era(sum(_num(r["ER"]) for r in p) * 21 / outs)})
+        line.append({"label": "K", "value": str(int(sum(_num(r["SO"]) for r in p)))})
+    return {"span": span, "line": line}
+
+
 PARTICLES = {"van", "von", "de", "del", "della", "da", "di", "la", "le", "st.", "st", "mac", "o'"}
 
 
@@ -616,6 +652,10 @@ def render(season: int, settings: dict, log: list[str]) -> None:
         if not last and not nxt:
             ticker.append({"kind": "tba", "team": me, "slug": t["slug"]})
 
+    travel = travel_stats()
+    for c in cards:
+        c["travel"] = travel_card(travel.get(normalize_name(c["name"])))
+
     now_ct = datetime.now(CENTRAL)
     ctx = {
         "ticker": ticker,
@@ -629,7 +669,7 @@ def render(season: int, settings: dict, log: list[str]) -> None:
         "players_by_slug": {c["slug"]: c for c in cards}, "rpi": rpi_data, "tt_pick": tt_pick,
         "site_url": settings.get("site_url", ""), "fmt_avg": fmt_avg, "fmt_era": fmt_era, "fmt_int": fmt_int,
         "legends": (legends := legend_cards()),
-        "travel": travel_stats(), "travel_hit_cols": TRAVEL_HIT, "travel_pit_cols": TRAVEL_PIT,
+        "travel": travel, "travel_hit_cols": TRAVEL_HIT, "travel_pit_cols": TRAVEL_PIT,
         # Players grid: coach card(s) sit in alphabetical order with the players (not on leaderboards).
         "grid": sorted([("player", c) for c in cards] + [("legend", lg) for lg in legends],
                        key=lambda kv: (last_name(kv[1]["name"]), kv[1]["name"].lower())),
